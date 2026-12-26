@@ -1,0 +1,8 @@
+name = "bastian"
+repo = "mainframev/bastian"
+category = "notes"
+status = "spotted"
+purpose = "Markdown reader and file browser TUI for docs"
+decision = "Glow covers this."
+source = "github-star"
+added = "2026-10-19"

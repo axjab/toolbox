@@ -1,0 +1,8 @@
+name = "Penkesu"
+repo = "penk/penkesu"
+category = "hardware"
+status = "spotted"
+purpose = "Homebrew retro handheld PC"
+decision = "Reference."
+source = "github-star"
+added = "2026-08-24"

@@ -1,0 +1,8 @@
+name = "janestreet/agent_skills"
+repo = "janestreet/agent_skills"
+category = "ai-skills"
+status = "spotted"
+purpose = "Jane Street's agent skills"
+decision = "Not evaluated; likely high quality, read for ideas."
+source = "github-star"
+added = "2026-12-04"

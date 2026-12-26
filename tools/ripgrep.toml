@@ -1,0 +1,8 @@
+name = "ripgrep"
+repo = "BurntSushi/ripgrep"
+category = "terminal"
+status = "using"
+purpose = "Fast recursive search"
+decision = "Installed; used by me and the agents."
+source = "manual"
+added = "2026-12-26"

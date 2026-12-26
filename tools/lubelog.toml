@@ -1,0 +1,8 @@
+name = "LubeLogger"
+repo = "hargata/lubelog"
+category = "self-hosted"
+status = "using"
+purpose = "Vehicle maintenance and fuel tracker"
+decision = "My auto-satellite service reads from it."
+source = "github-star"
+added = "2024-11-18"

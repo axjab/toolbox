@@ -1,0 +1,8 @@
+name = "Mullvad VPN"
+repo = "mullvad/mullvadvpn-app"
+category = "remote-access"
+status = "using"
+purpose = "Mullvad VPN client"
+decision = "Its APT repository is in my package setup."
+source = "dotfiles"
+added = "2026-12-26"

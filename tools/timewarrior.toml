@@ -1,0 +1,8 @@
+name = "Timewarrior"
+repo = "GothenburgBitFactory/timewarrior"
+category = "productivity"
+status = "retired"
+purpose = "Command-line time tracking"
+decision = "Archived in my dotfiles (zzz/)."
+source = "dotfiles"
+added = "2026-09-01"

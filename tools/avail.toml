@@ -1,0 +1,8 @@
+name = "avail"
+repo = "mufeez-amjad/avail"
+category = "productivity"
+status = "spotted"
+purpose = "Finds free times across calendars"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-04-30"

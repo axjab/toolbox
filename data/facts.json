@@ -1,0 +1,5512 @@
+{
+  "4ier/pocket-terminal": {
+    "repo": "4ier/pocket-terminal",
+    "description": "DIY handheld Linux terminal: recycled Pixel 7 + 8\" screen + BB keyboard + 22Ah battery",
+    "stars": 1,
+    "pushed": "2026-03-31",
+    "fetched": "2026-12-26"
+  },
+  "aaif-goose/goose": {
+    "repo": "aaif-goose/goose",
+    "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+    "stars": 58251,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "mcp",
+      "acp",
+      "ai",
+      "ai-agents"
+    ],
+    "homepage": "https://goose-docs.ai/",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "aakarim/openlore": {
+    "repo": "aakarim/OpenLore",
+    "description": "A minimal, extensible, agent-native knowledge repository that keeps shared context current and inspectable",
+    "stars": 2025,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "agent",
+      "memory",
+      "agent-memory",
+      "agents",
+      "knowledge",
+      "knowledge-base",
+      "knowledge-management",
+      "knowledgebase"
+    ],
+    "homepage": "https://openlore.sh",
+    "pushed": "2026-12-15",
+    "fetched": "2026-12-26"
+  },
+  "abishekvashok/cmatrix": {
+    "repo": "abishekvashok/cmatrix",
+    "description": "Terminal based \"The Matrix\" like implementation",
+    "stars": 5335,
+    "license": "GPL-3.0",
+    "language": "C",
+    "topics": [
+      "c",
+      "matrix",
+      "screensaver"
+    ],
+    "pushed": "2024-08-21",
+    "fetched": "2026-12-26"
+  },
+  "adguardteam/adguardhome": {
+    "repo": "AdguardTeam/AdGuardHome",
+    "description": "Network-wide ads \u0026 trackers blocking DNS server",
+    "stars": 39565,
+    "license": "GPL-3.0",
+    "language": "Go",
+    "topics": [
+      "dns",
+      "adblock",
+      "privacy",
+      "golang",
+      "adguard",
+      "open-source",
+      "dns-over-https",
+      "dns-over-tls",
+      "dns-over-quic",
+      "dnscrypt"
+    ],
+    "homepage": "https://adguard.com/adguard-home/overview.html",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "adnanh/webhook": {
+    "repo": "adnanh/webhook",
+    "description": "webhook is a lightweight incoming webhook server to run shell commands",
+    "stars": 12286,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "webhook",
+      "go",
+      "devops",
+      "deploy",
+      "redeploy",
+      "shell",
+      "web",
+      "server",
+      "incoming",
+      "execute"
+    ],
+    "pushed": "2026-09-04",
+    "fetched": "2026-12-26"
+  },
+  "agent-of-empires/agent-of-empires": {
+    "repo": "agent-of-empires/agent-of-empires",
+    "description": "Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.",
+    "stars": 5513,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "ai-coding",
+      "claude-code",
+      "cli",
+      "opencode",
+      "terminal",
+      "tmux",
+      "claude",
+      "llm",
+      "codex",
+      "mistral-vibe"
+    ],
+    "homepage": "http://www.agent-of-empires.com/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "agwa/git-crypt": {
+    "repo": "AGWA/git-crypt",
+    "description": "Transparent file encryption in git",
+    "stars": 10044,
+    "license": "GPL-3.0",
+    "language": "C++",
+    "homepage": "https://www.agwa.name/projects/git-crypt/",
+    "pushed": "2025-09-24",
+    "fetched": "2026-12-26"
+  },
+  "aider-ai/aider": {
+    "repo": "Aider-AI/aider",
+    "description": "aider is AI pair programming in your terminal",
+    "stars": 50611,
+    "license": "Apache-2.0",
+    "language": "Python",
+    "topics": [
+      "chatgpt",
+      "cli",
+      "command-line",
+      "gpt-4",
+      "openai",
+      "gpt-3",
+      "gpt-35-turbo",
+      "claude-3",
+      "gpt-4o",
+      "anthropic"
+    ],
+    "homepage": "https://aider.chat/",
+    "pushed": "2026-05-22",
+    "fetched": "2026-12-26"
+  },
+  "ajeetdsouza/zoxide": {
+    "repo": "ajeetdsouza/zoxide",
+    "description": "A smarter cd command. Supports all major shells.",
+    "stars": 41279,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "z",
+      "command-line",
+      "rust",
+      "zsh",
+      "autojump",
+      "bash",
+      "powershell",
+      "shell",
+      "fish",
+      "xonsh"
+    ],
+    "homepage": "https://crates.io/crates/zoxide",
+    "pushed": "2026-12-03",
+    "fetched": "2026-12-26"
+  },
+  "ajv-validator/ajv-cli": {
+    "repo": "ajv-validator/ajv-cli",
+    "description": "Command-line interface for Ajv JSON Validator",
+    "stars": 318,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "json-schema",
+      "validator",
+      "ajv",
+      "command-line"
+    ],
+    "homepage": "https://ajv.js.org",
+    "pushed": "2024-07-30",
+    "fetched": "2026-12-26"
+  },
+  "akinomyoga/ble.sh": {
+    "repo": "akinomyoga/ble.sh",
+    "description": "Bash Line Editor―a line editor written in pure Bash with syntax highlighting, auto suggestions, vim modes, etc. for Bash interactive sessions.",
+    "stars": 5017,
+    "license": "BSD-3-Clause",
+    "language": "Shell",
+    "topics": [
+      "bash",
+      "line-editor",
+      "syntax-highlighting",
+      "vim-mode",
+      "bash-configuration",
+      "auto-complete",
+      "blesh"
+    ],
+    "pushed": "2026-10-31",
+    "fetched": "2026-12-26"
+  },
+  "alam00000/bentopdf": {
+    "repo": "alam00000/bentopdf",
+    "description": "The Privacy First PDF Toolkit",
+    "stars": 16841,
+    "license": "AGPL-3.0",
+    "language": "JavaScript",
+    "topics": [
+      "jpgtopdf",
+      "pdf",
+      "pdf-converter",
+      "pdf-generation",
+      "pdf-viewer",
+      "hacktoberfest",
+      "javascript",
+      "pdffiller",
+      "privacy",
+      "toolkit"
+    ],
+    "homepage": "https://bentopdf.com/",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "alash3al/smtp2http": {
+    "repo": "alash3al/smtp2http",
+    "description": "A tiny software that receive a smtp request (email) and send it to the specified webhook as a http post request",
+    "stars": 555,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "smtp2http",
+      "smtp-server",
+      "webhook",
+      "mail",
+      "mailbox",
+      "golang",
+      "go"
+    ],
+    "pushed": "2023-11-16",
+    "fetched": "2026-12-26"
+  },
+  "amir20/dtop": {
+    "repo": "amir20/dtop",
+    "description": "Terminal dashboard for Docker monitoring across multiple hosts with Dozzle integration.",
+    "stars": 1529,
+    "license": "MIT",
+    "language": "Rust",
+    "homepage": "https://dtop.dev/",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "ammarabouzor/tui-journal": {
+    "repo": "AmmarAbouZor/tui-journal",
+    "description": "Your journal app if you live in a terminal",
+    "stars": 797,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "journal",
+      "rust",
+      "terminal",
+      "terminal-app",
+      "tui",
+      "command-line-interface",
+      "command-line-tool"
+    ],
+    "homepage": "https://crates.io/crates/tui-journal",
+    "pushed": "2026-12-11",
+    "fetched": "2026-12-26"
+  },
+  "andrewyng/openworker": {
+    "repo": "andrewyng/openworker",
+    "stars": 24219,
+    "license": "MIT",
+    "language": "Rust",
+    "homepage": "http://openworker.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "anomalyco/opencode": {
+    "repo": "anomalyco/opencode",
+    "description": "The open source coding agent.",
+    "stars": 236509,
+    "license": "MIT",
+    "language": "Rust",
+    "homepage": "https://opencode.ai",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "ansible/ansible": {
+    "repo": "ansible/ansible",
+    "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com.",
+    "stars": 72105,
+    "license": "GPL-3.0",
+    "language": "Python",
+    "topics": [
+      "python",
+      "ansible"
+    ],
+    "homepage": "https://www.ansible.com/",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "anthropics/claude-code": {
+    "repo": "anthropics/claude-code",
+    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+    "stars": 160528,
+    "language": "TypeScript",
+    "homepage": "https://code.claude.com/docs/en/overview",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "antonmedv/walk": {
+    "repo": "antonmedv/walk",
+    "description": "Terminal file manager",
+    "stars": 3655,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "file-manager",
+      "cli",
+      "terminal"
+    ],
+    "pushed": "2026-11-21",
+    "fetched": "2026-12-26"
+  },
+  "anyproto/anytype-ts": {
+    "repo": "anyproto/anytype-ts",
+    "description": "Official Anytype client for MacOS, Linux, and Windows",
+    "stars": 9243,
+    "license": "NOASSERTION",
+    "language": "TypeScript",
+    "topics": [
+      "e2ee",
+      "local-first",
+      "offline-first",
+      "p2p",
+      "privacy",
+      "anytype"
+    ],
+    "homepage": "https://anytype.io",
+    "pushed": "2026-12-17",
+    "fetched": "2026-12-26"
+  },
+  "arialdomartini/oh-my-git": {
+    "repo": "arialdomartini/oh-my-git",
+    "description": "An opinionated git prompt for bash and zsh",
+    "stars": 3712,
+    "license": "MIT",
+    "language": "Shell",
+    "pushed": "2022-06-30",
+    "fetched": "2026-12-26"
+  },
+  "asamk/signal-cli": {
+    "repo": "AsamK/signal-cli",
+    "description": "signal-cli provides an unofficial commandline, JSON-RPC and dbus interface for the Signal messenger.",
+    "stars": 5121,
+    "license": "GPL-3.0",
+    "language": "Java",
+    "topics": [
+      "signal-cli",
+      "dbus",
+      "signal",
+      "messaging",
+      "java",
+      "commandline",
+      "json-rpc"
+    ],
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "avelino/awesome-go": {
+    "repo": "avelino/awesome-go",
+    "description": "A curated list of awesome Go frameworks, libraries and software",
+    "stars": 201954,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "golang",
+      "golang-library",
+      "go",
+      "awesome",
+      "awesome-list",
+      "hacktoberfest"
+    ],
+    "homepage": "https://awesome-go.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+    "repo": "awesome-selfhosted/awesome-selfhosted",
+    "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
+    "stars": 349998,
+    "license": "NOASSERTION",
+    "topics": [
+      "selfhosted",
+      "awesome",
+      "awesome-list",
+      "privacy",
+      "hosting",
+      "cloud",
+      "self-hosted",
+      "free-software"
+    ],
+    "homepage": "https://awesome-selfhosted.net/",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "axjab/belfry": {
+    "repo": "axjab/belfry",
+    "description": "🔔 Recurring reminder service and CLI client. Swiftly create reminders via CLI or HTTP API which are sent to your ntfy instance. Built with Python + FastAPI + Honker.",
+    "stars": 0,
+    "language": "Python",
+    "topics": [
+      "api",
+      "cron",
+      "reminder",
+      "honker"
+    ],
+    "pushed": "2026-06-22",
+    "fetched": "2026-12-26"
+  },
+  "axjab/chatbook": {
+    "repo": "axjab/chatbook",
+    "description": "A notebook dedicated for my chatbots to write in. To avoid manually copy/pasting summaries to my personal notebook.",
+    "stars": 1,
+    "pushed": "2026-12-22",
+    "fetched": "2026-12-26"
+  },
+  "axjab/config": {
+    "repo": "axjab/config",
+    "description": "Portable and deployable personal host setup: clone then [just install], and the machine configures itself.",
+    "stars": 0,
+    "language": "Shell",
+    "topics": [
+      "dotfiles"
+    ],
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "axjab/herald": {
+    "repo": "axjab/herald",
+    "description": "Easily trigger shell scripts and run processes via NATS messages",
+    "stars": 0,
+    "language": "Python",
+    "pushed": "2026-08-03",
+    "fetched": "2026-12-26"
+  },
+  "axjab/host-doctor": {
+    "repo": "axjab/host-doctor",
+    "description": "Check the health and security of a host",
+    "stars": 0,
+    "language": "Shell",
+    "pushed": "2026-11-21",
+    "fetched": "2026-12-26"
+  },
+  "axjab/infohub": {
+    "repo": "axjab/infohub",
+    "description": "A lightweight, NATS-native information aggregation system that collects observations, derives useful values, and exposes them through a predictable filesystem and CLI.",
+    "stars": 1,
+    "language": "HTML",
+    "pushed": "2026-10-22",
+    "fetched": "2026-12-26"
+  },
+  "axjab/mk-spec": {
+    "repo": "axjab/mk-spec",
+    "description": "Mechanical Keyboard Design Specification. Design specifications, layouts, assets, and configuration references for custom mechanical keyboards.",
+    "stars": 1,
+    "language": "HTML",
+    "pushed": "2026-10-13",
+    "fetched": "2026-12-26"
+  },
+  "axjab/omp-todo": {
+    "repo": "axjab/omp-todo",
+    "description": "Shared, file-backed TODOs for omp with AGENTS.md-style scoping",
+    "stars": 0,
+    "license": "MIT",
+    "language": "TypeScript",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "axjab/pkgcli": {
+    "repo": "axjab/pkgcli",
+    "description": "A simplified interface to .deb archive staging, building, and publishing",
+    "stars": 1,
+    "language": "Shell",
+    "pushed": "2026-11-12",
+    "fetched": "2026-12-26"
+  },
+  "axjab/praxis": {
+    "repo": "axjab/praxis",
+    "description": "A curated arsenal of skills, commands, tools, and workflows for Claude Code and OpenCode. One command to install.",
+    "stars": 0,
+    "language": "Python",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "axjab/scripts": {
+    "repo": "axjab/scripts",
+    "description": "Small, self-contained command-line tools for everyday tasks. Browse, read, and run.",
+    "stars": 2,
+    "language": "Shell",
+    "pushed": "2026-12-07",
+    "fetched": "2026-12-26"
+  },
+  "axjab/security": {
+    "repo": "axjab/security",
+    "description": "FIDO2/YubiKey touch authentication for sudo on Debian 13, via PAM (pam_u2f), with the password as fallback. PAM fragments, a Go touch prompt, installer, key enrolment and a health check, all behind make.",
+    "stars": 0,
+    "language": "Shell",
+    "pushed": "2026-12-20",
+    "fetched": "2026-12-26"
+  },
+  "ayghri/i-have-adhd": {
+    "repo": "ayghri/i-have-adhd",
+    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+    "stars": 67824,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "adhd",
+      "claude-",
+      "claude-code-plugin",
+      "claude-skills",
+      "developer-tools",
+      "productivity"
+    ],
+    "pushed": "2026-12-10",
+    "fetched": "2026-12-26"
+  },
+  "ayn2op/discordo": {
+    "repo": "ayn2op/discordo",
+    "description": "A lightweight, secure, and feature-rich Discord terminal (TUI) client.",
+    "stars": 5929,
+    "license": "GPL-3.0",
+    "language": "Go",
+    "topics": [
+      "go",
+      "discord",
+      "golang",
+      "discordo",
+      "cross-platform",
+      "terminal",
+      "linux",
+      "terminal-based",
+      "tui",
+      "macos"
+    ],
+    "pushed": "2026-11-17",
+    "fetched": "2026-12-26"
+  },
+  "bashly-framework/bashly": {
+    "repo": "bashly-framework/bashly",
+    "description": "Bash command line framework and CLI generator",
+    "stars": 2468,
+    "license": "MIT",
+    "language": "Ruby",
+    "topics": [
+      "bash",
+      "ruby",
+      "cli-generator",
+      "cli-framework",
+      "code-generator",
+      "cli",
+      "bash-scripting"
+    ],
+    "homepage": "https://bashly.dev",
+    "pushed": "2026-12-06",
+    "fetched": "2026-12-26"
+  },
+  "batrachianai/toad": {
+    "repo": "batrachianai/toad",
+    "description": "A unified interface for AI in your terminal.",
+    "stars": 3548,
+    "license": "AGPL-3.0",
+    "language": "Python",
+    "topics": [
+      "agents-ui",
+      "ai",
+      "textual",
+      "tui",
+      "claude",
+      "claude-code",
+      "codex-cli",
+      "copilot",
+      "commercial-license"
+    ],
+    "homepage": "https://www.batrachian.ai/",
+    "pushed": "2026-05-26",
+    "fetched": "2026-12-26"
+  },
+  "bcpierce00/unison": {
+    "repo": "bcpierce00/unison",
+    "description": "Unison file synchronizer",
+    "stars": 5645,
+    "license": "GPL-3.0",
+    "language": "OCaml",
+    "pushed": "2026-12-07",
+    "fetched": "2026-12-26"
+  },
+  "bilawalsidhu/gods-eye-view": {
+    "repo": "bilawalsidhu/gods-eye-view",
+    "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+    "stars": 70235,
+    "license": "NOASSERTION",
+    "language": "JavaScript",
+    "topics": [
+      "3d-globe",
+      "cesium",
+      "flight-tracking",
+      "geospatial",
+      "geospatial-intelligence",
+      "gis",
+      "osint",
+      "photogrammetry",
+      "satellite-tracking",
+      "spatial-intelligence"
+    ],
+    "homepage": "https://godseyeview.ai/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "binwiederhier/ntfy": {
+    "repo": "binwiederhier/ntfy",
+    "description": "Send push notifications to your phone or desktop using PUT/POST",
+    "stars": 36347,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "rest-api",
+      "pubsub",
+      "notifications",
+      "curl",
+      "push-notifications",
+      "ntfy",
+      "ntfysh"
+    ],
+    "homepage": "https://ntfy.sh",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "bloopai/vibe-kanban": {
+    "repo": "BloopAI/vibe-kanban",
+    "description": "Get 10X more out of Claude Code, Codex or any coding agent",
+    "stars": 29080,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "agent",
+      "ai-agents",
+      "kanban",
+      "management",
+      "task-manager"
+    ],
+    "homepage": "https://www.vibekanban.com/",
+    "pushed": "2026-12-05",
+    "fetched": "2026-12-26"
+  },
+  "blzkz/form-pdf-reader": {
+    "repo": "blzkz/form-pdf-reader",
+    "description": "Lightweight PDF reader that fills in, signs and saves dynamic XFA forms on Linux, Windows and Android without Adobe Reader",
+    "stars": 5,
+    "license": "MIT",
+    "language": "Rust",
+    "pushed": "2026-12-21",
+    "fetched": "2026-12-26"
+  },
+  "bookstackapp/bookstack": {
+    "repo": "BookStackApp/BookStack",
+    "description": "NOW MANAGED ON CODEBERG",
+    "stars": 19189,
+    "license": "MIT",
+    "language": "PHP",
+    "topics": [
+      "bookstack",
+      "laravel",
+      "php",
+      "wiki",
+      "selfhosted",
+      "documentation"
+    ],
+    "homepage": "https://codeberg.org/bookstack/bookstack",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "bottlesdevs/bottles": {
+    "repo": "bottlesdevs/Bottles",
+    "description": "Run Windows software and games on Linux",
+    "stars": 9186,
+    "license": "GPL-3.0",
+    "language": "Python",
+    "topics": [
+      "wine",
+      "wineprefix-manager",
+      "python",
+      "bottles",
+      "wineprefix",
+      "proton",
+      "games",
+      "gaming",
+      "linux",
+      "wine-prefixes"
+    ],
+    "homepage": "https://usebottles.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "browser-use/browser-use": {
+    "repo": "browser-use/browser-use",
+    "description": "Stealth browser infrastructure for AI agents.",
+    "stars": 124400,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "llm",
+      "ai-agents",
+      "ai-tools",
+      "browser-automation",
+      "python",
+      "browser-use",
+      "playwright",
+      "browser-agent",
+      "cdp",
+      "cloud-browser"
+    ],
+    "homepage": "https://browser-use.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "browserless/browserless": {
+    "repo": "browserless/browserless",
+    "description": "Self-hosted headless browsers in Docker for Puppeteer, Playwright and AI agents. Or use our cloud.",
+    "stars": 14062,
+    "license": "NOASSERTION",
+    "language": "TypeScript",
+    "topics": [
+      "docker",
+      "chrome",
+      "puppeteer",
+      "browserless",
+      "firefox",
+      "nodejs",
+      "playwright",
+      "typescript",
+      "webkit",
+      "websocket"
+    ],
+    "homepage": "https://browserless.io",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "browsh-org/browsh": {
+    "repo": "browsh-org/browsh",
+    "description": "A fully-modern text-based browser, rendering to TTY and browsers",
+    "stars": 19147,
+    "license": "LGPL-2.1",
+    "language": "JavaScript",
+    "topics": [
+      "tty",
+      "ssh",
+      "mosh",
+      "bandwidth-saver",
+      "http-performance",
+      "vnc"
+    ],
+    "homepage": "https://www.brow.sh",
+    "pushed": "2026-12-10",
+    "fetched": "2026-12-26"
+  },
+  "burntsushi/ripgrep": {
+    "repo": "BurntSushi/ripgrep",
+    "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+    "stars": 71268,
+    "license": "Unlicense",
+    "language": "Rust",
+    "topics": [
+      "ripgrep",
+      "recursively-search",
+      "search",
+      "regex",
+      "gitignore",
+      "grep",
+      "command-line-tool",
+      "command-line",
+      "cli",
+      "rust"
+    ],
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "byteuser1977/colamd-themes": {
+    "repo": "byteuser1977/ColaMD-themes",
+    "description": "69 Markdown themes + 15 slide layouts for ColaMD/DSH — export Markdown to HTML, A4 PDF, 16:9 slides, DOCX and PPTX.",
+    "stars": 14,
+    "license": "MIT",
+    "language": "CSS",
+    "topics": [
+      "ai-agent",
+      "colamd",
+      "css",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "html",
+      "markdown",
+      "pdf",
+      "skill"
+    ],
+    "homepage": "https://colamd-themes.traesite.cn/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "caddy-dns/porkbun": {
+    "repo": "caddy-dns/porkbun",
+    "stars": 114,
+    "license": "MIT",
+    "language": "Go",
+    "pushed": "2025-05-09",
+    "fetched": "2026-12-26"
+  },
+  "caddyserver/caddy": {
+    "repo": "caddyserver/caddy",
+    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+    "stars": 80481,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "go",
+      "web-server",
+      "caddyfile",
+      "http",
+      "http-server",
+      "reverse-proxy",
+      "https",
+      "tls",
+      "automatic-https",
+      "privacy"
+    ],
+    "homepage": "https://caddyserver.com",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "caddyserver/xcaddy": {
+    "repo": "caddyserver/xcaddy",
+    "description": "Build Caddy with plugins",
+    "stars": 1599,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "caddy"
+    ],
+    "pushed": "2026-08-17",
+    "fetched": "2026-12-26"
+  },
+  "can1357/oh-my-pi": {
+    "repo": "can1357/oh-my-pi",
+    "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+    "stars": 42021,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "bun",
+      "cli",
+      "typescript",
+      "ai-agent",
+      "coding-assistant",
+      "llm",
+      "ai-coding-agent",
+      "anthropic",
+      "claude",
+      "mcp"
+    ],
+    "homepage": "https://omp.sh",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "capcom6/android-sms-gateway": {
+    "repo": "capcom6/android-sms-gateway",
+    "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
+    "stars": 6290,
+    "license": "Apache-2.0",
+    "language": "Kotlin",
+    "topics": [
+      "android",
+      "api",
+      "gateway",
+      "sms",
+      "sms-gateway",
+      "sim",
+      "simcard",
+      "ttl",
+      "encryption",
+      "smsgate"
+    ],
+    "homepage": "https://docs.sms-gate.app",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "career-ops-hq/career-ops": {
+    "repo": "career-ops-hq/career-ops",
+    "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+    "stars": 90764,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "ai-agent",
+      "claude-code",
+      "job-search",
+      "open-source",
+      "resume",
+      "ats",
+      "job-application",
+      "ai-job-search",
+      "cover-letter",
+      "agent-skills"
+    ],
+    "homepage": "https://career-ops.org",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "casey/just": {
+    "repo": "casey/just",
+    "description": "🤖 Just a command runner",
+    "stars": 37222,
+    "license": "CC0-1.0",
+    "language": "Rust",
+    "homepage": "https://just.systems",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "catanadj/taskwarrior-nautical": {
+    "repo": "catanadj/taskwarrior-nautical",
+    "description": "Real-world recurrence for Taskwarrior.",
+    "stars": 32,
+    "license": "GPL-3.0",
+    "language": "Python",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "charmbracelet/bubbles": {
+    "repo": "charmbracelet/bubbles",
+    "description": "TUI components for Bubble Tea 🫧",
+    "stars": 9130,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "elm-architecture",
+      "tui",
+      "terminal",
+      "cli",
+      "hacktoberfest"
+    ],
+    "pushed": "2026-12-06",
+    "fetched": "2026-12-26"
+  },
+  "charmbracelet/bubbletea": {
+    "repo": "charmbracelet/bubbletea",
+    "description": "A powerful little TUI framework 🏗",
+    "stars": 46267,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "cli",
+      "framework",
+      "elm-architecture",
+      "tui",
+      "functional",
+      "golang",
+      "go",
+      "hacktoberfest"
+    ],
+    "pushed": "2026-12-16",
+    "fetched": "2026-12-26"
+  },
+  "charmbracelet/crush": {
+    "repo": "charmbracelet/crush",
+    "description": "Glamourous agentic coding for all 💘",
+    "stars": 29873,
+    "license": "NOASSERTION",
+    "language": "Go",
+    "topics": [
+      "agentic-ai",
+      "ai",
+      "llms",
+      "ravishing"
+    ],
+    "homepage": "https://crush.charm.land",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "charmbracelet/glow": {
+    "repo": "charmbracelet/glow",
+    "description": "Render markdown on the CLI, with pizzazz! 💅🏻",
+    "stars": 28517,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "markdown",
+      "cli",
+      "excitement",
+      "hacktoberfest"
+    ],
+    "pushed": "2026-12-06",
+    "fetched": "2026-12-26"
+  },
+  "charmbracelet/gum": {
+    "repo": "charmbracelet/gum",
+    "description": "A tool for glamorous shell scripts 🎀",
+    "stars": 24818,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "bash",
+      "shell"
+    ],
+    "pushed": "2026-11-30",
+    "fetched": "2026-12-26"
+  },
+  "charmbracelet/huh": {
+    "repo": "charmbracelet/huh",
+    "description": "Build terminal forms and prompts 🤷🏻‍♀️",
+    "stars": 7314,
+    "license": "MIT",
+    "language": "Go",
+    "pushed": "2026-11-30",
+    "fetched": "2026-12-26"
+  },
+  "charmbracelet/skate": {
+    "repo": "charmbracelet/skate",
+    "description": "A personal key value store 🛼",
+    "stars": 1864,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "hacktoberfest"
+    ],
+    "pushed": "2026-11-01",
+    "fetched": "2026-12-26"
+  },
+  "chatgptnextweb/nextchat": {
+    "repo": "ChatGPTNextWeb/NextChat",
+    "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek \u0026 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
+    "stars": 88978,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "nextjs",
+      "vercel",
+      "webui",
+      "cross-platform",
+      "tauri",
+      "tauri-app",
+      "react",
+      "desktop",
+      "gemini",
+      "fe"
+    ],
+    "homepage": "https://nextchat.club",
+    "pushed": "2026-10-20",
+    "fetched": "2026-12-26"
+  },
+  "chrisbuilds/terminaltexteffects": {
+    "repo": "ChrisBuilds/terminaltexteffects",
+    "description": "TerminalTextEffects (TTE) is a terminal visual effects engine, application, and Python library.",
+    "stars": 4345,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "terminal-based",
+      "visualisation",
+      "ascii-art",
+      "visual-effects"
+    ],
+    "homepage": "https://chrisbuilds.github.io/terminaltexteffects/",
+    "pushed": "2026-12-22",
+    "fetched": "2026-12-26"
+  },
+  "chubin/wttr.in": {
+    "repo": "chubin/wttr.in",
+    "description": ":partly_sunny: The right way to check the weather",
+    "stars": 30924,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "weather-information",
+      "weather-api",
+      "curl",
+      "weather",
+      "weather-app",
+      "terminal",
+      "ascii-art"
+    ],
+    "homepage": "https://wttr.in",
+    "pushed": "2026-11-24",
+    "fetched": "2026-12-26"
+  },
+  "cli/cli": {
+    "repo": "cli/cli",
+    "description": "GitHub’s official command line tool",
+    "stars": 47812,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "github-api-v4",
+      "cli",
+      "git",
+      "golang"
+    ],
+    "homepage": "https://cli.github.com",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "cline/cline": {
+    "repo": "cline/cline",
+    "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+    "stars": 72370,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "homepage": "https://cline.bot",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "cloakhq/cloakbrowser": {
+    "repo": "CloakHQ/CloakBrowser",
+    "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+    "stars": 36374,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "anti-detect",
+      "bot-detection",
+      "browser-automation",
+      "chromium",
+      "cloudflare",
+      "fingerprint",
+      "playwright",
+      "recaptcha",
+      "stealth-browser",
+      "web-scraping"
+    ],
+    "homepage": "https://cloakbrowser.dev/",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "codecrafters-io/build-your-own-x": {
+    "repo": "codecrafters-io/build-your-own-x",
+    "description": "Master programming by recreating your favorite technologies from scratch.",
+    "stars": 571177,
+    "language": "Markdown",
+    "topics": [
+      "programming",
+      "tutorials",
+      "tutorial-code",
+      "tutorial-exercises",
+      "free",
+      "awesome-list"
+    ],
+    "homepage": "https://codecrafters.io",
+    "pushed": "2026-12-22",
+    "fetched": "2026-12-26"
+  },
+  "coder/code-server": {
+    "repo": "coder/code-server",
+    "description": "VS Code in the browser",
+    "stars": 80135,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "vscode",
+      "vscode-remote",
+      "ide",
+      "remote-work",
+      "development-environment",
+      "dev-tools",
+      "browser-ide"
+    ],
+    "homepage": "https://coder.com",
+    "pushed": "2026-12-19",
+    "fetched": "2026-12-26"
+  },
+  "codewhale-hq/codewhale": {
+    "repo": "codewhale-hq/Codewhale",
+    "description": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
+    "stars": 41312,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "cli",
+      "rust",
+      "tui",
+      "ai-agent",
+      "coding-agent",
+      "agent-orchestration",
+      "mcp",
+      "multi-agent",
+      "open-source",
+      "developer-tools"
+    ],
+    "homepage": "https://codewhale.net/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "cogwheel0/conduit": {
+    "repo": "cogwheel0/conduit",
+    "description": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
+    "stars": 2685,
+    "license": "GPL-3.0",
+    "language": "Dart",
+    "topics": [
+      "ollama",
+      "openwebui",
+      "selfhosted",
+      "ai-agents",
+      "ai-assistant",
+      "android",
+      "chat",
+      "chatbot",
+      "cross-platform",
+      "dart"
+    ],
+    "homepage": "https://conduit.mobile",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "containerd/nerdctl": {
+    "repo": "containerd/nerdctl",
+    "description": "contaiNERD CTL - Docker-compatible CLI for containerd, with support for Compose, Rootless, eStargz, OCIcrypt, IPFS, ...",
+    "stars": 10519,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "containerd"
+    ],
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "context-dot-dev/blood-browser": {
+    "repo": "context-dot-dev/blood-browser",
+    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "stars": 1329,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "automation",
+      "blood",
+      "browser",
+      "cdp",
+      "headless-browser",
+      "mcp",
+      "playwright",
+      "puppeteer",
+      "selenium",
+      "web-scraping"
+    ],
+    "homepage": "https://bloodbrowser.context.dev",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "continuedev/continue": {
+    "repo": "continuedev/continue",
+    "description": "open-source coding agent",
+    "stars": 36737,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "topics": [
+      "open-source",
+      "developer-tools",
+      "ai",
+      "agent",
+      "cli"
+    ],
+    "homepage": "https://continue.dev",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "cooklang/cookcli": {
+    "repo": "cooklang/cookcli",
+    "description": "Recipe Management CLI + embedded web-server in one binary",
+    "stars": 1479,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "cooklang",
+      "meal-planning",
+      "shopping-list",
+      "recipe-manager",
+      "recipe-website",
+      "self-hosted"
+    ],
+    "homepage": "https://cooklang.org/cli/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "crowdsecurity/crowdsec": {
+    "repo": "crowdsecurity/crowdsec",
+    "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
+    "stars": 16340,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "security",
+      "waf",
+      "anti-bot",
+      "blocklist",
+      "bot-detection",
+      "bot-protection",
+      "cybersecurity",
+      "docker",
+      "firewall",
+      "ids-ips"
+    ],
+    "homepage": "https://docs.crowdsec.net",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "d4vinci/scrapling": {
+    "repo": "D4Vinci/Scrapling",
+    "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+    "stars": 110624,
+    "license": "BSD-3-Clause",
+    "language": "Python",
+    "topics": [
+      "crawler",
+      "crawling",
+      "crawling-python",
+      "playwright",
+      "python",
+      "scraping",
+      "selectors",
+      "stealth",
+      "web-scraper",
+      "web-scraping"
+    ],
+    "homepage": "https://scrapling.readthedocs.io/en/latest/",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "d99kris/nchat": {
+    "repo": "d99kris/nchat",
+    "description": "Terminal-based messaging client for Linux and macOS with Telegram, WhatsApp and Signal support",
+    "stars": 2075,
+    "license": "MIT",
+    "language": "C++",
+    "topics": [
+      "telegram",
+      "telegram-client",
+      "console",
+      "ncurses",
+      "linux",
+      "macos",
+      "terminal-based",
+      "tui",
+      "whatsapp",
+      "whatsapp-client"
+    ],
+    "pushed": "2026-12-12",
+    "fetched": "2026-12-26"
+  },
+  "daedlock/hyperbox": {
+    "repo": "daedlock/hyperbox",
+    "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+    "stars": 2293,
+    "license": "GPL-3.0",
+    "language": "Rust",
+    "topics": [
+      "calendar",
+      "desktop-app",
+      "email",
+      "email-client",
+      "gpl3",
+      "imap",
+      "linux",
+      "local-first",
+      "macos",
+      "mail-client"
+    ],
+    "homepage": "https://hyperbox.email",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "dani-garcia/vaultwarden": {
+    "repo": "dani-garcia/vaultwarden",
+    "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+    "stars": 73333,
+    "license": "AGPL-3.0",
+    "language": "Rust",
+    "topics": [
+      "vaultwarden",
+      "bitwarden",
+      "rust",
+      "docker",
+      "rocket",
+      "bitwarden-rs"
+    ],
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "danteu/timewarrior-tagsum": {
+    "repo": "danteu/timewarrior-tagsum",
+    "description": "timewarrior extension that prints the total length of time spent on each of the selected tags in the selected time frame.",
+    "stars": 15,
+    "license": "MIT",
+    "language": "Python",
+    "pushed": "2026-12-07",
+    "fetched": "2026-12-26"
+  },
+  "deadinside28/bloodborne_pc": {
+    "repo": "deadinside28/bloodborne_pc",
+    "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
+    "stars": 4347,
+    "license": "GPL-2.0",
+    "language": "C++",
+    "pushed": "2026-12-15",
+    "fetched": "2026-12-26"
+  },
+  "deeplethe/sandstorm": {
+    "repo": "deeplethe/sandstorm",
+    "description": "Run thousands of AI agent sandboxes on the cheapest machines.",
+    "stars": 5803,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "ai-agents",
+      "rust",
+      "sandbox",
+      "snapshot",
+      "agent-infrastructure",
+      "checkpoint-restore",
+      "code-execution",
+      "gvisor",
+      "self-hosted"
+    ],
+    "pushed": "2026-12-21",
+    "fetched": "2026-12-26"
+  },
+  "deepseek-ai/deepseek-harness": {
+    "repo": "deepseek-ai/deepseek-harness",
+    "description": "DeepSeek Harness: Everything is a Plugin.",
+    "stars": 300596,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "cordis",
+      "dsh",
+      "dsh-plugin",
+      "ai-agents"
+    ],
+    "homepage": "https://deepseek.com/harness",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "degoog-org/degoog": {
+    "repo": "degoog-org/degoog",
+    "description": "Search engine aggregator with a comprehensive plugin/extension system",
+    "stars": 2722,
+    "license": "AGPL-3.0",
+    "language": "TypeScript",
+    "topics": [
+      "aggregator",
+      "degoogle",
+      "degoogle-your-life",
+      "degoogling",
+      "search-engine",
+      "selfhosted"
+    ],
+    "homepage": "https://degoog-org.github.io/docs/",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "dgtlmoon/changedetection.io": {
+    "repo": "dgtlmoon/changedetection.io",
+    "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
+    "stars": 36662,
+    "license": "Apache-2.0",
+    "language": "Python",
+    "topics": [
+      "website-monitor",
+      "website-monitoring",
+      "change-detection",
+      "monitoring",
+      "self-hosted",
+      "change-alert",
+      "change-monitoring",
+      "website-change-monitor",
+      "url-monitor",
+      "website-change-detector"
+    ],
+    "homepage": "https://changedetection.io",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "dietrichgebert/ponytail": {
+    "repo": "DietrichGebert/ponytail",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "stars": 219932,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "cursor-rules",
+      "developer-tools",
+      "llm",
+      "prompt-engineering",
+      "yagni"
+    ],
+    "homepage": "https://ponytail.dev",
+    "pushed": "2026-12-14",
+    "fetched": "2026-12-26"
+  },
+  "dimonomid/nerdlog": {
+    "repo": "dimonomid/nerdlog",
+    "description": "Nerdlog: fast, remote-first, multi-host TUI log viewer with timeline histogram and no central server",
+    "stars": 1603,
+    "license": "BSD-2-Clause",
+    "language": "Go",
+    "topics": [
+      "distributed",
+      "histogram",
+      "remote",
+      "timeline",
+      "tui",
+      "devops-tools",
+      "syslog",
+      "self-hosted",
+      "log-analysis",
+      "log-monitor"
+    ],
+    "homepage": "https://dmitryfrank.com/projects/nerdlog/article",
+    "pushed": "2026-10-03",
+    "fetched": "2026-12-26"
+  },
+  "dlvhdr/gh-dash": {
+    "repo": "dlvhdr/gh-dash",
+    "description": "A rich terminal UI for GitHub that doesn't break your flow.",
+    "stars": 12855,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "gh-extension",
+      "cli",
+      "bubbletea",
+      "glamour",
+      "lipgloss",
+      "bubbles",
+      "cobra",
+      "go",
+      "golang",
+      "terminal"
+    ],
+    "homepage": "https://gh-dash.dev",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "dnscontrol/dnscontrol": {
+    "repo": "DNSControl/dnscontrol",
+    "description": "Infrastructure as code for DNS!",
+    "stars": 4044,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "go",
+      "dns",
+      "infrastructure-as-code",
+      "dnscontrol"
+    ],
+    "homepage": "https://dnscontrol.org/",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "docker/compose": {
+    "repo": "docker/compose",
+    "description": "Define and run multi-container applications with Docker",
+    "stars": 39517,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "docker",
+      "docker-compose",
+      "orchestration",
+      "go",
+      "golang"
+    ],
+    "homepage": "https://docs.docker.com/compose/",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "donetick/donetick": {
+    "repo": "donetick/donetick",
+    "description": "Donetick an open-source, user-friendly app for managing tasks and chores, featuring customizable options to help you and others stay organized",
+    "stars": 2848,
+    "license": "AGPL-3.0",
+    "language": "Go",
+    "topics": [
+      "chore",
+      "docker",
+      "go",
+      "golang",
+      "react",
+      "task-manager",
+      "tasks",
+      "todolist",
+      "selfhosted"
+    ],
+    "homepage": "https://donetick.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "dooit-org/dooit": {
+    "repo": "dooit-org/dooit",
+    "description": "An awesome TUI todo manager",
+    "stars": 2984,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "python3",
+      "terminal-based",
+      "todolist",
+      "tui",
+      "rich",
+      "textual",
+      "unixporn",
+      "cli",
+      "todo-app"
+    ],
+    "homepage": "https://dooit-org.github.io/dooit/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "douglasdemoura/chroncal": {
+    "repo": "DouglasdeMoura/chroncal",
+    "description": "Terminal-first calendar, todo, and journal manager with iCalendar (RFC 5545) support and CalDAV sync — CLI + TUI, local SQLite storage",
+    "stars": 259,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "caldav",
+      "calendar",
+      "cli",
+      "golang",
+      "icalendar",
+      "journal",
+      "rfc5545",
+      "sqlite",
+      "todo",
+      "tui"
+    ],
+    "homepage": "https://pkg.go.dev/github.com/douglasdemoura/chroncal",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "drakkan/sftpgo": {
+    "repo": "drakkan/sftpgo",
+    "description": "Full-featured and highly configurable SFTP, HTTP/S, FTP/S and WebDAV server - S3, Google Cloud Storage, Azure Blob",
+    "stars": 12996,
+    "license": "AGPL-3.0",
+    "language": "Go",
+    "topics": [
+      "sftp-server",
+      "go",
+      "sftp",
+      "scp",
+      "docker",
+      "prometheus",
+      "multi-factor-authentication",
+      "portable",
+      "proxy-protocol",
+      "cloud-storage"
+    ],
+    "homepage": "https://sftpgo.com",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "duartesantos8/opengym": {
+    "repo": "DuarteSantos8/openGym",
+    "description": "Open-source gym \u0026 body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+    "stars": 27758,
+    "license": "AGPL-3.0",
+    "language": "JavaScript",
+    "topics": [
+      "bodyweight",
+      "docker",
+      "fitness",
+      "fitness-tracker",
+      "gym",
+      "health",
+      "nodejs",
+      "passkeys",
+      "progressive-web-applications",
+      "pwa"
+    ],
+    "homepage": "https://opengym.ch",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "duplicati/duplicati": {
+    "repo": "duplicati/duplicati",
+    "description": "Store securely encrypted backups in the cloud!",
+    "stars": 15371,
+    "license": "NOASSERTION",
+    "language": "C#",
+    "topics": [
+      "duplicati",
+      "backup",
+      "c-sharp",
+      "cloud-storage-services",
+      "webdav",
+      "sftp",
+      "encryption",
+      "trust-no-one-backup",
+      "tno-backup",
+      "cloud-backup"
+    ],
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "dutchcoders/transfer.sh": {
+    "repo": "dutchcoders/transfer.sh",
+    "description": "Easy and fast file sharing from the command-line.",
+    "stars": 15910,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "golang",
+      "transfer",
+      "docker",
+      "share",
+      "transfersh",
+      "hacktoberfest",
+      "hacktoberfest2021"
+    ],
+    "homepage": "https://github.com/dutchcoders/transfer.sh",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "duxlabs-dev/dux-shell": {
+    "repo": "duxlabs-dev/dux-shell",
+    "description": "Desktop shell for wayland compositors built with Qt Quick \u0026 GO, optimized for niri, hyprland, sway, MangoWC, labwc, and MiracleWM.",
+    "stars": 9513,
+    "license": "MIT",
+    "language": "QML",
+    "topics": [
+      "quickshell",
+      "tiling-window-manager",
+      "wayland",
+      "go",
+      "hyprland",
+      "niri",
+      "dwl",
+      "mangowc",
+      "sway",
+      "labwc"
+    ],
+    "homepage": "https://duxlabs.dev",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "earendil-works/pi": {
+    "repo": "earendil-works/pi",
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "stars": 129776,
+    "license": "MIT",
+    "language": "TypeScript",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "ente/ente": {
+    "repo": "ente/ente",
+    "description": "💚 End-to-end encrypted cloud for everything.",
+    "stars": 31368,
+    "license": "AGPL-3.0",
+    "language": "Dart",
+    "topics": [
+      "android",
+      "ios",
+      "e2ee",
+      "encryption",
+      "end-to-end-encryption",
+      "google-photos-alternative",
+      "opensource",
+      "photos",
+      "privacy",
+      "privacy-tools"
+    ],
+    "homepage": "https://ente.com",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "ertuil/memos-reminder": {
+    "repo": "ertuil/memos-reminder",
+    "description": "A SMTP reminder for `usememos/memos`. It reads the memos from the `memos`' webhook, and sends reminder E-mails when date/time is detected in it.",
+    "stars": 2,
+    "language": "Go",
+    "topics": [
+      "memos",
+      "usememos",
+      "smtp"
+    ],
+    "pushed": "2024-01-19",
+    "fetched": "2026-12-26"
+  },
+  "evertras/bubble-table": {
+    "repo": "Evertras/bubble-table",
+    "description": "A customizable, interactive table component for the Bubble Tea framework",
+    "stars": 575,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "golang",
+      "go",
+      "bubble-tea",
+      "bubbles",
+      "table",
+      "tui",
+      "bubble"
+    ],
+    "pushed": "2026-11-26",
+    "fetched": "2026-12-26"
+  },
+  "excalidraw/excalidraw": {
+    "repo": "excalidraw/excalidraw",
+    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+    "stars": 138101,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "productivity",
+      "collaboration",
+      "diagrams",
+      "drawing",
+      "whiteboard",
+      "canvas",
+      "hacktoberfest"
+    ],
+    "homepage": "https://excalidraw.com",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "eza-community/eza": {
+    "repo": "eza-community/eza",
+    "description": "A modern alternative to ls",
+    "stars": 24449,
+    "license": "EUPL-1.2",
+    "language": "Rust",
+    "topics": [
+      "color",
+      "command-line",
+      "files",
+      "icons",
+      "ls",
+      "nerd-fonts",
+      "rust",
+      "terminal",
+      "tools",
+      "hacktoberfest"
+    ],
+    "homepage": "https://eza.rocks",
+    "pushed": "2026-08-06",
+    "fetched": "2026-12-26"
+  },
+  "f/prompts.chat": {
+    "repo": "f/prompts.chat",
+    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "stars": 181578,
+    "license": "NOASSERTION",
+    "language": "MDX",
+    "topics": [
+      "chatgpt",
+      "ai",
+      "artificial-intelligence",
+      "awesome-list",
+      "chatgpt-prompts",
+      "claude",
+      "gemini",
+      "gpt",
+      "gpt-4",
+      "llm"
+    ],
+    "homepage": "https://prompts.chat",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "fail2ban/fail2ban": {
+    "repo": "fail2ban/fail2ban",
+    "description": "Daemon to ban hosts that cause multiple authentication errors",
+    "stars": 19371,
+    "license": "NOASSERTION",
+    "language": "Python",
+    "topics": [
+      "linux",
+      "macos",
+      "security",
+      "intrusion-prevention",
+      "fail2ban",
+      "bsd",
+      "gplv2",
+      "python",
+      "ban-hosts",
+      "intrusion-detection"
+    ],
+    "homepage": "http://www.fail2ban.org",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "fairyglade/ly": {
+    "repo": "fairyglade/ly",
+    "description": "A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of https://codeberg.org/fairyglade/ly).",
+    "stars": 7726,
+    "license": "WTFPL",
+    "language": "Zig",
+    "topics": [
+      "linux",
+      "login",
+      "pam",
+      "tui",
+      "zig"
+    ],
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "fastapi/typer": {
+    "repo": "fastapi/typer",
+    "description": "Typer, build great CLIs. Easy to code. Based on Python type hints.",
+    "stars": 20629,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "cli",
+      "click",
+      "python3",
+      "typehints",
+      "terminal",
+      "shell",
+      "python",
+      "typer"
+    ],
+    "homepage": "https://typer.tiangolo.com/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "fastenhealth/fasten-onprem": {
+    "repo": "fastenhealth/fasten-onprem",
+    "description": "Fasten is an open-source, self-hosted, personal/family electronic medical record manager",
+    "stars": 2792,
+    "license": "GPL-3.0",
+    "language": "Go",
+    "topics": [
+      "electronic-health-record",
+      "electronic-medical-record",
+      "emr",
+      "open-source",
+      "personal-health-record",
+      "healthcare"
+    ],
+    "pushed": "2026-02-13",
+    "archived": true,
+    "fetched": "2026-12-26"
+  },
+  "fccview/cronmaster": {
+    "repo": "fccview/cronmaster",
+    "description": "Cronjob management UI with human readable syntax, live logging and log history for your cronjobs.",
+    "stars": 1434,
+    "license": "AGPL-3.0",
+    "language": "TypeScript",
+    "topics": [
+      "cronjob",
+      "cronjob-scheduler",
+      "cronjobs",
+      "task-runner",
+      "task-scheduler"
+    ],
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "filebrowser/filebrowser": {
+    "repo": "filebrowser/filebrowser",
+    "description": "File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files.",
+    "stars": 35800,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "file-browser",
+      "file-manager",
+      "file-sharing",
+      "go",
+      "material-design",
+      "self-hosted",
+      "vue"
+    ],
+    "pushed": "2026-07-31",
+    "archived": true,
+    "fetched": "2026-12-26"
+  },
+  "firecrawl/firecrawl": {
+    "repo": "firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "stars": 224192,
+    "license": "AGPL-3.0",
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "crawler",
+      "markdown",
+      "scraper",
+      "html-to-markdown",
+      "llm",
+      "scraping",
+      "web-crawler",
+      "ai-scraping",
+      "webscraping"
+    ],
+    "homepage": "https://firecrawl.dev",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "floatpane/matcha": {
+    "repo": "floatpane/matcha",
+    "description": "A beautiful and functional email client for your terminal, built with Go and the charming Bubble Tea TUI library. Never leave your command line to check your inbox or send an email again!",
+    "stars": 1290,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "bubbletea",
+      "cli",
+      "email",
+      "email-client",
+      "email-sender",
+      "go",
+      "inbox",
+      "email-cli",
+      "matcha",
+      "tui"
+    ],
+    "homepage": "https://matcha.email",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "garrytan/gstack": {
+    "repo": "garrytan/gstack",
+    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+    "stars": 145874,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "codex"
+    ],
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "getpaseo/paseo": {
+    "repo": "getpaseo/paseo",
+    "description": "Orchestrate multiple coding agents from desktop and mobile",
+    "stars": 28954,
+    "license": "NOASSERTION",
+    "language": "TypeScript",
+    "topics": [
+      "agents",
+      "claude-code",
+      "codex",
+      "opencode",
+      "ade",
+      "copilot",
+      "developer-tools",
+      "mobile",
+      "orchestration",
+      "pi"
+    ],
+    "homepage": "https://paseo.sh",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "getshlink/shlink": {
+    "repo": "getshlink/shlink",
+    "description": "The definitive self-hosted URL shortener",
+    "stars": 5500,
+    "license": "MIT",
+    "language": "PHP",
+    "topics": [
+      "php",
+      "url-shortener",
+      "rest-api",
+      "mezzio",
+      "laminas"
+    ],
+    "homepage": "https://shlink.io",
+    "pushed": "2026-12-20",
+    "fetched": "2026-12-26"
+  },
+  "ggml-org/llama.cpp": {
+    "repo": "ggml-org/llama.cpp",
+    "description": "LLM inference in C/C++",
+    "stars": 140778,
+    "license": "MIT",
+    "language": "C++",
+    "topics": [
+      "ggml"
+    ],
+    "homepage": "https://llama.app",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "ghostty-org/ghostty": {
+    "repo": "ghostty-org/ghostty",
+    "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
+    "stars": 65478,
+    "license": "MIT",
+    "language": "Zig",
+    "homepage": "https://ghostty.org",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "giacomopiccinini/judo": {
+    "repo": "giacomopiccinini/judo",
+    "description": "Multi-database TUI and CLI for ToDo lists",
+    "stars": 125,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "rust",
+      "todolist",
+      "tui",
+      "tui-rs"
+    ],
+    "homepage": "https://crates.io/crates/judo",
+    "pushed": "2026-02-16",
+    "fetched": "2026-12-26"
+  },
+  "git/git": {
+    "repo": "git/git",
+    "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
+    "stars": 64958,
+    "license": "NOASSERTION",
+    "language": "C",
+    "topics": [
+      "c",
+      "shell",
+      "hacktoberfest"
+    ],
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "gohugoio/hugo": {
+    "repo": "gohugoio/hugo",
+    "description": "The world’s fastest framework for building websites.",
+    "stars": 91058,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "go",
+      "hugo",
+      "static-site-generator",
+      "blog-engine",
+      "cms",
+      "content-management-system",
+      "documentation-tool"
+    ],
+    "homepage": "https://gohugo.io",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "gopasspw/gopass": {
+    "repo": "gopasspw/gopass",
+    "description": "The slightly more awesome standard unix password manager for teams",
+    "stars": 7393,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "go",
+      "password-manager",
+      "git",
+      "gpg",
+      "hacktoberfest",
+      "security"
+    ],
+    "homepage": "https://www.gopass.pw/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "gothenburgbitfactory/taskwarrior": {
+    "repo": "GothenburgBitFactory/taskwarrior",
+    "description": "Taskwarrior - Command line Task Management",
+    "stars": 6223,
+    "license": "MIT",
+    "language": "C++",
+    "topics": [
+      "taskwarrior",
+      "todo",
+      "gtd",
+      "task-manager",
+      "to-do-list"
+    ],
+    "homepage": "https://taskwarrior.org",
+    "pushed": "2026-12-21",
+    "fetched": "2026-12-26"
+  },
+  "gothenburgbitfactory/timewarrior": {
+    "repo": "GothenburgBitFactory/timewarrior",
+    "description": "Timewarrior - Commandline Time Tracking and Reporting",
+    "stars": 1682,
+    "license": "MIT",
+    "language": "C++",
+    "topics": [
+      "cli",
+      "timewarrior",
+      "time-tracker",
+      "time-tracking",
+      "timetracker",
+      "timetracking"
+    ],
+    "homepage": "https://timewarrior.net",
+    "pushed": "2026-12-04",
+    "fetched": "2026-12-26"
+  },
+  "gpg/gnupg": {
+    "repo": "gpg/gnupg",
+    "description": "The GNU Privacy Guard. NOTE: Maintainers are not tracking this mirror. Do not make pull requests here, nor comment any commits, submit them usual way to bug tracker (https://www.gnupg.org/documentation/bts.html) or to the mailing list (https://www.gnupg.org/documentation/mailing-lists.html).",
+    "stars": 1024,
+    "license": "GPL-3.0",
+    "language": "C",
+    "topics": [
+      "openpgp"
+    ],
+    "homepage": "https://git.gnupg.org/cgi-bin/gitweb.cgi?p=gnupg.git",
+    "pushed": "2026-12-19",
+    "fetched": "2026-12-26"
+  },
+  "greenpau/caddy-security": {
+    "repo": "greenpau/caddy-security",
+    "description": "🔐 Authentication, Authorization, and Accounting (AAA) App and Plugin for Caddy v2. 💎 Implements Form-Based, Basic, Local, LDAP, OpenID Connect, OAuth 2.0 (Github, Google, Facebook, Okta, etc.), SAML Authentication. MFA/2FA with App Authenticators and Yubico. 💎 Authorization with JWT/PASETO tokens. 🔐",
+    "stars": 2299,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "caddy-plugin",
+      "caddy2",
+      "security",
+      "jwt",
+      "authorization",
+      "authentication",
+      "auth",
+      "paseto",
+      "paseto-tokens",
+      "saml"
+    ],
+    "homepage": "https://authcrunch.com/",
+    "pushed": "2026-12-01",
+    "fetched": "2026-12-26"
+  },
+  "greyaz/themerevision": {
+    "repo": "greyaz/ThemeRevision",
+    "description": "A task-first and high-quality theme for Kanboard. It's also aimed at better mobile experiences, common plugin compatibilities, and customization friendly.",
+    "stars": 71,
+    "license": "MIT",
+    "language": "CSS",
+    "topics": [
+      "dark-theme",
+      "theme",
+      "kanboard",
+      "mobile",
+      "plugin",
+      "kanboard-theme"
+    ],
+    "pushed": "2024-08-21",
+    "archived": true,
+    "fetched": "2026-12-26"
+  },
+  "grishy/any-sync-bundle": {
+    "repo": "grishy/any-sync-bundle",
+    "description": "Anytype Bundle: Prepackaged All-in-One Self-Hosting",
+    "stars": 714,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "docker",
+      "golang",
+      "self-hosted",
+      "all-in-one",
+      "freebsd",
+      "linux",
+      "macos",
+      "anytype",
+      "knowledge"
+    ],
+    "pushed": "2026-12-15",
+    "fetched": "2026-12-26"
+  },
+  "grocy/grocy": {
+    "repo": "grocy/grocy",
+    "description": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries \u0026 household management solution for your home",
+    "stars": 9810,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "self-hosted",
+      "food",
+      "home",
+      "erp",
+      "groceries",
+      "ownyourdata",
+      "grocy",
+      "php",
+      "meal-planner"
+    ],
+    "homepage": "https://grocy.info",
+    "pushed": "2026-12-20",
+    "fetched": "2026-12-26"
+  },
+  "gruns/icecream": {
+    "repo": "gruns/icecream",
+    "description": "🍦 Never use print() to debug again.",
+    "stars": 10110,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "python",
+      "python3",
+      "library",
+      "inspects",
+      "debug",
+      "debugging",
+      "debugging-tool",
+      "print"
+    ],
+    "pushed": "2026-12-13",
+    "fetched": "2026-12-26"
+  },
+  "gtsteffaniak/filebrowser": {
+    "repo": "gtsteffaniak/filebrowser",
+    "description": "📂 Web File Browser",
+    "stars": 9767,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "homepage": "https://filebrowserquantum.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "guludo/timewarrior-balance": {
+    "repo": "guludo/timewarrior-balance",
+    "description": "Get a balance between allotted and spent hours",
+    "stars": 13,
+    "license": "MPL-2.0",
+    "language": "Python",
+    "topics": [
+      "timewarrior"
+    ],
+    "pushed": "2024-04-16",
+    "fetched": "2026-12-26"
+  },
+  "h4ckf0r0day/obscura": {
+    "repo": "h4ckf0r0day/obscura",
+    "description": "The headless browser for AI agents and web scraping",
+    "stars": 44738,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "antidetect",
+      "antidetect-browser",
+      "browser",
+      "browser-automation",
+      "cdp",
+      "headless",
+      "playwright",
+      "puppeteer",
+      "rust"
+    ],
+    "homepage": "https://obscura.sh",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "happier-dev/happier": {
+    "repo": "happier-dev/happier",
+    "description": "Web, Desktop \u0026 Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end encrypted",
+    "stars": 2907,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "codex",
+      "gemini",
+      "opencode",
+      "vibecoding",
+      "ade",
+      "coding-agent",
+      "developer-tools"
+    ],
+    "homepage": "https://happier.dev",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "harelba/q": {
+    "repo": "harelba/q",
+    "description": "q - Run SQL directly on delimited files and multi-file sqlite databases",
+    "stars": 10364,
+    "license": "GPL-3.0",
+    "language": "Python",
+    "topics": [
+      "python",
+      "sql",
+      "cli",
+      "command-line-tool",
+      "textasdata",
+      "q",
+      "qtextasdata",
+      "csv",
+      "tsv",
+      "command-line"
+    ],
+    "homepage": "http://harelba.github.io/q/",
+    "pushed": "2026-02-06",
+    "fetched": "2026-12-26"
+  },
+  "hargata/lubelog": {
+    "repo": "hargata/lubelog",
+    "description": "LubeLogger is a web-based vehicle maintenance and fuel mileage tracker",
+    "stars": 3039,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "fuel-consumption",
+      "vehicle",
+      "vehicles"
+    ],
+    "homepage": "https://lubelogger.com",
+    "pushed": "2026-11-19",
+    "fetched": "2026-12-26"
+  },
+  "helix-editor/helix": {
+    "repo": "helix-editor/helix",
+    "description": "A post-modern modal text editor.",
+    "stars": 47436,
+    "license": "MPL-2.0",
+    "language": "Rust",
+    "topics": [
+      "text-editor",
+      "vim",
+      "rust",
+      "kakoune"
+    ],
+    "homepage": "https://helix-editor.com",
+    "pushed": "2026-11-30",
+    "fetched": "2026-12-26"
+  },
+  "henrygd/beszel": {
+    "repo": "henrygd/beszel",
+    "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
+    "stars": 28428,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "homelab",
+      "monitoring",
+      "self-hosted"
+    ],
+    "homepage": "https://beszel.dev",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "herdrdev/herdr": {
+    "repo": "herdrdev/herdr",
+    "description": "the runtime your coding agents live on",
+    "stars": 56534,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "agent",
+      "agent-orchestration",
+      "ai",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "devtools"
+    ],
+    "homepage": "https://herdr.dev",
+    "pushed": "2026-12-05",
+    "fetched": "2026-12-26"
+  },
+  "hindsightai/hindsight": {
+    "repo": "hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "stars": 76540,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "agentic-ai",
+      "memory",
+      "agents",
+      "ai-memory"
+    ],
+    "homepage": "https://hindsight.ai/oss",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "hkuds/game-anything": {
+    "repo": "HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "stars": 9510,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "browser-games",
+      "edtech",
+      "game-based-learning",
+      "game-development",
+      "game-generation",
+      "llm",
+      "reinforcement-learning",
+      "rl-environment"
+    ],
+    "homepage": "https://agx.cool",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "hkuds/vibe-trading": {
+    "repo": "HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "stars": 43847,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "backtesting",
+      "multi-agent",
+      "quantitative-finance",
+      "trading",
+      "ai-agent",
+      "algorithmic-trading",
+      "fintech",
+      "llm",
+      "mcp",
+      "python"
+    ],
+    "homepage": "https://vibetrading.wiki/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "horizon-rust/horizon": {
+    "repo": "horizon-rust/horizon",
+    "description": "Minecraft 26.4 rewritten in Rust.",
+    "stars": 16136,
+    "license": "LGPL-3.0",
+    "language": "Rust",
+    "topics": [
+      "game-engine",
+      "linux",
+      "minecraft",
+      "reimplementation",
+      "rust",
+      "vulkan",
+      "wgpu",
+      "gamedev",
+      "minecraft-java",
+      "voxel"
+    ],
+    "homepage": "https://playhorizon.dev",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "hpjansson/chafa": {
+    "repo": "hpjansson/chafa",
+    "description": "📺🗿 Terminal graphics for the 21st century.",
+    "stars": 5497,
+    "license": "LGPL-3.0",
+    "language": "C",
+    "topics": [
+      "ansi",
+      "terminal-graphics",
+      "terminal-based",
+      "image-processing",
+      "images",
+      "image-viewer",
+      "terminal",
+      "graphics",
+      "graphics-library",
+      "cli"
+    ],
+    "homepage": "https://hpjansson.org/chafa/",
+    "pushed": "2026-11-15",
+    "fetched": "2026-12-26"
+  },
+  "httpie/cli": {
+    "repo": "httpie/cli",
+    "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins \u0026 more.",
+    "stars": 38767,
+    "license": "BSD-3-Clause",
+    "language": "Python",
+    "topics": [
+      "http",
+      "cli",
+      "client",
+      "terminal",
+      "web",
+      "json",
+      "development",
+      "rest",
+      "debugging",
+      "python"
+    ],
+    "homepage": "https://httpie.io",
+    "pushed": "2024-12-17",
+    "fetched": "2026-12-26"
+  },
+  "iib0011/omni-tools": {
+    "repo": "iib0011/omni-tools",
+    "description": "Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utilities right from your browser!",
+    "stars": 10996,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "react",
+      "tools",
+      "devtools",
+      "converter",
+      "developer-tools",
+      "productivity",
+      "typescript",
+      "alternative",
+      "good-first-issue",
+      "javascript"
+    ],
+    "homepage": "https://omnitools.app",
+    "pushed": "2026-12-07",
+    "fetched": "2026-12-26"
+  },
+  "isaacs4m/taskwarrior-purge": {
+    "repo": "isaacs4m/taskwarrior-purge",
+    "description": "A small script that purge all tasks from taskwarrior that are completed or deleted.",
+    "stars": 3,
+    "license": "GPL-3.0",
+    "language": "Shell",
+    "pushed": "2021-01-28",
+    "fetched": "2026-12-26"
+  },
+  "janestreet/agent_skills": {
+    "repo": "janestreet/agent_skills",
+    "description": "Agent skills",
+    "stars": 21729,
+    "license": "MIT",
+    "pushed": "2026-11-30",
+    "fetched": "2026-12-26"
+  },
+  "jesseduffield/lazygit": {
+    "repo": "jesseduffield/lazygit",
+    "description": "simple terminal UI for git commands",
+    "stars": 84715,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "cli",
+      "git",
+      "terminal"
+    ],
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "jettchent/timeblok": {
+    "repo": "JettChenT/timeblok",
+    "description": "The programming language for calendars",
+    "stars": 104,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "calendar",
+      "compiler",
+      "dsl",
+      "language",
+      "productivity",
+      "rust"
+    ],
+    "pushed": "2023-05-22",
+    "fetched": "2026-12-26"
+  },
+  "jgraph/drawio-desktop": {
+    "repo": "jgraph/drawio-desktop",
+    "description": "Official electron build of draw.io",
+    "stars": 64627,
+    "license": "GPL-3.0",
+    "language": "JavaScript",
+    "topics": [
+      "javascript-applications",
+      "electron-app",
+      "graphics",
+      "diagram-editor"
+    ],
+    "homepage": "https://www.diagrams.net",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "johnkerl/miller": {
+    "repo": "johnkerl/miller",
+    "description": "Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON",
+    "stars": 10079,
+    "license": "NOASSERTION",
+    "language": "Go",
+    "topics": [
+      "data-processing",
+      "data-cleaning",
+      "csv",
+      "streaming-data",
+      "streaming-algorithms",
+      "tsv",
+      "json",
+      "json-data",
+      "data-reduction",
+      "statistical-analysis"
+    ],
+    "homepage": "https://miller.readthedocs.io",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "jorgerojas26/lazysql": {
+    "repo": "jorgerojas26/lazysql",
+    "description": "A cross-platform TUI database management tool written in Go.",
+    "stars": 4494,
+    "license": "MIT",
+    "language": "Go",
+    "pushed": "2026-12-09",
+    "fetched": "2026-12-26"
+  },
+  "josephernest/writing": {
+    "repo": "josephernest/writing",
+    "description": "Writing is a lightweight distraction-free text editor, in the browser (Markdown and LaTeX supported).",
+    "stars": 1118,
+    "language": "JavaScript",
+    "homepage": "https://josephernest.github.io/writing/",
+    "pushed": "2023-08-20",
+    "fetched": "2026-12-26"
+  },
+  "jqlang/jq": {
+    "repo": "jqlang/jq",
+    "description": "Command-line JSON processor",
+    "stars": 36545,
+    "license": "NOASSERTION",
+    "language": "C",
+    "topics": [
+      "jq"
+    ],
+    "homepage": "https://jqlang.org",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "jrnl-org/jrnl": {
+    "repo": "jrnl-org/jrnl",
+    "description": "Collect your thoughts and notes without leaving the command line.",
+    "stars": 7384,
+    "license": "GPL-3.0",
+    "language": "Python",
+    "topics": [
+      "journal",
+      "jrnl",
+      "python",
+      "journal-application",
+      "note-taking",
+      "notes",
+      "encrypted",
+      "shell",
+      "productivity",
+      "cli"
+    ],
+    "homepage": "https://jrnl.sh",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "juliusbrussee/caveman": {
+    "repo": "JuliusBrussee/caveman",
+    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+    "stars": 128832,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "ai",
+      "anthropic",
+      "caveman",
+      "claude",
+      "claude-code",
+      "llm",
+      "meme",
+      "prompt-engineering",
+      "skill",
+      "tokens"
+    ],
+    "homepage": "https://docs.caveman.so/caveman",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "junegunn/fzf": {
+    "repo": "junegunn/fzf",
+    "description": ":cherry_blossom: A command-line fuzzy finder",
+    "stars": 85028,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "fzf",
+      "go",
+      "bash",
+      "zsh",
+      "fish",
+      "vim",
+      "neovim",
+      "cli",
+      "unix",
+      "tmux"
+    ],
+    "homepage": "https://junegunn.github.io/fzf/",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "kata-containers/kata-containers": {
+    "repo": "kata-containers/kata-containers",
+    "description": "Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload isolation and security advantages of VMs. https://katacontainers.io/",
+    "stars": 9403,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "kvm",
+      "virtualization",
+      "containers",
+      "kubernetes",
+      "k8s",
+      "virtual-machine",
+      "qemu",
+      "firecracker",
+      "oci",
+      "cri-o"
+    ],
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "kdl-org/kdl-rs": {
+    "repo": "kdl-org/kdl-rs",
+    "description": "Rust parser for KDL",
+    "stars": 538,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "kdl",
+      "rust"
+    ],
+    "homepage": "https://docs.rs/kdl",
+    "pushed": "2026-10-15",
+    "fetched": "2026-12-26"
+  },
+  "kellyjonbrazil/jtbl": {
+    "repo": "kellyjonbrazil/jtbl",
+    "description": "CLI tool to convert JSON and JSON Lines to terminal, CSV, HTTP, and markdown tables",
+    "stars": 347,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "json",
+      "tables",
+      "layout",
+      "terminal",
+      "json-lines",
+      "command-line",
+      "cli",
+      "command-line-tool",
+      "bash",
+      "scripting"
+    ],
+    "pushed": "2024-04-02",
+    "fetched": "2026-12-26"
+  },
+  "kilo-org/kilocode": {
+    "repo": "Kilo-Org/kilocode",
+    "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
+    "stars": 28410,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "ai-coding",
+      "vscode",
+      "vscode-extension",
+      "ai-developer-tools",
+      "chatgpt",
+      "claude",
+      "gemini",
+      "sonnet",
+      "ai",
+      "ai-age"
+    ],
+    "homepage": "https://kilo.ai/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "kiwiz/gkeepapi": {
+    "repo": "kiwiz/gkeepapi",
+    "description": "An unofficial client for the Google Keep API.",
+    "stars": 1803,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "google-keep",
+      "python",
+      "google-api"
+    ],
+    "pushed": "2026-01-05",
+    "fetched": "2026-12-26"
+  },
+  "klaudiosinani/taskbook": {
+    "repo": "klaudiosinani/taskbook",
+    "description": "Tasks, boards \u0026 notes for the command-line habitat",
+    "stars": 9351,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "task",
+      "todo",
+      "board",
+      "note",
+      "cli"
+    ],
+    "homepage": "https://klaudiosinani.com/taskbook",
+    "pushed": "2025-11-03",
+    "fetched": "2026-12-26"
+  },
+  "kohei-wada/taskdog": {
+    "repo": "Kohei-Wada/taskdog",
+    "description": "Terminal task manager with intelligent schedule optimization.Keyboard-only. No dragging, no micromanagement.",
+    "stars": 373,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "python",
+      "task-management",
+      "tui",
+      "click",
+      "fastapi",
+      "makefile",
+      "mcp",
+      "textual",
+      "uv",
+      "claude-code"
+    ],
+    "homepage": "https://kohei-wada.github.io/taskdog/",
+    "pushed": "2026-12-22",
+    "fetched": "2026-12-26"
+  },
+  "kozea/radicale": {
+    "repo": "Kozea/Radicale",
+    "description": "A simple CalDAV (calendar) and CardDAV (contact) server.",
+    "stars": 5345,
+    "license": "GPL-3.0",
+    "language": "Python",
+    "topics": [
+      "python",
+      "caldav",
+      "icalendar",
+      "carddav"
+    ],
+    "homepage": "https://radicale.org",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "lebrice/simpleparsing": {
+    "repo": "lebrice/SimpleParsing",
+    "description": "Simple, Elegant, Typed Argument Parsing with argparse",
+    "stars": 553,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "dataclasses",
+      "python",
+      "argument-parsing",
+      "argparse",
+      "argparse-alternative"
+    ],
+    "pushed": "2026-12-15",
+    "fetched": "2026-12-26"
+  },
+  "lewisorton/tailremote": {
+    "repo": "LewisOrton/tailremote",
+    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale \u0026 LAN.",
+    "stars": 17207,
+    "license": "AGPL-3.0",
+    "language": "C",
+    "topics": [
+      "hevc",
+      "low-latency",
+      "macos",
+      "remote-desktop",
+      "screen-sharing",
+      "self-hosted",
+      "tailscale",
+      "virtual-display",
+      "webrtc",
+      "windows"
+    ],
+    "homepage": "https://tailremote.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "libfuse/sshfs": {
+    "repo": "libfuse/sshfs",
+    "description": "A network filesystem client to connect to SSH servers",
+    "stars": 7795,
+    "license": "GPL-2.0",
+    "language": "C",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "libracoder/kiri": {
+    "repo": "libracoder/kiri",
+    "description": "Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.",
+    "stars": 19111,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "containers",
+      "docker",
+      "kubernetes",
+      "linux",
+      "macos",
+      "oci",
+      "windows"
+    ],
+    "homepage": "https://runkiri.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "librechat-ai/librechat": {
+    "repo": "LibreChat-AI/LibreChat",
+    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models \u0026 more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice \u0026 Image Generation, and secure multi-user access. Every AI for Everyone.",
+    "stars": 48616,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "librechat",
+      "anthropic",
+      "claude",
+      "openai",
+      "gemini",
+      "deepseek",
+      "mcp",
+      "agentic-ai",
+      "ai-agents"
+    ],
+    "homepage": "https://librechat.ai/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "lifailon/lazyjournal": {
+    "repo": "Lifailon/lazyjournal",
+    "description": "TUI for searching and viewing logs from journald, auditd, the file system, Docker and Podman containers, Compose stacks, and Kubernetes pods. It supports log highlighting and several filtering modes.",
+    "stars": 1472,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "go",
+      "journal",
+      "journalctl",
+      "tui",
+      "log-analysis",
+      "log-parser",
+      "log-viewer",
+      "gocui",
+      "syslog",
+      "docker-logs"
+    ],
+    "homepage": "https://pkg.go.dev/github.com/Lifailon/lazyjournal",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "lobehub/lobehub": {
+    "repo": "lobehub/lobehub",
+    "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+    "stars": 86937,
+    "license": "NOASSERTION",
+    "language": "TypeScript",
+    "topics": [
+      "agent",
+      "mcp",
+      "agent-harness",
+      "agent-collaboration",
+      "skills",
+      "loop-engineering",
+      "proactive-agent",
+      "super-agent",
+      "personal-assistant",
+      "task-management"
+    ],
+    "homepage": "https://lobehub.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "logdyhq/logdy-core": {
+    "repo": "logdyhq/logdy-core",
+    "description": "Realtime log viewer with web UI, tail -f for logs with a web interface browser.",
+    "stars": 2328,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "log",
+      "logger",
+      "logging",
+      "logging-library",
+      "logging-server",
+      "logs",
+      "developer-experience",
+      "log-viewer",
+      "logs-view",
+      "logviewer"
+    ],
+    "homepage": "https://logdy.dev",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "louislam/dockge": {
+    "repo": "louislam/dockge",
+    "description": "A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager",
+    "stars": 25053,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "docker",
+      "docker-compose",
+      "docker-stack",
+      "docker-stack-deploy",
+      "responsive",
+      "self-hosted",
+      "selfhosted",
+      "single-page-app",
+      "socket-io",
+      "webapp"
+    ],
+    "homepage": "https://dockge.kuma.pet",
+    "pushed": "2026-10-23",
+    "fetched": "2026-12-26"
+  },
+  "louislam/uptime-kuma": {
+    "repo": "louislam/uptime-kuma",
+    "description": "A fancy self-hosted monitoring tool",
+    "stars": 95942,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "uptime",
+      "monitoring",
+      "docker",
+      "selfhosted",
+      "self-hosted",
+      "single-page-app",
+      "webapp",
+      "responsive",
+      "websocket",
+      "socket-io"
+    ],
+    "homepage": "https://uptime.kuma.pet",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "lowcoder-org/lowcoder": {
+    "repo": "lowcoder-org/lowcoder",
+    "description": "🔥 🔥 🔥 The Open Source Retool, Tooljet and Appsmith Alternative",
+    "stars": 1633,
+    "license": "AGPL-3.0",
+    "language": "TypeScript",
+    "topics": [
+      "app-editor",
+      "admin-panel",
+      "api-rest",
+      "application",
+      "customer-application",
+      "lowcode-editor",
+      "mobile-web",
+      "rapid-development"
+    ],
+    "homepage": "https://www.lowcoder.cloud/",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "lucc/khard": {
+    "repo": "lucc/khard",
+    "description": "Console vcard client",
+    "stars": 675,
+    "license": "GPL-3.0",
+    "language": "Python",
+    "topics": [
+      "address-book",
+      "cli",
+      "vcard"
+    ],
+    "homepage": "https://khard.readthedocs.io/en/latest/",
+    "pushed": "2026-12-22",
+    "fetched": "2026-12-26"
+  },
+  "maaslalani/sheets": {
+    "repo": "maaslalani/sheets",
+    "description": "Terminal based spreadsheet tool",
+    "stars": 2342,
+    "license": "MIT",
+    "language": "Go",
+    "pushed": "2026-07-18",
+    "fetched": "2026-12-26"
+  },
+  "magnitudedev/magnitude": {
+    "repo": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "stars": 25385,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "homepage": "https://magnitude.dev",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "mainframev/bastian": {
+    "repo": "mainframev/bastian",
+    "description": "Make documentation a pleasure to read, right in your terminal: a Markdown reader and file browser TUI",
+    "stars": 5,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "cli",
+      "markdown",
+      "ratatui",
+      "rust",
+      "terminal",
+      "tui"
+    ],
+    "homepage": "https://crates.io/crates/bastian",
+    "pushed": "2026-10-22",
+    "fetched": "2026-12-26"
+  },
+  "marktext/marktext": {
+    "repo": "marktext/marktext",
+    "description": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows.",
+    "stars": 65314,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "macos",
+      "typewriter-mode",
+      "electron",
+      "markdown",
+      "editor",
+      "mac",
+      "windows",
+      "linux",
+      "source-code",
+      "focus-mode"
+    ],
+    "homepage": "https://www.marktext.me",
+    "pushed": "2026-12-16",
+    "fetched": "2026-12-26"
+  },
+  "matejak/argbash": {
+    "repo": "matejak/argbash",
+    "description": "Bash argument parsing code generator",
+    "stars": 1487,
+    "license": "NOASSERTION",
+    "language": "M4",
+    "topics": [
+      "argument-parsing",
+      "shell-scripts",
+      "code-generator"
+    ],
+    "homepage": "https://argbash.dev",
+    "pushed": "2026-10-25",
+    "fetched": "2026-12-26"
+  },
+  "mathesar-foundation/mathesar": {
+    "repo": "mathesar-foundation/mathesar",
+    "description": "An intuitive spreadsheet-like interface that lets users of all technical skill levels view, edit, query, and collaborate on Postgres data directly. 100% open source and self hosted, with native Postgres access control.",
+    "stars": 5216,
+    "license": "GPL-3.0",
+    "language": "TypeScript",
+    "topics": [
+      "python",
+      "django",
+      "javascript",
+      "typescript",
+      "svelte",
+      "sveltejs",
+      "postgresql",
+      "postgres",
+      "database-management",
+      "database-gui"
+    ],
+    "homepage": "https://mathesar.org/",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "mattpocock/skills": {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "stars": 357832,
+    "license": "MIT",
+    "language": "Shell",
+    "homepage": "https://aihero.dev/skills",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "mauricenino/dashdot": {
+    "repo": "MauriceNino/dashdot",
+    "description": "A simple, modern server dashboard, primarily used by smaller private servers",
+    "stars": 3758,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "server",
+      "dashboard",
+      "glassmorphism",
+      "monitoring",
+      "docker",
+      "nodejs",
+      "react"
+    ],
+    "homepage": "https://getdashdot.com/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "max-baz/yubikey-touch-detector": {
+    "repo": "max-baz/yubikey-touch-detector",
+    "description": "A tool to detect when your YubiKey is waiting for a touch (to send notification or display a visual indicator on the screen)",
+    "stars": 561,
+    "license": "ISC",
+    "language": "Go",
+    "topics": [
+      "yubikey",
+      "golang",
+      "u2f",
+      "openpgp",
+      "touch",
+      "webauthn",
+      "go",
+      "gpg",
+      "ssh",
+      "notifier"
+    ],
+    "pushed": "2026-09-20",
+    "fetched": "2026-12-26"
+  },
+  "maybe-finance/maybe": {
+    "repo": "maybe-finance/maybe",
+    "description": "The personal finance app for everyone",
+    "stars": 54134,
+    "license": "AGPL-3.0",
+    "language": "Ruby",
+    "topics": [
+      "finance",
+      "personal-finance",
+      "postgresql",
+      "hotwire",
+      "ruby",
+      "ruby-on-rails",
+      "stimulusjs",
+      "turbo"
+    ],
+    "pushed": "2025-07-24",
+    "archived": true,
+    "fetched": "2026-12-26"
+  },
+  "meta/watchman": {
+    "repo": "meta/watchman",
+    "description": "Watches files and records, or triggers actions, when they change. ",
+    "stars": 13793,
+    "license": "MIT",
+    "language": "C++",
+    "homepage": "https://meta.github.io/watchman/",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "microsoft/ai-agents-for-beginners": {
+    "repo": "microsoft/ai-agents-for-beginners",
+    "description": "18 Lessons to Get Started Building AI Agents",
+    "stars": 84145,
+    "license": "MIT",
+    "language": "Jupyter Notebook",
+    "topics": [
+      "agentic-ai",
+      "agentic-framework",
+      "agentic-rag",
+      "ai-agents",
+      "ai-agents-framework",
+      "autogen",
+      "generative-ai",
+      "semantic-kernel",
+      "foundry",
+      "foundry-local"
+    ],
+    "homepage": "https://aka.ms/ai-agents-beginners",
+    "pushed": "2026-12-19",
+    "fetched": "2026-12-26"
+  },
+  "mikefarah/yq": {
+    "repo": "mikefarah/yq",
+    "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL  and properties processor",
+    "stars": 16523,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "yaml-processor",
+      "yaml",
+      "cli",
+      "golang",
+      "splat",
+      "devops-tools",
+      "portable",
+      "bash",
+      "xml",
+      "json"
+    ],
+    "homepage": "https://mikefarah.gitbook.io/yq/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "mintplex-labs/anything-llm": {
+    "repo": "Mintplex-Labs/anything-llm",
+    "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
+    "stars": 69630,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "rag",
+      "localai",
+      "vector-database",
+      "llm",
+      "ai-agents",
+      "multimodal",
+      "agent-harness",
+      "agentic-ai",
+      "hermes-agent",
+      "local-ai"
+    ],
+    "homepage": "https://anythingllm.com",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "mkaz/termgraph": {
+    "repo": "mkaz/termgraph",
+    "description": "A Python command-line and library that draws basic graphs in the terminal",
+    "stars": 3300,
+    "license": "MIT",
+    "language": "Python",
+    "pushed": "2026-11-20",
+    "fetched": "2026-12-26"
+  },
+  "moby/moby": {
+    "repo": "moby/moby",
+    "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+    "stars": 72505,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "docker",
+      "containers",
+      "go",
+      "golang"
+    ],
+    "homepage": "https://mobyproject.org/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "msitarzewski/agency-agents": {
+    "repo": "msitarzewski/agency-agents",
+    "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+    "stars": 178176,
+    "license": "MIT",
+    "language": "Shell",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "mufeez-amjad/avail": {
+    "repo": "mufeez-amjad/avail",
+    "description": "Find available times between all your calendars",
+    "stars": 51,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "calendar",
+      "cli"
+    ],
+    "pushed": "2023-01-09",
+    "fetched": "2026-12-26"
+  },
+  "mullvad/mullvadvpn-app": {
+    "repo": "mullvad/mullvadvpn-app",
+    "description": "The Mullvad VPN client app for desktop and mobile",
+    "stars": 7973,
+    "license": "GPL-3.0",
+    "language": "Rust",
+    "topics": [
+      "rust",
+      "electron",
+      "nodejs",
+      "vpn",
+      "wireguard",
+      "gotatun",
+      "android",
+      "ios"
+    ],
+    "homepage": "https://mullvad.net/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "nats-io/natscli": {
+    "repo": "nats-io/natscli",
+    "description": "The NATS Command Line Interface",
+    "stars": 841,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "pushed": "2026-12-16",
+    "fetched": "2026-12-26"
+  },
+  "navidrome/navidrome": {
+    "repo": "navidrome/navidrome",
+    "description": "🎧 Your Personal Streaming Service ",
+    "stars": 25565,
+    "license": "GPL-3.0",
+    "language": "Go",
+    "topics": [
+      "music",
+      "subsonic-server",
+      "subsonic",
+      "music-server",
+      "airsonic",
+      "streaming-audio",
+      "streaming-api",
+      "madsonic",
+      "streamer",
+      "self-hosted"
+    ],
+    "homepage": "https://www.navidrome.org",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "ncarlier/webhookd": {
+    "repo": "ncarlier/webhookd",
+    "description": "A minimalist, powerful webhook server designed to easily trigger shell scripts and run external processes via HTTP requests.",
+    "stars": 1105,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "webhook",
+      "go",
+      "ci",
+      "cd",
+      "continuous-integration",
+      "continuous-deployment",
+      "shell-script",
+      "bash",
+      "api-rest",
+      "webhook-server"
+    ],
+    "pushed": "2026-12-22",
+    "fetched": "2026-12-26"
+  },
+  "nicotsx/zerobyte": {
+    "repo": "nicotsx/zerobyte",
+    "description": "Backup automation for self-hosters. Built on top of restic",
+    "stars": 7566,
+    "license": "AGPL-3.0",
+    "language": "TypeScript",
+    "topics": [
+      "backup",
+      "backup-utility",
+      "restic",
+      "self-hosted"
+    ],
+    "homepage": "https://zerobyte.app",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "niko1221/strata": {
+    "repo": "Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "stars": 69474,
+    "license": "MIT",
+    "language": "C++",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "niri-wm/niri": {
+    "repo": "niri-wm/niri",
+    "description": "A scrollable-tiling Wayland compositor.",
+    "stars": 29757,
+    "license": "GPL-3.0",
+    "language": "Rust",
+    "topics": [
+      "rust",
+      "smithay",
+      "tiling-window-manager",
+      "wayland",
+      "wayland-compositor"
+    ],
+    "homepage": "https://niri-wm.github.io/niri/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "nousresearch/hermes-agent": {
+    "repo": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "stars": 276364,
+    "license": "NOASSERTION",
+    "language": "Python",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "llm",
+      "anthropic",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "hermes"
+    ],
+    "homepage": "https://hermesagent.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "ohmjs/ohm": {
+    "repo": "ohmjs/ohm",
+    "description": "A library and language for building parsers, interpreters, compilers, etc.",
+    "stars": 5560,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "parsing",
+      "peg",
+      "grammars",
+      "parser",
+      "javascript",
+      "typescript",
+      "compiler"
+    ],
+    "pushed": "2026-12-03",
+    "fetched": "2026-12-26"
+  },
+  "olalie/tapmap": {
+    "repo": "olalie/tapmap",
+    "description": "Watch your computer connect across the internet in real time. Discover the world behind your apps.",
+    "stars": 1901,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "network-visualization",
+      "python",
+      "geolocation",
+      "docker",
+      "dash",
+      "plotly",
+      "real-time",
+      "interactive-map",
+      "internet-observability"
+    ],
+    "homepage": "https://olalie.github.io/tapmap/",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "olivetin/olivetin": {
+    "repo": "OliveTin/OliveTin",
+    "description": "OliveTin gives safe and simple access to predefined shell commands from a web interface. ",
+    "stars": 3934,
+    "license": "AGPL-3.0",
+    "language": "Go",
+    "topics": [
+      "linux",
+      "homeautomation",
+      "selfhosted",
+      "sysadmin",
+      "service",
+      "api",
+      "container",
+      "maturity-prod"
+    ],
+    "homepage": "https://olivetin.app",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "ollama/ollama": {
+    "repo": "ollama/ollama",
+    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "stars": 191474,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "llama",
+      "llm",
+      "llms",
+      "go",
+      "golang",
+      "ollama",
+      "mistral",
+      "gemma",
+      "deepseek",
+      "qwen"
+    ],
+    "homepage": "https://ollama.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "open-webui/open-webui": {
+    "repo": "open-webui/open-webui",
+    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+    "stars": 162143,
+    "license": "NOASSERTION",
+    "language": "Svelte",
+    "topics": [
+      "ollama",
+      "ollama-webui",
+      "llm",
+      "webui",
+      "self-hosted",
+      "llm-ui",
+      "llm-webui",
+      "llms",
+      "rag",
+      "ai"
+    ],
+    "homepage": "https://openwebui.com",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "openai/codex": {
+    "repo": "openai/codex",
+    "description": "Coding agent that runs in your terminal",
+    "stars": 140124,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "openclaw/openclaw": {
+    "repo": "openclaw/openclaw",
+    "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "stars": 396846,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "assistant",
+      "own-your-data",
+      "personal",
+      "crustacean",
+      "molty",
+      "openclaw"
+    ],
+    "homepage": "https://openclaw.ai",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "openobserve/openobserve": {
+    "repo": "openobserve/openobserve",
+    "description": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
+    "stars": 23515,
+    "license": "AGPL-3.0",
+    "language": "TypeScript",
+    "topics": [
+      "logs",
+      "metrics",
+      "traces",
+      "analytics",
+      "elasticsearch",
+      "jaeger",
+      "log-analytics",
+      "log-management",
+      "prometheus",
+      "log-search"
+    ],
+    "homepage": "https://openobserve.ai",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "openssh/openssh-portable": {
+    "repo": "openssh/openssh-portable",
+    "description": "Portable OpenSSH",
+    "stars": 4268,
+    "license": "NOASSERTION",
+    "language": "C",
+    "topics": [
+      "c",
+      "security",
+      "login",
+      "file-sharing",
+      "cryptography",
+      "keychain"
+    ],
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "oppiliappan/dijo": {
+    "repo": "oppiliappan/dijo",
+    "description": "scriptable, curses-based, digital habit tracker",
+    "stars": 2922,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "rust",
+      "tracker",
+      "tui"
+    ],
+    "pushed": "2024-08-13",
+    "fetched": "2026-12-26"
+  },
+  "panniantong/agent-reach": {
+    "repo": "Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read \u0026 search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "stars": 124330,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "agent-infrastructure",
+      "ai-agent",
+      "ai-search",
+      "automation",
+      "bilibili",
+      "claude-code",
+      "cli",
+      "cursor",
+      "free-api",
+      "llm-tools"
+    ],
+    "homepage": "https://agent-reach.ai",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "part-db/part-db-server": {
+    "repo": "Part-DB/Part-DB-server",
+    "description": "Part-DB is an Open source inventory management system for your electronic components",
+    "stars": 1895,
+    "license": "AGPL-3.0",
+    "language": "PHP",
+    "topics": [
+      "part-db",
+      "symfony",
+      "electronics",
+      "php",
+      "mysql",
+      "database",
+      "symfony-application",
+      "inventory",
+      "inventory-management",
+      "inventory-management-system"
+    ],
+    "homepage": "https://docs.part-db.de/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "pcloud/console-client": {
+    "repo": "pCloud/console-client",
+    "stars": 522,
+    "language": "C",
+    "pushed": "2026-06-10",
+    "fetched": "2026-12-26"
+  },
+  "penk/penkesu": {
+    "repo": "penk/penkesu",
+    "description": "Penkesu Computer - A Homebrew Retro-style Handheld PC",
+    "stars": 2191,
+    "license": "MIT",
+    "homepage": "https://penkesu.computer",
+    "pushed": "2023-06-29",
+    "fetched": "2026-12-26"
+  },
+  "pest-parser/pest": {
+    "repo": "pest-parser/pest",
+    "description": "The Elegant Parser",
+    "stars": 5439,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "peg",
+      "rust",
+      "parsing"
+    ],
+    "homepage": "https://pest.rs",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "phw/peek": {
+    "repo": "phw/peek",
+    "description": "Simple animated GIF screen recorder with an easy to use interface",
+    "stars": 10538,
+    "license": "GPL-3.0",
+    "language": "Vala",
+    "topics": [
+      "linux",
+      "gif-recorder",
+      "gtk3",
+      "gnome",
+      "screencast",
+      "vala",
+      "wayland",
+      "gif",
+      "webm",
+      "apng"
+    ],
+    "pushed": "2025-09-24",
+    "archived": true,
+    "fetched": "2026-12-26"
+  },
+  "pingdotgg/t3code": {
+    "repo": "pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "stars": 112923,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "agent-orchestration",
+      "agents",
+      "ai",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "code",
+      "vibe-coding"
+    ],
+    "homepage": "https://t3.codes",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "ploopyco/mini-trackball": {
+    "repo": "ploopyco/mini-trackball",
+    "description": "A small, open-source trackball, powered by QMK.",
+    "stars": 255,
+    "license": "NOASSERTION",
+    "pushed": "2024-12-11",
+    "fetched": "2026-12-26"
+  },
+  "pocket-id/pocket-id": {
+    "repo": "pocket-id/pocket-id",
+    "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+    "stars": 11258,
+    "license": "BSD-2-Clause",
+    "language": "Go",
+    "topics": [
+      "idp",
+      "oidc",
+      "passkeys",
+      "self-hosted",
+      "authentication",
+      "authorization",
+      "oauth2",
+      "security"
+    ],
+    "homepage": "https://pocket-id.org",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "pocketbase/pocketbase": {
+    "repo": "pocketbase/pocketbase",
+    "description": "Open Source realtime backend in 1 file",
+    "stars": 61617,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "authentication",
+      "backend",
+      "realtime",
+      "golang"
+    ],
+    "homepage": "https://pocketbase.io",
+    "pushed": "2026-10-26",
+    "archived": true,
+    "fetched": "2026-12-26"
+  },
+  "podman-container-tools/podman": {
+    "repo": "podman-container-tools/podman",
+    "description": "Podman: A tool for managing OCI containers and pods.",
+    "stars": 33612,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "topics": [
+      "containers",
+      "docker",
+      "kubernetes",
+      "linux",
+      "oci"
+    ],
+    "homepage": "https://podman.io",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "prayag2/konsave": {
+    "repo": "Prayag2/konsave",
+    "description": "A command line program written in Python to let you backup your dotfiles and switch to other ones in an instant. Works out-of-the box on KDE Plasma!",
+    "stars": 1598,
+    "license": "GPL-3.0",
+    "language": "Python",
+    "topics": [
+      "kde-plasma-customizatios",
+      "konsave",
+      "linux",
+      "kde",
+      "plasma",
+      "kde-plasma",
+      "plasma-5",
+      "customization",
+      "desktop-environment",
+      "backup"
+    ],
+    "homepage": "https://pypi.org/project/Konsave/",
+    "pushed": "2026-01-30",
+    "fetched": "2026-12-26"
+  },
+  "pubkey/rxdb": {
+    "repo": "pubkey/rxdb",
+    "description": "The local-first database that runs on every JS runtime and replicates with your existing backend - no vendor, no lock-in - https://rxdb.info/",
+    "stars": 23469,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "topics": [
+      "database",
+      "nosql",
+      "nodejs",
+      "couchdb",
+      "react-native",
+      "pouchdb",
+      "realtime-database",
+      "realtime",
+      "graphql",
+      "rxdb"
+    ],
+    "homepage": "https://rxdb.info/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "pythops/bluetui": {
+    "repo": "pythops/bluetui",
+    "description": "🛜 TUI for managing bluetooth on Linux",
+    "stars": 3102,
+    "license": "GPL-3.0",
+    "language": "Rust",
+    "topics": [
+      "bluetooth",
+      "bluez",
+      "linux",
+      "ratatui",
+      "rust",
+      "tui"
+    ],
+    "pushed": "2026-11-23",
+    "fetched": "2026-12-26"
+  },
+  "pythops/impala": {
+    "repo": "pythops/impala",
+    "description": "🛜 TUI for managing wifi on Linux",
+    "stars": 2911,
+    "license": "GPL-3.0",
+    "language": "Rust",
+    "topics": [
+      "iwd",
+      "ratatui",
+      "tui",
+      "wifi",
+      "linux",
+      "wireless",
+      "rust"
+    ],
+    "pushed": "2026-12-06",
+    "fetched": "2026-12-26"
+  },
+  "qbittorrent/docker-qbittorrent-nox": {
+    "repo": "qbittorrent/docker-qbittorrent-nox",
+    "description": "Official qbittorrent-nox docker image",
+    "stars": 449,
+    "license": "GPL-3.0",
+    "language": "Dockerfile",
+    "topics": [
+      "docker",
+      "docker-compose",
+      "qbittorrent"
+    ],
+    "homepage": "https://hub.docker.com/r/qbittorrentofficial/qbittorrent-nox",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "qbittorrent/qbittorrent": {
+    "repo": "qbittorrent/qBittorrent",
+    "description": "qBittorrent BitTorrent client",
+    "stars": 43110,
+    "license": "NOASSERTION",
+    "language": "C++",
+    "topics": [
+      "c-plus-plus",
+      "bittorrent",
+      "torrent",
+      "crossplatform",
+      "bittorrent-client",
+      "torrent-client"
+    ],
+    "homepage": "https://www.qbittorrent.org",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "qmk/qmk_firmware": {
+    "repo": "qmk/qmk_firmware",
+    "description": "Open-source keyboard firmware for Atmel AVR and Arm USB families",
+    "stars": 20886,
+    "license": "GPL-2.0",
+    "language": "C",
+    "topics": [
+      "keyboard-firmware",
+      "c",
+      "olkb",
+      "ergodox-ez",
+      "clueboard",
+      "qmk",
+      "keyboard-support",
+      "c-plus-plus",
+      "atmel-avr"
+    ],
+    "homepage": "https://qmk.fm",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "qwenlm/qwen-code": {
+    "repo": "QwenLM/qwen-code",
+    "description": "Open-source AI coding agent for terminal, IDE, desktop, browser \u0026 chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) \u0026 SDK.",
+    "stars": 31596,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "topics": [
+      "agentic",
+      "ai",
+      "ai-agent",
+      "ai-coding",
+      "cli",
+      "coding-agent",
+      "developer-tools",
+      "llm",
+      "mcp",
+      "qwen"
+    ],
+    "homepage": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "raine/html-table-cli": {
+    "repo": "raine/html-table-cli",
+    "description": "Create interactive tables from JSON on the command-line",
+    "stars": 26,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "json",
+      "react",
+      "cli",
+      "table"
+    ],
+    "pushed": "2018-12-13",
+    "fetched": "2026-12-26"
+  },
+  "rainmakerv3/bb_launcher": {
+    "repo": "rainmakerv3/BB_Launcher",
+    "description": "Dedicated launcher/mod manager combo app for Bloodborne on shadPS4",
+    "stars": 546,
+    "license": "GPL-3.0",
+    "language": "C++",
+    "pushed": "2026-10-31",
+    "fetched": "2026-12-26"
+  },
+  "reactive-resume/reactive-resume": {
+    "repo": "reactive-resume/reactive-resume",
+    "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
+    "stars": 46975,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "resume-builder",
+      "react",
+      "hacktoberfest",
+      "self-hosted",
+      "dsh-plugin",
+      "ai",
+      "javascript",
+      "typescript",
+      "agent-skills",
+      "mcp-server"
+    ],
+    "homepage": "https://rxresu.me",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "redhat-developer/yaml-language-server": {
+    "repo": "redhat-developer/yaml-language-server",
+    "description": "Language Server for YAML Files",
+    "stars": 1551,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "yaml-support",
+      "language-server",
+      "yaml"
+    ],
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "remvze/moodist": {
+    "repo": "remvze/moodist",
+    "description": "Ambient sounds for focus and calm.",
+    "stars": 4012,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "ambient",
+      "ambient-noise",
+      "ambient-sounds",
+      "calm",
+      "focus",
+      "white-noise",
+      "white-noise-generator",
+      "astro",
+      "javascript",
+      "productivity"
+    ],
+    "homepage": "https://moodist.mvze.net",
+    "pushed": "2026-09-27",
+    "fetched": "2026-12-26"
+  },
+  "rendercv/rendercv": {
+    "repo": "rendercv/rendercv",
+    "description": "Resume builder for academics and engineers",
+    "stars": 18179,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "cv",
+      "resume",
+      "cv-generator",
+      "resume-generator",
+      "python",
+      "cv-builder",
+      "cv-template",
+      "resume-builder",
+      "resume-template",
+      "typst"
+    ],
+    "homepage": "https://rendercv.com",
+    "pushed": "2026-12-14",
+    "fetched": "2026-12-26"
+  },
+  "restic/restic": {
+    "repo": "restic/restic",
+    "description": "Fast, secure, efficient backup program",
+    "stars": 38224,
+    "license": "BSD-2-Clause",
+    "language": "Go",
+    "topics": [
+      "go",
+      "restic",
+      "backup",
+      "deduplication",
+      "dedupe",
+      "secure-by-default"
+    ],
+    "homepage": "https://restic.net",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "rindig/icm-architect": {
+    "repo": "RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "stars": 15611,
+    "license": "MIT",
+    "language": "Python",
+    "pushed": "2026-10-24",
+    "fetched": "2026-12-26"
+  },
+  "rsyncproject/rsync": {
+    "repo": "RsyncProject/rsync",
+    "description": "An open source utility that provides fast incremental file transfer. It also has useful features for backup and restore operations among many other use cases.",
+    "stars": 5447,
+    "license": "NOASSERTION",
+    "language": "C",
+    "homepage": "https://rsync.samba.org",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "russellromney/honker": {
+    "repo": "russellromney/honker",
+    "description": "SQLite extension + bindings for Postgres NOTIFY/LISTEN semantics with durable queues, streams, pub/sub, and scheduler",
+    "stars": 3059,
+    "license": "NOASSERTION",
+    "language": "Rust",
+    "homepage": "https://honker.dev",
+    "pushed": "2026-11-23",
+    "fetched": "2026-12-26"
+  },
+  "rustdesk/rustdesk": {
+    "repo": "rustdesk/rustdesk",
+    "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+    "stars": 137694,
+    "license": "AGPL-3.0",
+    "language": "Rust",
+    "topics": [
+      "remote-control",
+      "remote-desktop",
+      "teamviewer",
+      "anydesk",
+      "vnc",
+      "rdp",
+      "rust",
+      "p2p",
+      "flutter",
+      "flutter-apps"
+    ],
+    "homepage": "https://rustdesk.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "rustfs/rustfs": {
+    "repo": "rustfs/rustfs",
+    "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
+    "stars": 37569,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "bigdata",
+      "cloud-native",
+      "filesystem",
+      "object-storage",
+      "rust",
+      "s3",
+      "minio",
+      "amazon-s3",
+      "objectstorage",
+      "ai-native"
+    ],
+    "homepage": "https://rustfs.com/download/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "ruvnet/ruview": {
+    "repo": "ruvnet/RuView",
+    "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+    "stars": 110488,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "wifi",
+      "esp32",
+      "monitoring",
+      "rf",
+      "wifi-security",
+      "self-learning",
+      "firmware",
+      "pose-estimation",
+      "spatial-intelligence",
+      "home-assistant"
+    ],
+    "homepage": "https://cognitum.one",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "sadoaz/vimalender": {
+    "repo": "Sadoaz/vimalender",
+    "description": "A calendar with vim keybindings",
+    "stars": 147,
+    "license": "MIT",
+    "language": "Go",
+    "pushed": "2026-03-12",
+    "fetched": "2026-12-26"
+  },
+  "salvoxia/immich-folder-album-creator": {
+    "repo": "Salvoxia/immich-folder-album-creator",
+    "description": "Automatically create and populate albums in Immich from a folder structure in external libraries",
+    "stars": 1262,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "album",
+      "folders",
+      "immich"
+    ],
+    "homepage": "https://hub.docker.com/r/salvoxia/immich-folder-album-creator",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "samber/cc-skills-golang": {
+    "repo": "samber/cc-skills-golang",
+    "description": "🧑‍🎨 A collection of Golang agentic skills that works",
+    "stars": 4206,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "agent",
+      "ai",
+      "antigravity",
+      "claude",
+      "claude-code",
+      "code",
+      "codex",
+      "coding",
+      "copilot",
+      "cursor"
+    ],
+    "homepage": "https://skills.sh/samber/cc-skills-golang",
+    "pushed": "2026-12-01",
+    "fetched": "2026-12-26"
+  },
+  "saulpw/visidata": {
+    "repo": "saulpw/visidata",
+    "description": "A terminal spreadsheet multitool for discovering and arranging data",
+    "stars": 9549,
+    "license": "GPL-3.0",
+    "language": "Python",
+    "topics": [
+      "python",
+      "cli",
+      "csv",
+      "tsv",
+      "json",
+      "hdf5",
+      "sqlite",
+      "datawrangling",
+      "unix-toolkit",
+      "datajournalism"
+    ],
+    "homepage": "http://visidata.org",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "scientific-python/yaml2ics": {
+    "repo": "scientific-python/yaml2ics",
+    "description": "Convert YAML calendar entries to ICS",
+    "stars": 23,
+    "license": "BSD-3-Clause",
+    "language": "Python",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "sergi0g/cup": {
+    "repo": "sergi0g/cup",
+    "description": "🥤Docker container updates made easy",
+    "stars": 1392,
+    "license": "AGPL-3.0",
+    "language": "Rust",
+    "topics": [
+      "container",
+      "docker",
+      "docker-container",
+      "docker-image",
+      "dockerhub",
+      "update",
+      "react",
+      "rust",
+      "updates",
+      "cli"
+    ],
+    "homepage": "https://cup.sergi0g.dev",
+    "pushed": "2026-11-24",
+    "fetched": "2026-12-26"
+  },
+  "shadawck/awesome-cli-frameworks": {
+    "repo": "shadawck/awesome-cli-frameworks",
+    "description": "Collection of tools to build beautiful command line interface in different languages",
+    "stars": 1221,
+    "license": "NOASSERTION",
+    "language": "HTML",
+    "topics": [
+      "cli",
+      "cli-frameworks",
+      "awesome",
+      "awesome-list",
+      "framework",
+      "python",
+      "go",
+      "ruby"
+    ],
+    "homepage": "https://shadawck.github.io/awesome-cli-frameworks/",
+    "pushed": "2026-08-14",
+    "fetched": "2026-12-26"
+  },
+  "shadps4-emu/shadps4": {
+    "repo": "shadps4-emu/shadPS4",
+    "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
+    "stars": 34575,
+    "license": "GPL-2.0",
+    "language": "C++",
+    "topics": [
+      "emulator",
+      "ps4",
+      "emulation",
+      "playstation4",
+      "imgui",
+      "sdl3",
+      "vulkan",
+      "linux",
+      "windows",
+      "cpp"
+    ],
+    "homepage": "https://shadps4.net/",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "sharkdp/bat": {
+    "repo": "sharkdp/bat",
+    "description": "A cat(1) clone with wings.",
+    "stars": 61897,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "command-line",
+      "tool",
+      "syntax-highlighting",
+      "git",
+      "terminal",
+      "cli",
+      "rust",
+      "hacktoberfest"
+    ],
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "shshemi/tabiew": {
+    "repo": "shshemi/tabiew",
+    "description": "A lightweight TUI application to view and query tabular data files, such as CSV, TSV, and parquet.",
+    "stars": 3211,
+    "license": "MIT",
+    "language": "Rust",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "sigoden/aichat": {
+    "repo": "sigoden/aichat",
+    "description": "All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools \u0026 Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, and more.",
+    "stars": 10675,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "claude",
+      "gemini",
+      "ollama",
+      "openai",
+      "function-calling",
+      "cli",
+      "llm",
+      "rag",
+      "ai",
+      "rust"
+    ],
+    "pushed": "2026-02-23",
+    "fetched": "2026-12-26"
+  },
+  "sigoden/dufs": {
+    "repo": "sigoden/dufs",
+    "description": "A file server that supports static serving, uploading, searching, accessing control, webdav...",
+    "stars": 11368,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "cloud-disk",
+      "command-line",
+      "file-upload-server",
+      "static-server",
+      "rust",
+      "webdav",
+      "webdav-server",
+      "file-sharing"
+    ],
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "silverbulletmd/silverbullet": {
+    "repo": "silverbulletmd/silverbullet",
+    "description": "The malleable knowledge base for you and your team. Powered by Markdown and Lua.",
+    "stars": 6900,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "knowledge-management",
+      "markdown",
+      "personal-knowledge-management",
+      "note-taking",
+      "end-user-programming",
+      "lua"
+    ],
+    "homepage": "https://silverbullet.md",
+    "pushed": "2026-12-22",
+    "fetched": "2026-12-26"
+  },
+  "sindresorhus/awesome": {
+    "repo": "sindresorhus/awesome",
+    "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+    "stars": 558814,
+    "license": "CC0-1.0",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "unicorns",
+      "lists",
+      "resources"
+    ],
+    "pushed": "2026-09-02",
+    "fetched": "2026-12-26"
+  },
+  "siteboon/claudecodeui": {
+    "repo": "siteboon/claudecodeui",
+    "description": "Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/GUI that helps you manage your Claude Code session and projects remotely.",
+    "stars": 15142,
+    "license": "AGPL-3.0",
+    "language": "TypeScript",
+    "topics": [
+      "claude",
+      "claude-api",
+      "claude-code",
+      "gui",
+      "ui",
+      "anthropic",
+      "anthropic-ai",
+      "anthropic-claude",
+      "react",
+      "claudecode"
+    ],
+    "homepage": "https://cloudcli.ai",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "slopus/happy": {
+    "repo": "slopus/happy",
+    "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
+    "stars": 25202,
+    "license": "MIT",
+    "language": "Swift",
+    "topics": [
+      "claude-code",
+      "claude-desktop",
+      "codex",
+      "codex-cli",
+      "hacktoberfest",
+      "agent-orchestration",
+      "ai-agents",
+      "coding-agents",
+      "grok"
+    ],
+    "homepage": "https://happy.engineering/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "sourcemeta/jsonschema": {
+    "repo": "sourcemeta/jsonschema",
+    "description": "The CLI for working with JSON Schema. Covers formatting, linting, testing, bundling, and more for both local development and CI/CD pipelines",
+    "stars": 327,
+    "license": "AGPL-3.0",
+    "language": "C++",
+    "topics": [
+      "json",
+      "json-schema",
+      "jsonschema",
+      "openapi",
+      "tooling",
+      "tools",
+      "cpp",
+      "asyncapi",
+      "schema",
+      "schemas"
+    ],
+    "pushed": "2026-12-21",
+    "fetched": "2026-12-26"
+  },
+  "sql-js/sql.js": {
+    "repo": "sql-js/sql.js",
+    "description": "A javascript library to run SQLite on the web.  ",
+    "stars": 13701,
+    "license": "NOASSERTION",
+    "language": "JavaScript",
+    "topics": [
+      "sql",
+      "javascript",
+      "database",
+      "emscripten",
+      "wasm",
+      "sqlite"
+    ],
+    "homepage": "http://sql.js.org",
+    "pushed": "2026-11-30",
+    "fetched": "2026-12-26"
+  },
+  "squalius-cephalus/silakka54": {
+    "repo": "Squalius-cephalus/silakka54",
+    "description": "54-key column staggered split keyboard ",
+    "stars": 655,
+    "license": "MIT",
+    "language": "C",
+    "pushed": "2026-05-20",
+    "fetched": "2026-12-26"
+  },
+  "stablyai/orca": {
+    "repo": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "stars": 214662,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "claude-code",
+      "codex",
+      "ghostty",
+      "terminal",
+      "opencode",
+      "orchestration",
+      "worktrees",
+      "pi",
+      "mobile-app",
+      "agent-ide"
+    ],
+    "homepage": "https://orca.dev",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "starship/starship": {
+    "repo": "starship/starship",
+    "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
+    "stars": 61412,
+    "license": "ISC",
+    "language": "Rust",
+    "topics": [
+      "zsh-theme",
+      "fish-theme",
+      "zsh-prompt",
+      "fish-prompt",
+      "shell-prompt",
+      "oh-my-zsh",
+      "rust",
+      "starship",
+      "zsh",
+      "powershell"
+    ],
+    "homepage": "https://starship.rs",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "steam-headless/docker-steam-headless": {
+    "repo": "Steam-Headless/docker-steam-headless",
+    "description": "A Headless Steam Docker image supporting NVIDIA GPU and accessible via Web UI",
+    "stars": 5041,
+    "license": "GPL-2.0",
+    "language": "Shell",
+    "topics": [
+      "docker",
+      "hacktoberfest",
+      "moonlight",
+      "steam",
+      "sunshine",
+      "gamestream",
+      "gameserver"
+    ],
+    "pushed": "2026-10-05",
+    "fetched": "2026-12-26"
+  },
+  "storytold/pdfcraft": {
+    "repo": "storytold/pdfcraft",
+    "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+    "stars": 24514,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "document-processing",
+      "documents",
+      "pdf",
+      "pdf-generation",
+      "pdf-processing",
+      "pdf-tools",
+      "pdf-viewer",
+      "rust"
+    ],
+    "homepage": "https://getartcraft.com/apps/pdfcraft",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "surlydirtbag/nightcrawler": {
+    "repo": "surlydirtbag/nightcrawler",
+    "stars": 12,
+    "pushed": "2022-10-09",
+    "fetched": "2026-12-26"
+  },
+  "sxyazi/yazi": {
+    "repo": "sxyazi/yazi",
+    "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+    "stars": 44324,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "asyncio",
+      "concurrency",
+      "file-manager",
+      "linux",
+      "macos",
+      "rust",
+      "tui",
+      "windows",
+      "terminal",
+      "android"
+    ],
+    "homepage": "https://yazi-rs.github.io",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "syncthing/syncthing": {
+    "repo": "syncthing/syncthing",
+    "description": "Open Source Continuous File Synchronization",
+    "stars": 92166,
+    "license": "MPL-2.0",
+    "language": "Go",
+    "topics": [
+      "synchronization",
+      "go",
+      "peer-to-peer",
+      "p2p"
+    ],
+    "homepage": "https://syncthing.net/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "sysadminsmedia/homebox": {
+    "repo": "sysadminsmedia/homebox",
+    "description": "A continuation of HomeBox the inventory and organization system built for the Home User",
+    "stars": 8227,
+    "license": "AGPL-3.0",
+    "language": "Go",
+    "topics": [
+      "inventory",
+      "selfhosted",
+      "hacktoberfest",
+      "homebox"
+    ],
+    "homepage": "https://homebox.software",
+    "pushed": "2026-12-17",
+    "fetched": "2026-12-26"
+  },
+  "tailscale/tailscale": {
+    "repo": "tailscale/tailscale",
+    "description": "The easiest, most secure way to use WireGuard and 2FA.",
+    "stars": 41711,
+    "license": "BSD-3-Clause",
+    "language": "Go",
+    "topics": [
+      "wireguard",
+      "oauth",
+      "sso",
+      "2fa",
+      "vpn",
+      "tailscale"
+    ],
+    "homepage": "https://tailscale.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "tako8ki/gobang": {
+    "repo": "TaKO8Ki/gobang",
+    "description": "A cross-platform TUI database management tool written in Rust",
+    "stars": 3326,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "rust",
+      "database",
+      "sql",
+      "terminal",
+      "tui"
+    ],
+    "pushed": "2023-11-10",
+    "fetched": "2026-12-26"
+  },
+  "tarampampam/error-pages": {
+    "repo": "tarampampam/error-pages",
+    "description": "🪂 Tiny, zero-dep HTTP server \u0026 Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more",
+    "stars": 1526,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "docker",
+      "http",
+      "error-pages",
+      "traefik",
+      "docker-image",
+      "nginx",
+      "errors",
+      "404",
+      "404-error-page",
+      "404-pages"
+    ],
+    "homepage": "https://tarampampam.github.io/error-pages/",
+    "pushed": "2026-11-27",
+    "fetched": "2026-12-26"
+  },
+  "tauricresearch/tradingagents": {
+    "repo": "TauricResearch/TradingAgents",
+    "description": "TradingAgents: Towards Agentic Finance Research",
+    "stars": 127417,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "topics": [
+      "agent",
+      "finance",
+      "llm",
+      "multiagent",
+      "trading",
+      "investment"
+    ],
+    "homepage": "https://tauric.ai",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "tealdeer-rs/tealdeer": {
+    "repo": "tealdeer-rs/tealdeer",
+    "description": "A very fast implementation of tldr in Rust.",
+    "stars": 6753,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "tldr",
+      "rust",
+      "hacktoberfest"
+    ],
+    "homepage": "https://docs.tealdeer.org",
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "tecnativa/docker-socket-proxy": {
+    "repo": "Tecnativa/docker-socket-proxy",
+    "description": "Proxy over your Docker socket to restrict which requests it accepts",
+    "stars": 2979,
+    "license": "Apache-2.0",
+    "language": "Python",
+    "topics": [
+      "docker",
+      "hacktoberfest"
+    ],
+    "pushed": "2026-12-10",
+    "fetched": "2026-12-26"
+  },
+  "textbee/textbee": {
+    "repo": "textbee/textbee",
+    "description": "Open-source SMS gateway. Turn your Android phone into an SMS API: send and receive SMS from your apps over REST and webhooks. Self-hostable, with a free hosted plan.",
+    "stars": 3473,
+    "license": "AGPL-3.0",
+    "language": "TypeScript",
+    "topics": [
+      "gateway",
+      "sms",
+      "sms-gateway",
+      "foss",
+      "open-source",
+      "android",
+      "api",
+      "sim",
+      "android-sms",
+      "android-sms-gateway"
+    ],
+    "homepage": "https://textbee.dev",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "thesysdev/openui": {
+    "repo": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "stars": 26449,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "agents",
+      "generative-ui",
+      "ai",
+      "agent",
+      "javascript",
+      "llm",
+      "ag-ui",
+      "langchain",
+      "mastra",
+      "react"
+    ],
+    "homepage": "https://www.openui.com",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "timewarrior-synchronize/timew-sync-server": {
+    "repo": "timewarrior-synchronize/timew-sync-server",
+    "description": "The timewarrior synchronization server",
+    "stars": 60,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "timewarrior"
+    ],
+    "pushed": "2026-12-18",
+    "fetched": "2026-12-26"
+  },
+  "tinyauthapp/tinyauth": {
+    "repo": "tinyauthapp/tinyauth",
+    "description": "The tiniest OpenID Certified™ authorization and authentication server you have ever seen.",
+    "stars": 8638,
+    "license": "AGPL-3.0",
+    "language": "Go",
+    "topics": [
+      "2fa",
+      "authentication",
+      "caddy",
+      "golang",
+      "middleware",
+      "nginx",
+      "selfhosted",
+      "sso",
+      "totp",
+      "typescipt"
+    ],
+    "homepage": "https://tinyauth.app",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "tinyproxy/tinyproxy": {
+    "repo": "tinyproxy/tinyproxy",
+    "description": "tinyproxy - a light-weight HTTP/HTTPS proxy daemon for POSIX operating systems",
+    "stars": 6111,
+    "license": "GPL-2.0",
+    "language": "C",
+    "pushed": "2026-12-22",
+    "fetched": "2026-12-26"
+  },
+  "tmbo/questionary": {
+    "repo": "tmbo/questionary",
+    "description": "Python library to build pretty command line user prompts ✨Easy to use multi-select lists, confirmations, free text prompts ...",
+    "stars": 2210,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "hacktoberfest"
+    ],
+    "pushed": "2026-08-18",
+    "fetched": "2026-12-26"
+  },
+  "tmux/tmux": {
+    "repo": "tmux/tmux",
+    "description": "tmux source code",
+    "stars": 51011,
+    "license": "ISC",
+    "language": "C",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "tompi/cheapino": {
+    "repo": "tompi/cheapino",
+    "description": "An affordable split 36 keys keyboard",
+    "stars": 1205,
+    "license": "CC-BY-4.0",
+    "language": "OpenSCAD",
+    "topics": [
+      "ergomechkeyboards",
+      "keyboard",
+      "pcb"
+    ],
+    "pushed": "2026-09-25",
+    "fetched": "2026-12-26"
+  },
+  "toolleeo/awesome-cli-apps-in-a-csv": {
+    "repo": "toolleeo/awesome-cli-apps-in-a-csv",
+    "description": "The largest Awesome Curated list of command line programs (CLI/TUI) with source data organized into CSV files",
+    "stars": 2718,
+    "language": "Python",
+    "topics": [
+      "cli-apps",
+      "linux",
+      "linux-command",
+      "awesome",
+      "awesome-list",
+      "resources",
+      "command-line",
+      "command-line-tool",
+      "cli",
+      "terminal-based"
+    ],
+    "pushed": "2026-11-10",
+    "fetched": "2026-12-26"
+  },
+  "traccar/traccar": {
+    "repo": "traccar/traccar",
+    "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
+    "stars": 8433,
+    "license": "Apache-2.0",
+    "language": "Java",
+    "topics": [
+      "gps",
+      "java",
+      "traccar",
+      "gps-tracking",
+      "hacktoberfest",
+      "docker",
+      "fleet-management",
+      "iot",
+      "open-source",
+      "rest-api"
+    ],
+    "homepage": "https://www.traccar.org",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "transparentlc/dufs-material-assets": {
+    "repo": "TransparentLC/dufs-material-assets",
+    "description": "dufs 的 Material Design 风格自定义前端界面，添加了一些额外的功能。(Alternative frontend assets for dufs in material design with additional features.) ↓链接是演示站↓",
+    "stars": 191,
+    "license": "AGPL-3.0",
+    "language": "JavaScript",
+    "topics": [
+      "file-sharing",
+      "static-files",
+      "static-server",
+      "dufs-webui"
+    ],
+    "homepage": "https://fuwafuwa.akarin.dev/",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "trehn/termdown": {
+    "repo": "trehn/termdown",
+    "description": "Countdown timer and stopwatch in your terminal",
+    "stars": 1572,
+    "license": "GPL-3.0",
+    "language": "Python",
+    "topics": [
+      "countdown",
+      "timer",
+      "terminal",
+      "python",
+      "stopwatch"
+    ],
+    "pushed": "2026-11-07",
+    "fetched": "2026-12-26"
+  },
+  "trimstray/the-book-of-secret-knowledge": {
+    "repo": "trimstray/the-book-of-secret-knowledge",
+    "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+    "stars": 268997,
+    "license": "MIT",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "lists",
+      "manuals",
+      "resources",
+      "howtos",
+      "hacks",
+      "search-engines",
+      "one-liners",
+      "cheatsheets"
+    ],
+    "pushed": "2024-11-19",
+    "fetched": "2026-12-26"
+  },
+  "tsl0922/ttyd": {
+    "repo": "tsl0922/ttyd",
+    "description": "Share your terminal over the web",
+    "stars": 12764,
+    "license": "MIT",
+    "language": "C",
+    "topics": [
+      "tty",
+      "terminal",
+      "xterm",
+      "terminal-emulators",
+      "websocket",
+      "openwrt",
+      "ttyd",
+      "ssl",
+      "websockets"
+    ],
+    "homepage": "https://tsl0922.github.io/ttyd",
+    "pushed": "2026-11-24",
+    "fetched": "2026-12-26"
+  },
+  "tt-a1i/archify": {
+    "repo": "tt-a1i/archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "stars": 114286,
+    "license": "Apache-2.0",
+    "language": "JavaScript",
+    "topics": [
+      "architecture-diagram",
+      "developer-tools",
+      "system-design",
+      "agent-skills",
+      "codex",
+      "opencode",
+      "deepseek-harness",
+      "dsh-plugin",
+      "coding-agents",
+      "diagrams"
+    ],
+    "homepage": "https://archify.si",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "tuigreet/tuigreet": {
+    "repo": "tuigreet/tuigreet",
+    "description": "Stylish graphical console greeter for greetd, built with Ratatui",
+    "stars": 1925,
+    "license": "GPL-3.0",
+    "language": "Rust",
+    "topics": [
+      "greetd",
+      "login",
+      "linux",
+      "wayland",
+      "xorg",
+      "tui",
+      "ratatui"
+    ],
+    "pushed": "2026-12-23",
+    "fetched": "2026-12-26"
+  },
+  "tzarc/keyboards": {
+    "repo": "tzarc/keyboards",
+    "description": "@tzarc's custom keyboard designs.",
+    "stars": 995,
+    "license": "CERN-OHL-S-2.0",
+    "language": "HTML",
+    "topics": [
+      "hardware",
+      "keyboard",
+      "split-keyboard",
+      "split-keyboards",
+      "ergonomic-keyboard",
+      "mechanical-keyboard",
+      "mechanical-keyboards",
+      "pcb",
+      "diy",
+      "kicad"
+    ],
+    "pushed": "2025-04-16",
+    "fetched": "2026-12-26"
+  },
+  "umputun/remark42": {
+    "repo": "umputun/remark42",
+    "description": "comment engine",
+    "stars": 5667,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "commenting",
+      "comment-system",
+      "self-hosted",
+      "commenting-engines",
+      "comments-widget",
+      "remark42",
+      "privacy"
+    ],
+    "homepage": "https://remark42.com",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "usestrix/strix": {
+    "repo": "usestrix/strix",
+    "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+    "stars": 82260,
+    "license": "Apache-2.0",
+    "language": "Python",
+    "topics": [
+      "agents",
+      "artificial-intelligence",
+      "cybersecurity",
+      "penetration-testing",
+      "ai-penetration-testing",
+      "ai-pentesting",
+      "ai-security",
+      "bug-bounty",
+      "ctf-tools",
+      "cybersecurity-tools"
+    ],
+    "homepage": "https://strix.ai",
+    "pushed": "2026-12-24",
+    "fetched": "2026-12-26"
+  },
+  "vifm/vifm": {
+    "repo": "vifm/vifm",
+    "description": "Vifm is a file manager with curses interface, which provides Vim-like environment for managing objects within file systems, extended with some useful ideas from mutt.",
+    "stars": 3306,
+    "license": "GPL-2.0",
+    "language": "C",
+    "topics": [
+      "c",
+      "curses",
+      "ncurses",
+      "file-manager",
+      "file-management",
+      "vi-like",
+      "terminal-based",
+      "cross-platform",
+      "console-application",
+      "gpl"
+    ],
+    "homepage": "https://vifm.info",
+    "pushed": "2026-12-21",
+    "fetched": "2026-12-26"
+  },
+  "vlcn-io/cr-sqlite": {
+    "repo": "vlcn-io/cr-sqlite",
+    "description": "Convergent, Replicated SQLite. Multi-writer and CRDT support for SQLite",
+    "stars": 3849,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "crdt",
+      "database",
+      "sqlite"
+    ],
+    "homepage": "https://vlcn.io",
+    "pushed": "2026-08-10",
+    "fetched": "2026-12-26"
+  },
+  "vuilabsai/luna-translator": {
+    "repo": "VUILabsAI/Luna-Translator",
+    "description": "The world's fastest real-time speech-to-speech simultaneous interpreting product \u0026 open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS \u0026 Android (Luna API, OpenAI Realtime, Gemini Live).",
+    "stars": 8164,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "topics": [
+      "live-captions",
+      "live-translation",
+      "real-time-translation",
+      "simultaneous-interpretation",
+      "simultaneous-translation",
+      "speech-to-speech-translation",
+      "speech-translation",
+      "bilingual-subtitles",
+      "translation-api",
+      "voice-translation"
+    ],
+    "homepage": "https://simultrans.vuilabs.ai/welcome/en/?utm_source=github",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "warrior0x7/rivercfg": {
+    "repo": "warrior0x7/rivercfg",
+    "description": "(Dotfiles) RiverWM + EWW",
+    "stars": 13,
+    "license": "GPL-3.0",
+    "language": "Shell",
+    "pushed": "2024-07-10",
+    "fetched": "2026-12-26"
+  },
+  "watchexec/watchexec": {
+    "repo": "watchexec/watchexec",
+    "description": "Executes commands in response to file modifications",
+    "stars": 7438,
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "topics": [
+      "file-watchers",
+      "rust",
+      "macos",
+      "windows",
+      "linux",
+      "developer-tools",
+      "command-line"
+    ],
+    "homepage": "https://watchexec.github.io",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-26"
+  },
+  "we-promise/sure": {
+    "repo": "we-promise/sure",
+    "description": "The personal finance app for everyone (by everyone)",
+    "stars": 19750,
+    "license": "AGPL-3.0",
+    "language": "Ruby",
+    "homepage": "https://sure.am",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "will8211/unimatrix": {
+    "repo": "will8211/unimatrix",
+    "description": "Python script to simulate the display from \"The Matrix\" in terminal. Uses half-width katakana unicode characters by default, but can use custom character sets. Accepts keyboard controls while running. Based on CMatrix.",
+    "stars": 1951,
+    "license": "GPL-3.0",
+    "language": "Python",
+    "pushed": "2026-05-20",
+    "fetched": "2026-12-26"
+  },
+  "winboat-org/winboat": {
+    "repo": "winboat-org/winboat",
+    "description": "Run Windows apps on 🐧 Linux with ✨ seamless integration",
+    "stars": 23637,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "docker",
+      "docker-compose",
+      "linux",
+      "rdp",
+      "virtualization",
+      "windows"
+    ],
+    "homepage": "https://www.winboat.app/",
+    "pushed": "2026-10-04",
+    "fetched": "2026-12-26"
+  },
+  "wwebjs/whatsapp-web.js": {
+    "repo": "wwebjs/whatsapp-web.js",
+    "description": "A WhatsApp client library for NodeJS that connects through the WhatsApp Web browser app",
+    "stars": 23103,
+    "license": "Apache-2.0",
+    "language": "JavaScript",
+    "topics": [
+      "whatsapp",
+      "whatsapp-web",
+      "whatsapp-bot",
+      "whatsapp-api",
+      "bot",
+      "api",
+      "bot-api",
+      "whatsapp-web-api",
+      "hacktoberfest"
+    ],
+    "homepage": "https://wwebjs.dev",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "xiaomingx/ai-money-maker-handbook": {
+    "repo": "XiaomingX/ai-money-maker-handbook",
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "stars": 14026,
+    "license": "Apache-2.0",
+    "language": "CSS",
+    "topics": [
+      "awesome",
+      "jobleap"
+    ],
+    "homepage": "https://mp.jobleap4u.com/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-26"
+  },
+  "xwmx/bash-boilerplate": {
+    "repo": "xwmx/bash-boilerplate",
+    "description": "A collection of Bash scripts for creating safe and useful command line programs.",
+    "stars": 805,
+    "license": "MIT",
+    "language": "Shell",
+    "topics": [
+      "boilerplate",
+      "boilerplate-scripts",
+      "shell",
+      "bash",
+      "command-line",
+      "linux",
+      "unix"
+    ],
+    "pushed": "2022-02-19",
+    "fetched": "2026-12-26"
+  },
+  "xwmx/nb": {
+    "repo": "xwmx/nb",
+    "description": "CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning \u0026 syncing, Pandoc conversion, + more, in a single portable script.",
+    "stars": 8512,
+    "license": "AGPL-3.0",
+    "language": "Shell",
+    "topics": [
+      "notes",
+      "bash",
+      "shell",
+      "productivity",
+      "command-line",
+      "cli",
+      "sync",
+      "note-taking",
+      "vim",
+      "vscode"
+    ],
+    "homepage": "https://xwmx.github.io/nb",
+    "pushed": "2026-12-17",
+    "fetched": "2026-12-26"
+  },
+  "yudai/gotty": {
+    "repo": "yudai/gotty",
+    "description": "Share your terminal as a web application",
+    "stars": 19548,
+    "license": "MIT",
+    "language": "Go",
+    "topics": [
+      "tty",
+      "terminal",
+      "browser",
+      "web",
+      "go",
+      "websocket",
+      "javascript",
+      "typescript"
+    ],
+    "pushed": "2024-08-01",
+    "fetched": "2026-12-26"
+  },
+  "zitaotech/hackberry-pi_zero": {
+    "repo": "ZitaoTech/Hackberry-Pi_Zero",
+    "description": "A handheld Linux terminal using Raspberry pi Zero 2W as Core with 4\" 720X720 TFT display",
+    "stars": 2757,
+    "license": "MIT",
+    "pushed": "2025-02-17",
+    "fetched": "2026-12-26"
+  }
+}

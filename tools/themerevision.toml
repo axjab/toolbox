@@ -1,0 +1,8 @@
+name = "ThemeRevision"
+repo = "greyaz/ThemeRevision"
+category = "productivity"
+status = "spotted"
+purpose = "Task-first mobile-friendly theme for Kanboard"
+decision = "Only with Kanboard."
+source = "github-star"
+added = "2025-10-26"

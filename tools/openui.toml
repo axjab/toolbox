@@ -1,0 +1,8 @@
+name = "OpenUI"
+repo = "thesysdev/openui"
+category = "libraries"
+status = "spotted"
+purpose = "Open standard and toolkit for generative UI from LLMs"
+decision = "Not evaluated; for building agent front ends that render UI."
+source = "github-star"
+added = "2026-12-05"

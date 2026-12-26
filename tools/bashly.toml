@@ -1,0 +1,8 @@
+name = "Bashly"
+repo = "bashly-framework/bashly"
+category = "libraries"
+status = "spotted"
+purpose = "Bash CLI framework and generator"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-04-30"

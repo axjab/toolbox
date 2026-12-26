@@ -1,0 +1,8 @@
+name = "RxDB"
+repo = "pubkey/rxdb"
+category = "data"
+status = "spotted"
+purpose = "Local-first JavaScript database with replication"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-06-01"

@@ -1,0 +1,8 @@
+name = "SFTPGo"
+repo = "drakkan/sftpgo"
+category = "files"
+status = "spotted"
+purpose = "SFTP, FTP, WebDAV and HTTP file server with cloud backends"
+decision = "No S3 API, so it cannot replace RustFS for LobeHub."
+source = "github-star"
+added = "2026-11-26"

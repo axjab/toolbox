@@ -1,0 +1,8 @@
+name = "dufs"
+repo = "sigoden/dufs"
+category = "files"
+status = "spotted"
+purpose = "File server with upload, search and WebDAV"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-10-14"

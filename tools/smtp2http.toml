@@ -1,0 +1,8 @@
+name = "smtp2http"
+repo = "alash3al/smtp2http"
+category = "automation"
+status = "spotted"
+purpose = "Receives email over SMTP and posts it to a webhook"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-07-05"

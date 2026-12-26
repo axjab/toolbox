@@ -1,0 +1,8 @@
+name = "Maybe"
+repo = "maybe-finance/maybe"
+category = "self-hosted"
+status = "retired"
+purpose = "Personal finance app"
+decision = "Upstream stopped; Sure continues it."
+source = "github-star"
+added = "2025-04-03"

@@ -1,0 +1,8 @@
+name = "FileBrowser Quantum"
+repo = "gtsteffaniak/filebrowser"
+category = "files"
+status = "spotted"
+purpose = "Active fork of File Browser"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-12-26"

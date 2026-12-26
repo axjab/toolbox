@@ -1,0 +1,8 @@
+name = "Nightcrawler"
+repo = "surlydirtbag/nightcrawler"
+category = "hardware"
+status = "spotted"
+purpose = "3D-printed parts list and mounts"
+decision = "Reference."
+source = "github-star"
+added = "2026-08-26"

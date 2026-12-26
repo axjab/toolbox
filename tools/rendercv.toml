@@ -1,0 +1,8 @@
+name = "RenderCV"
+repo = "rendercv/rendercv"
+category = "self-hosted"
+status = "candidate"
+purpose = "Resume from YAML to PDF"
+decision = "Fits a files-first, agent-edited CV."
+source = "github-star"
+added = "2026-09-18"

@@ -1,0 +1,8 @@
+name = "awesome-cli-apps-in-a-csv"
+repo = "toolleeo/awesome-cli-apps-in-a-csv"
+category = "reference"
+status = "spotted"
+purpose = "The largest list of CLI and TUI apps, as CSV"
+decision = "Reference; machine-readable."
+source = "github-star"
+added = "2025-04-29"

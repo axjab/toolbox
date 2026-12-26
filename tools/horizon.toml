@@ -1,0 +1,8 @@
+name = "horizon"
+repo = "horizon-rust/horizon"
+category = "games"
+status = "spotted"
+purpose = "Minecraft rewritten in Rust"
+decision = "Curiosity."
+source = "github-star"
+added = "2026-12-15"

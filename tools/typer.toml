@@ -1,0 +1,8 @@
+name = "Typer"
+repo = "fastapi/typer"
+category = "libraries"
+status = "spotted"
+purpose = "Python CLIs from type hints"
+decision = "For Python CLIs."
+source = "github-star"
+added = "2025-12-22"

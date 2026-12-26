@@ -1,0 +1,8 @@
+name = "Radicale"
+repo = "Kozea/Radicale"
+category = "productivity"
+status = "candidate"
+purpose = "Simple CalDAV and CardDAV server"
+decision = "The simple self-hosted calendar server; my caldav-api wraps CalDAV."
+source = "github-star"
+added = "2025-07-20"

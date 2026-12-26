@@ -1,0 +1,8 @@
+name = "restic"
+repo = "restic/restic"
+category = "files"
+status = "candidate"
+purpose = "Fast, encrypted, deduplicated backups"
+decision = "The engine under zerobyte; my default backup tool."
+source = "tech-advisor"
+added = "2026-12-26"

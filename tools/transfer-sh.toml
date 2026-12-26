@@ -1,0 +1,8 @@
+name = "transfer.sh"
+repo = "dutchcoders/transfer.sh"
+category = "files"
+status = "spotted"
+purpose = "Share files from the command line"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-10-14"

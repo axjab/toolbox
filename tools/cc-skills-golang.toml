@@ -1,0 +1,8 @@
+name = "cc-skills-golang"
+repo = "samber/cc-skills-golang"
+category = "ai-skills"
+status = "spotted"
+purpose = "Go agent skills"
+decision = "Use when writing Go with agents (like this repo)."
+source = "github-star"
+added = "2026-12-16"

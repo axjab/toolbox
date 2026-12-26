@@ -1,0 +1,8 @@
+name = "CookCLI"
+repo = "cooklang/cookcli"
+category = "self-hosted"
+status = "spotted"
+purpose = "Recipe manager with web server"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-02-15"

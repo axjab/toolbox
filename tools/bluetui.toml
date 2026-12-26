@@ -1,0 +1,8 @@
+name = "bluetui"
+repo = "pythops/bluetui"
+category = "desktop"
+status = "spotted"
+purpose = "Bluetooth TUI"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-08-22"

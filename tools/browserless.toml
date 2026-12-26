@@ -1,0 +1,8 @@
+name = "browserless"
+repo = "browserless/browserless"
+category = "browser"
+status = "spotted"
+purpose = "Self-hosted headless browsers in Docker for Puppeteer and Playwright"
+decision = "Not evaluated; the self-hosted browser pool option."
+source = "github-star"
+added = "2026-07-17"

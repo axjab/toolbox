@@ -1,0 +1,8 @@
+name = "Matcha"
+repo = "floatpane/matcha"
+category = "desktop"
+status = "spotted"
+purpose = "Terminal email client in Bubble Tea"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-05-03"

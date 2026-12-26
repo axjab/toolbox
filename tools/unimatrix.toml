@@ -1,0 +1,8 @@
+name = "unimatrix"
+repo = "will8211/unimatrix"
+category = "terminal"
+status = "spotted"
+purpose = "Matrix rain with katakana"
+decision = "For fun."
+source = "github-star"
+added = "2026-08-17"

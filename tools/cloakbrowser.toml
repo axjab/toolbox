@@ -1,0 +1,8 @@
+name = "CloakBrowser"
+repo = "CloakHQ/CloakBrowser"
+category = "browser"
+status = "spotted"
+purpose = "Stealth Chromium that passes bot detection; drop-in for Playwright"
+decision = "Not evaluated; for sites that block automation."
+source = "github-star"
+added = "2026-11-30"

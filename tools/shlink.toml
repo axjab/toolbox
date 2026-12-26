@@ -1,0 +1,8 @@
+name = "Shlink"
+repo = "getshlink/shlink"
+category = "self-hosted"
+status = "spotted"
+purpose = "Self-hosted URL shortener"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-01-25"

@@ -1,0 +1,8 @@
+name = "Logdy"
+repo = "logdyhq/logdy-core"
+category = "monitoring"
+status = "spotted"
+purpose = "Tail -f in a web UI"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-07-17"

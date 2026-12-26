@@ -1,0 +1,8 @@
+name = "natscli"
+repo = "nats-io/natscli"
+category = "automation"
+status = "using"
+purpose = "NATS CLI"
+decision = "My own services (herald, infohub, belfry) talk over NATS."
+source = "github-star"
+added = "2026-09-14"

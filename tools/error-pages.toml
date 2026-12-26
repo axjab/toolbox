@@ -1,0 +1,8 @@
+name = "error-pages"
+repo = "tarampampam/error-pages"
+category = "web-server"
+status = "spotted"
+purpose = "Pretty, themeable HTTP error pages server"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-01-19"

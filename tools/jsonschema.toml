@@ -1,0 +1,8 @@
+name = "jsonschema"
+repo = "sourcemeta/jsonschema"
+category = "dev-tools"
+status = "spotted"
+purpose = "JSON Schema CLI (lint, test, bundle)"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-05-31"

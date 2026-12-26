@@ -1,0 +1,8 @@
+name = "ntfy"
+repo = "binwiederhier/ntfy"
+category = "automation"
+status = "using"
+purpose = "Push notifications to phone and desktop over HTTP"
+decision = "Installed; my reminder service belfry sends to it."
+source = "github-star"
+added = "2026-01-09"

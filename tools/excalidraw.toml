@@ -1,0 +1,8 @@
+name = "Excalidraw"
+repo = "excalidraw/excalidraw"
+category = "notes"
+status = "candidate"
+purpose = "Hand-drawn style whiteboard and diagrams"
+decision = "The quick sketch tool; formal diagrams stay SVG in HTML."
+source = "github-star"
+added = "2026-07-16"

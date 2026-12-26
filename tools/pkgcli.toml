@@ -1,0 +1,8 @@
+name = "pkgcli"
+repo = "axjab/pkgcli"
+category = "own"
+status = "using"
+purpose = "Build and publish my .deb APT repository"
+decision = "My own; serves apt.alj.cx."
+source = "github-star"
+added = "2026-11-09"

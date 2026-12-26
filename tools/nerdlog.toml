@@ -1,0 +1,8 @@
+name = "Nerdlog"
+repo = "dimonomid/nerdlog"
+category = "monitoring"
+status = "spotted"
+purpose = "Multi-host TUI log viewer with timeline, no central server"
+decision = "Not evaluated; good fit for SSH-only servers."
+source = "github-star"
+added = "2026-05-29"

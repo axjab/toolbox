@@ -1,0 +1,8 @@
+name = "Caddy"
+repo = "caddyserver/caddy"
+category = "web-server"
+status = "using"
+purpose = "Web server and reverse proxy with automatic HTTPS"
+decision = "Fronts my services (LobeHub, Pocket ID) on alj.cx hostnames."
+source = "github-star"
+added = "2025-08-13"

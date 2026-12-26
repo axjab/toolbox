@@ -1,0 +1,8 @@
+name = "Anytype"
+repo = "anyproto/anytype-ts"
+category = "notes"
+status = "spotted"
+purpose = "Local-first knowledge app"
+decision = "Not evaluated; self-host with any-sync-bundle."
+source = "github-star"
+added = "2025-12-22"

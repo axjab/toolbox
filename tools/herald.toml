@@ -1,0 +1,8 @@
+name = "herald"
+repo = "axjab/herald"
+category = "own"
+status = "using"
+purpose = "Run shell scripts from NATS messages"
+decision = "My own."
+source = "own"
+added = "2026-12-26"

@@ -1,0 +1,8 @@
+name = "Uptime Kuma"
+repo = "louislam/uptime-kuma"
+category = "monitoring"
+status = "candidate"
+purpose = "Self-hosted uptime monitoring and status pages"
+decision = "The most popular uptime monitor; first pick."
+source = "github-star"
+added = "2026-04-10"

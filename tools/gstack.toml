@@ -1,0 +1,8 @@
+name = "gstack"
+repo = "garrytan/gstack"
+category = "ai-skills"
+status = "spotted"
+purpose = "Agent workflow for review, QA, a destructive-command guard and evidence-carrying PRs"
+decision = "Not evaluated; compare with praxis's review flow."
+source = "github-star"
+added = "2026-12-14"

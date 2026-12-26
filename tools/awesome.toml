@@ -1,0 +1,8 @@
+name = "Awesome"
+repo = "sindresorhus/awesome"
+category = "reference"
+status = "using"
+purpose = "The list of awesome lists"
+decision = "Where to search first for a category."
+source = "github-star"
+added = "2025-05-31"

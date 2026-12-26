@@ -1,0 +1,8 @@
+name = "Chafa"
+repo = "hpjansson/chafa"
+category = "terminal"
+status = "spotted"
+purpose = "Images in the terminal"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-11-12"

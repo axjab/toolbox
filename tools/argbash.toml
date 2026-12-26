@@ -1,0 +1,8 @@
+name = "Argbash"
+repo = "matejak/argbash"
+category = "libraries"
+status = "spotted"
+purpose = "Bash argument parsing generator"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-04-30"

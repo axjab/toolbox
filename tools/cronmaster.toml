@@ -1,0 +1,8 @@
+name = "Cronmaster"
+repo = "fccview/cronmaster"
+category = "automation"
+status = "spotted"
+purpose = "Cron job UI with logs"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-06-09"

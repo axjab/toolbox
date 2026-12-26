@@ -1,0 +1,8 @@
+name = "i-have-adhd"
+repo = "ayghri/i-have-adhd"
+category = "ai-skills"
+status = "spotted"
+purpose = "Skill that makes coding agents put the answer first"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-09-09"

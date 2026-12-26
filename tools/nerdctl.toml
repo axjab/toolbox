@@ -1,0 +1,8 @@
+name = "nerdctl"
+repo = "containerd/nerdctl"
+category = "containers"
+status = "spotted"
+purpose = "Docker-compatible CLI for containerd"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-08-28"

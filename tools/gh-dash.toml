@@ -1,0 +1,8 @@
+name = "gh-dash"
+repo = "dlvhdr/gh-dash"
+category = "dev-tools"
+status = "spotted"
+purpose = "GitHub PRs and issues dashboard in the terminal"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-06-25"

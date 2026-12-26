@@ -1,0 +1,8 @@
+name = "obscura"
+repo = "h4ckf0r0day/obscura"
+category = "browser"
+status = "spotted"
+purpose = "Headless browser for AI agents and scraping"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-12-12"

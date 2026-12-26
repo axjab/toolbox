@@ -1,0 +1,8 @@
+name = "webhook"
+repo = "adnanh/webhook"
+category = "automation"
+status = "spotted"
+purpose = "Incoming webhooks that run shell commands"
+decision = "Not evaluated; I built herald on NATS instead."
+source = "github-star"
+added = "2026-07-17"

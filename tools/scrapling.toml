@@ -1,0 +1,8 @@
+name = "Scrapling"
+repo = "D4Vinci/Scrapling"
+category = "browser"
+status = "candidate"
+purpose = "Python web scraping framework, single request to full crawl"
+decision = "The scraping library to try first."
+source = "github-star"
+added = "2026-09-09"

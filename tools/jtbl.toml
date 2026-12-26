@@ -1,0 +1,8 @@
+name = "jtbl"
+repo = "kellyjonbrazil/jtbl"
+category = "dev-tools"
+status = "spotted"
+purpose = "JSON to terminal, CSV or Markdown tables"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-01-03"

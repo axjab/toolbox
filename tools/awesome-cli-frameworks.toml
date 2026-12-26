@@ -1,0 +1,8 @@
+name = "awesome-cli-frameworks"
+repo = "shadawck/awesome-cli-frameworks"
+category = "reference"
+status = "spotted"
+purpose = "CLI frameworks by language"
+decision = "Reference."
+source = "github-star"
+added = "2025-04-30"

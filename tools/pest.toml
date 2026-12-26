@@ -1,0 +1,8 @@
+name = "pest"
+repo = "pest-parser/pest"
+category = "libraries"
+status = "spotted"
+purpose = "Rust parser generator"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-08-30"

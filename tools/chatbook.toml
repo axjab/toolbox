@@ -1,0 +1,8 @@
+name = "chatbook"
+repo = "axjab/chatbook"
+category = "own"
+status = "using"
+purpose = "A notebook my chatbots write summaries into"
+decision = "My own."
+source = "github-star"
+added = "2026-11-22"

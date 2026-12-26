@@ -1,0 +1,8 @@
+name = "khard"
+repo = "lucc/khard"
+category = "productivity"
+status = "spotted"
+purpose = "Console vCard contacts"
+decision = "Not evaluated; pairs with Radicale."
+source = "github-star"
+added = "2025-07-26"

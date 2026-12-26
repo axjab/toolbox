@@ -1,0 +1,8 @@
+name = "OpenLore"
+repo = "aakarim/OpenLore"
+category = "ai-skills"
+status = "spotted"
+purpose = "Agent-native knowledge repository that keeps shared context current"
+decision = "Not evaluated; overlaps my files-first approach."
+source = "github-star"
+added = "2026-12-05"

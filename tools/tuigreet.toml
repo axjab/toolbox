@@ -1,0 +1,8 @@
+name = "tuigreet"
+repo = "tuigreet/tuigreet"
+category = "desktop"
+status = "spotted"
+purpose = "Console greeter for greetd"
+decision = "Replacement for ly."
+source = "github-star"
+added = "2026-10-05"

@@ -1,0 +1,8 @@
+name = "jrnl"
+repo = "jrnl-org/jrnl"
+category = "notes"
+status = "using"
+purpose = "Journal from the command line"
+decision = "In my dotfiles."
+source = "dotfiles"
+added = "2024-10-21"

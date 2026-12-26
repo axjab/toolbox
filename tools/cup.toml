@@ -1,0 +1,8 @@
+name = "Cup"
+repo = "sergi0g/cup"
+category = "containers"
+status = "spotted"
+purpose = "Checks Docker images for updates"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-12-25"

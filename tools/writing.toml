@@ -1,0 +1,8 @@
+name = "writing"
+repo = "josephernest/writing"
+category = "notes"
+status = "spotted"
+purpose = "Distraction-free Markdown and LaTeX editor in the browser"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-07-16"

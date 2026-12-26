@@ -1,0 +1,8 @@
+name = "Skate"
+repo = "charmbracelet/skate"
+category = "libraries"
+status = "spotted"
+purpose = "Personal key-value store CLI"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-08-20"

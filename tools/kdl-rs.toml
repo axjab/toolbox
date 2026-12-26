@@ -1,0 +1,8 @@
+name = "kdl-rs"
+repo = "kdl-org/kdl-rs"
+category = "libraries"
+status = "spotted"
+purpose = "KDL parser for Rust"
+decision = "Herdr and niri use KDL configs."
+source = "github-star"
+added = "2026-08-19"

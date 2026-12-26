@@ -1,0 +1,8 @@
+name = "bash-boilerplate"
+repo = "xwmx/bash-boilerplate"
+category = "libraries"
+status = "spotted"
+purpose = "Bash boilerplate for safe CLI scripts"
+decision = "Reference."
+source = "github-star"
+added = "2026-10-17"

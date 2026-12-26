@@ -1,0 +1,8 @@
+name = "git"
+repo = "git/git"
+category = "dev-tools"
+status = "using"
+purpose = "Git"
+decision = "Everything."
+source = "manual"
+added = "2026-12-26"

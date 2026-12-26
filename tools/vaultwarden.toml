@@ -1,0 +1,8 @@
+name = "Vaultwarden"
+repo = "dani-garcia/vaultwarden"
+category = "security"
+status = "spotted"
+purpose = "Lightweight Bitwarden-compatible password server"
+decision = "Not evaluated; I use gopass today."
+source = "github-star"
+added = "2025-12-30"

@@ -1,0 +1,8 @@
+name = "lazygit"
+repo = "jesseduffield/lazygit"
+category = "dev-tools"
+status = "using"
+purpose = "Terminal UI for git"
+decision = "Installed."
+source = "github-star"
+added = "2025-12-20"

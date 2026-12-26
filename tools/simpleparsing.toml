@@ -1,0 +1,8 @@
+name = "SimpleParsing"
+repo = "lebrice/SimpleParsing"
+category = "libraries"
+status = "spotted"
+purpose = "Typed argument parsing on argparse"
+decision = "For Python CLIs."
+source = "github-star"
+added = "2025-12-22"

@@ -1,0 +1,8 @@
+name = "TerminalTextEffects"
+repo = "ChrisBuilds/terminaltexteffects"
+category = "terminal"
+status = "spotted"
+purpose = "Visual text effects in the terminal"
+decision = "For fun or splash screens."
+source = "github-star"
+added = "2025-12-20"

@@ -1,0 +1,8 @@
+name = "Firecrawl"
+repo = "firecrawl/firecrawl"
+category = "browser"
+status = "candidate"
+purpose = "Turns websites into clean data for agents (scrape, crawl, search)"
+decision = "The most popular agent web-data tool; self-hostable."
+source = "github-star"
+added = "2026-12-21"

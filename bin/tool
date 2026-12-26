@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+# Run the inventory CLI, rebuilding it first when the Go sources changed.
+# Symlink it onto PATH (ln -s ~/tools/bin/tool ~/.local/bin/tool) to use it anywhere.
+set -euo pipefail
+
+main() {
+    local root binary
+    root=$(find_repo_root)
+    binary=$root/local/tool
+    if needs_build "$root" "$binary"; then
+        build_binary "$root" "$binary"
+    fi
+    TOOLS_DIR=$root exec "$binary" "$@"
+}
+
+find_repo_root() {
+    # Resolve the symlink so the CLI finds the repository from anywhere.
+    cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/.." && pwd
+}
+
+needs_build() {
+    local root=$1 binary=$2 newer
+    if [[ ! -x $binary ]]; then
+        return 0
+    fi
+    newer=$(find "$root/cmd" "$root/go.mod" "$root/go.sum" -newer "$binary" -print -quit)
+    [[ -n $newer ]]
+}
+
+build_binary() {
+    local root=$1 binary=$2
+    if ! command -v go >/dev/null; then
+        echo "tool: Go is needed to build the CLI; install golang (Debian: apt install golang)." >&2
+        exit 1
+    fi
+    mkdir -p "$(dirname "$binary")"
+    (cd "$root" && go build -o "$binary" ./cmd/tool)
+}
+
+if [[ ${BASH_SOURCE[0]} == "$0" ]]; then
+    main "$@"
+fi

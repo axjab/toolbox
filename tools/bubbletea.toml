@@ -1,0 +1,8 @@
+name = "Bubble Tea"
+repo = "charmbracelet/bubbletea"
+category = "libraries"
+status = "candidate"
+purpose = "Go TUI framework"
+decision = "The pick for my Go TUIs."
+source = "github-star"
+added = "2025-04-12"

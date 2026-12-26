@@ -1,0 +1,8 @@
+name = "browser-use"
+repo = "browser-use/browser-use"
+category = "browser"
+status = "candidate"
+purpose = "Browser automation for AI agents"
+decision = "The most popular agent browser; first to try when an agent needs a browser."
+source = "github-star"
+added = "2026-12-21"

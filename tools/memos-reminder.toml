@@ -1,0 +1,8 @@
+name = "memos-reminder"
+repo = "ertuil/memos-reminder"
+category = "self-hosted"
+status = "spotted"
+purpose = "Email reminders for Memos notes over SMTP"
+decision = "Only with Memos, which I don't run."
+source = "github-star"
+added = "2025-10-29"

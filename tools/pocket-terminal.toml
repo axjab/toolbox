@@ -1,0 +1,8 @@
+name = "pocket-terminal"
+repo = "4ier/pocket-terminal"
+category = "hardware"
+status = "spotted"
+purpose = "DIY handheld Linux terminal from a Pixel 7"
+decision = "Reference."
+source = "github-star"
+added = "2026-08-24"

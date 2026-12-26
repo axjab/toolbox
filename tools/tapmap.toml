@@ -1,0 +1,8 @@
+name = "tapmap"
+repo = "olalie/tapmap"
+category = "monitoring"
+status = "spotted"
+purpose = "Live map of where this computer connects on the internet"
+decision = "Curiosity."
+source = "github-star"
+added = "2026-06-09"

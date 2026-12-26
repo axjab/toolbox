@@ -1,0 +1,8 @@
+name = "Judo"
+repo = "giacomopiccinini/judo"
+category = "productivity"
+status = "spotted"
+purpose = "Multi-database TUI and CLI for todo lists"
+decision = "Taskdog is in use."
+source = "github-star"
+added = "2025-12-01"

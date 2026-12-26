@@ -1,0 +1,8 @@
+name = "docker-socket-proxy"
+repo = "Tecnativa/docker-socket-proxy"
+category = "containers"
+status = "spotted"
+purpose = "Proxy that limits what may reach the Docker socket"
+decision = "Use when a container needs Docker socket access."
+source = "github-star"
+added = "2026-08-03"

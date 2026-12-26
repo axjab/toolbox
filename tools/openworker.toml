@@ -1,0 +1,8 @@
+name = "OpenWorker"
+repo = "andrewyng/openworker"
+category = "ai-agent"
+status = "spotted"
+purpose = "Desktop app for everyday AI work, and an agent harness SDK"
+decision = "Not evaluated; I never use desktop clients, so only the SDK is of interest."
+source = "github-star"
+added = "2026-12-05"

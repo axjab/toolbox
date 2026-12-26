@@ -1,0 +1,8 @@
+name = "Part-DB"
+repo = "Part-DB/Part-DB-server"
+category = "self-hosted"
+status = "spotted"
+purpose = "Inventory of electronic components"
+decision = "For keyboard parts."
+source = "github-star"
+added = "2025-12-29"

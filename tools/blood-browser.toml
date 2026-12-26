@@ -1,0 +1,8 @@
+name = "blood-browser"
+repo = "context-dot-dev/blood-browser"
+category = "browser"
+status = "spotted"
+purpose = "Headless browser in one file with Playwright, Puppeteer, Selenium and MCP"
+decision = "Very new; not evaluated."
+source = "github-star"
+added = "2026-12-26"

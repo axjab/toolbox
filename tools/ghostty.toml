@@ -1,0 +1,8 @@
+name = "Ghostty"
+repo = "ghostty-org/ghostty"
+category = "terminal"
+status = "using"
+purpose = "Fast GPU terminal emulator"
+decision = "My terminal; configured in dotfiles."
+source = "dotfiles"
+added = "2026-10-05"

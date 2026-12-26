@@ -1,0 +1,8 @@
+name = "any-sync-bundle"
+repo = "grishy/any-sync-bundle"
+category = "notes"
+status = "spotted"
+purpose = "All-in-one self-hosted Anytype sync server"
+decision = "Only with Anytype."
+source = "github-star"
+added = "2025-12-23"

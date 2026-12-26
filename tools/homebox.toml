@@ -1,0 +1,8 @@
+name = "HomeBox"
+repo = "sysadminsmedia/homebox"
+category = "self-hosted"
+status = "spotted"
+purpose = "Home inventory"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-12-29"

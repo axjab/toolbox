@@ -1,0 +1,8 @@
+name = "scripts"
+repo = "axjab/scripts"
+category = "own"
+status = "using"
+purpose = "Small everyday command-line tools"
+decision = "My own."
+source = "github-star"
+added = "2025-04-17"

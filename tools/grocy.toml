@@ -1,0 +1,8 @@
+name = "Grocy"
+repo = "grocy/grocy"
+category = "self-hosted"
+status = "spotted"
+purpose = "Groceries and household management"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-07-26"

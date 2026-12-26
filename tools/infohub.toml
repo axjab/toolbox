@@ -1,0 +1,8 @@
+name = "infohub"
+repo = "axjab/infohub"
+category = "own"
+status = "using"
+purpose = "NATS-native information aggregation"
+decision = "My own."
+source = "github-star"
+added = "2026-10-22"

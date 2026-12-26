@@ -1,0 +1,8 @@
+name = "Traccar"
+repo = "traccar/traccar"
+category = "self-hosted"
+status = "spotted"
+purpose = "GPS tracking platform"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-12-04"

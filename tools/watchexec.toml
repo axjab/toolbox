@@ -1,0 +1,8 @@
+name = "watchexec"
+repo = "watchexec/watchexec"
+category = "dev-tools"
+status = "candidate"
+purpose = "Run commands when files change"
+decision = "The simple pick over watchman."
+source = "github-star"
+added = "2026-09-03"

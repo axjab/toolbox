@@ -1,0 +1,8 @@
+name = "niri"
+repo = "niri-wm/niri"
+category = "desktop"
+status = "using"
+purpose = "Scrollable-tiling Wayland compositor"
+decision = "My compositor."
+source = "dotfiles"
+added = "2026-08-15"

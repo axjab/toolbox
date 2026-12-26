@@ -1,0 +1,8 @@
+name = "rsync"
+repo = "RsyncProject/rsync"
+category = "files"
+status = "using"
+purpose = "Incremental file transfer"
+decision = "Everyday copying and backups."
+source = "github-star"
+added = "2025-12-05"

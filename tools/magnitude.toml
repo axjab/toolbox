@@ -1,0 +1,8 @@
+name = "magnitude"
+repo = "magnitudedev/magnitude"
+category = "ai-inference"
+status = "spotted"
+purpose = "Inference engine that spreads a model over GPU, RAM and SSD"
+decision = "Not evaluated; for the local-LLM server once hardware is chosen."
+source = "github-star"
+added = "2026-12-08"

@@ -1,0 +1,8 @@
+name = "Dockge"
+repo = "louislam/dockge"
+category = "containers"
+status = "spotted"
+purpose = "Web UI to manage docker compose stacks"
+decision = "Not evaluated; candidate compose manager."
+source = "github-star"
+added = "2025-12-25"

@@ -1,0 +1,8 @@
+name = "dtop"
+repo = "amir20/dtop"
+category = "containers"
+status = "using"
+purpose = "Terminal dashboard for Docker across hosts"
+decision = "In my dotfiles."
+source = "dotfiles"
+added = "2026-10-22"

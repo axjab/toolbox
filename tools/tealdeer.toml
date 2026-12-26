@@ -1,0 +1,8 @@
+name = "tealdeer"
+repo = "tealdeer-rs/tealdeer"
+category = "terminal"
+status = "using"
+purpose = "Fast tldr pages"
+decision = "In my dotfiles."
+source = "dotfiles"
+added = "2026-08-15"

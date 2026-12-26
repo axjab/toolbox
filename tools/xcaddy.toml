@@ -1,0 +1,8 @@
+name = "xcaddy"
+repo = "caddyserver/xcaddy"
+category = "web-server"
+status = "spotted"
+purpose = "Build Caddy with plugins"
+decision = "Needed if I add DNS or auth plugins."
+source = "github-star"
+added = "2025-12-24"

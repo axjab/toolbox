@@ -1,0 +1,8 @@
+name = "OpenObserve"
+repo = "openobserve/openobserve"
+category = "monitoring"
+status = "spotted"
+purpose = "Logs, metrics and traces platform"
+decision = "Heavier than I need today."
+source = "github-star"
+added = "2026-05-29"

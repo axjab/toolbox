@@ -1,0 +1,8 @@
+name = "textbee"
+repo = "textbee/textbee"
+category = "automation"
+status = "spotted"
+purpose = "Android phone as an SMS API"
+decision = "Compare with android-sms-gateway."
+source = "github-star"
+added = "2026-02-17"

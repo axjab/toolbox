@@ -1,0 +1,8 @@
+name = "AdGuard Home"
+repo = "AdguardTeam/AdGuardHome"
+category = "remote-access"
+status = "spotted"
+purpose = "Network-wide ad and tracker blocking DNS server"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-03-24"

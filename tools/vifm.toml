@@ -1,0 +1,8 @@
+name = "Vifm"
+repo = "vifm/vifm"
+category = "terminal"
+status = "spotted"
+purpose = "Vim-like terminal file manager"
+decision = "Yazi won."
+source = "github-star"
+added = "2026-01-10"

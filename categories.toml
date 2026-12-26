@@ -1,0 +1,159 @@
+# README sections, in this order. `keywords` guess the category on capture:
+# each one found in a repo's name or description scores 1, a matching GitHub
+# topic (spaces as dashes) scores 2. No hit gives "misc".
+
+[[category]]
+slug = "ai-harness"
+title = "AI harnesses"
+about = "The agent loop that drives a model: coding agents for the terminal."
+keywords = ["coding agent", "agent cli", "harness", "claude code", "codex", "ai coding", "coding assistant", "terminal agent", "agentic engineering"]
+
+[[category]]
+slug = "ai-interface"
+title = "AI interfaces"
+about = "Front ends to agents and models: web, desktop, mobile and chat UIs, and agent workspaces."
+keywords = ["chat ui", "webui", "web ui", "ai interface", "mobile app", "ai chat", "control claude", "chatgpt", "orchestrate", "from your phone", "any computer or phone"]
+
+[[category]]
+slug = "ai-agent"
+title = "AI agents and apps"
+about = "Agents and AI applications that do a job on their own: assistants, research, trading, translation."
+keywords = ["ai agent", "autonomous", "personal assistant", "trading", "multi-agent", "agents", "translat"]
+
+[[category]]
+slug = "ai-skills"
+title = "Agent skills, prompts and memory"
+about = "What makes an agent better at a job: skills, prompts, memory, context and MCP servers."
+keywords = ["skill", "skills", "prompt", "prompts", "memory", "mcp", "agent skills", "context"]
+
+[[category]]
+slug = "ai-inference"
+title = "Models and inference"
+about = "Running models: local inference engines and model servers."
+keywords = ["inference", "llm inference", "gguf", "local llm", "run models", "vram", "big ai models", "llama"]
+
+[[category]]
+slug = "browser"
+title = "Browsers, automation and scraping"
+about = "Headless browsers, browser automation and web scraping, mostly for agents."
+keywords = ["headless", "browser", "scraping", "scraper", "crawl", "playwright", "puppeteer", "web-scraping", "browser-automation"]
+
+[[category]]
+slug = "remote-access"
+title = "Remote access and networking"
+about = "Reaching machines: remote desktop, terminal sharing, VPN, DNS and proxies."
+keywords = ["remote desktop", "vpn", "tailscale", "wireguard", "share your terminal", "dns", "proxy", "ads", "teamviewer", "remote"]
+
+[[category]]
+slug = "containers"
+title = "Containers and virtualization"
+about = "Running workloads in isolation: container engines, compose managers, VMs."
+keywords = ["docker", "container", "podman", "compose", "kubernetes", "virtual machine", "containerd"]
+
+[[category]]
+slug = "web-server"
+title = "Web servers and reverse proxies"
+about = "Serving HTTPS in front of everything else."
+keywords = ["caddy", "web server", "reverse proxy", "https", "http server", "error pages"]
+
+[[category]]
+slug = "security"
+title = "Auth, secrets and security"
+about = "Sign-in, passwords and secrets, intrusion prevention, hardware keys."
+keywords = ["authentication", "openid", "oidc", "oauth", "password", "secret", "encryption", "intrusion", "ban hosts", "security", "yubikey", "sso", "bitwarden", "waf"]
+
+[[category]]
+slug = "monitoring"
+title = "Monitoring and logs"
+about = "Knowing what the servers and services are doing."
+keywords = ["monitoring", "logs", "log viewer", "observability", "uptime", "metrics", "server dashboard", "alerts", "change detection"]
+
+[[category]]
+slug = "automation"
+title = "Automation, webhooks and messaging"
+about = "Triggering scripts, scheduling, configuration management, notifications and messaging gateways."
+keywords = ["webhook", "automation", "cron", "shell commands", "ansible", "notification", "push", "sms", "signal", "whatsapp", "smtp", "nats"]
+
+[[category]]
+slug = "files"
+title = "Files, sync and backup"
+about = "Moving, sharing, syncing and backing up files."
+keywords = ["file server", "file sharing", "sync", "backup", "restic", "sftp", "webdav", "torrent", "file browser", "encrypted cloud", "filesystem"]
+
+[[category]]
+slug = "terminal"
+title = "Terminal and shell"
+about = "The terminal itself, the shell, and the small CLIs used all day."
+keywords = ["terminal", "shell", "prompt", "tmux", "fuzzy", "file manager", "tldr", "cd command", "ls", "cat(1)"]
+
+[[category]]
+slug = "notes"
+title = "Editors, notes and diagrams"
+about = "Writing, note-taking, knowledge bases, Markdown and diagrams."
+keywords = ["editor", "markdown", "notes", "note-taking", "knowledge base", "wiki", "journal", "diagram", "whiteboard"]
+
+[[category]]
+slug = "productivity"
+title = "Tasks, time and calendars"
+about = "Todo lists, time tracking, calendars, contacts and habits."
+keywords = ["task", "todo", "time tracking", "timewarrior", "taskwarrior", "calendar", "caldav", "vcard", "habit", "chores", "kanban", "reminder"]
+
+[[category]]
+slug = "dev-tools"
+title = "Developer tools"
+about = "Git, data wrangling, HTTP, schemas, file watchers, databases from the terminal."
+keywords = ["git", "github", "http client", "json", "yaml", "csv", "sql", "language server", "file modifications", "debug", "static site", "command runner", "vs code"]
+
+[[category]]
+slug = "libraries"
+title = "Libraries and frameworks"
+about = "Building blocks for my own tools: TUI kits, CLI frameworks, parsers."
+keywords = ["library", "framework", "tui framework", "parser", "components", "argument parsing", "bubble tea", "cli generator"]
+
+[[category]]
+slug = "data"
+title = "Databases and backends"
+about = "Storage and backends for apps: SQLite variants, local-first databases, messaging."
+keywords = ["sqlite", "database", "backend", "crdt", "postgres", "realtime", "local-first"]
+
+[[category]]
+slug = "self-hosted"
+title = "Self-hosted apps"
+about = "Services for daily life, run on my own servers."
+keywords = ["self-hosted", "selfhosted", "personal finance", "inventory", "recipe", "streaming", "gps", "resume", "url shortener", "comment engine", "medical record", "groceries"]
+
+[[category]]
+slug = "desktop"
+title = "Linux desktop and apps"
+about = "The desktop session and the GUI or TUI apps on it."
+keywords = ["wayland", "compositor", "desktop", "greeter", "bluetooth", "wifi", "pdf", "email client", "gif", "windows apps", "discord", "telegram"]
+
+[[category]]
+slug = "hardware"
+title = "Hardware and firmware"
+about = "Keyboards, handhelds and their firmware."
+keywords = ["keyboard", "qmk", "trackball", "handheld", "raspberry pi", "firmware"]
+
+[[category]]
+slug = "games"
+title = "Games and emulation"
+about = "Playing games on Linux."
+keywords = ["game", "emulator", "steam", "playstation", "minecraft", "bloodborne"]
+
+[[category]]
+slug = "reference"
+title = "Reference lists and learning"
+about = "Not tools: lists and courses to search when looking for one."
+keywords = ["awesome", "curated list", "list of", "lessons", "learn", "handbook", "cheatsheet", "collection of"]
+
+[[category]]
+slug = "own"
+title = "My own projects"
+about = "Tools I built and run."
+keywords = []
+
+[[category]]
+slug = "misc"
+title = "Unsorted"
+about = "Captured without a category match: give each one a category."
+keywords = []

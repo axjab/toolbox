@@ -1,0 +1,8 @@
+name = "Hugo"
+repo = "gohugoio/hugo"
+category = "dev-tools"
+status = "spotted"
+purpose = "Static site generator"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-12-17"

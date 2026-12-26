@@ -1,0 +1,8 @@
+name = "Starship"
+repo = "starship/starship"
+category = "terminal"
+status = "using"
+purpose = "Fast cross-shell prompt"
+decision = "My prompt."
+source = "dotfiles"
+added = "2025-07-22"

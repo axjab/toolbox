@@ -1,0 +1,8 @@
+name = "bubble-table"
+repo = "Evertras/bubble-table"
+category = "libraries"
+status = "spotted"
+purpose = "Interactive table component for Bubble Tea"
+decision = "When Bubbles' table is not enough."
+source = "github-star"
+added = "2026-04-24"

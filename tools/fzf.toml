@@ -1,0 +1,8 @@
+name = "fzf"
+repo = "junegunn/fzf"
+category = "terminal"
+status = "candidate"
+purpose = "Fuzzy finder for the command line"
+decision = "The standard; not in my dotfiles yet."
+source = "github-star"
+added = "2026-04-03"

@@ -1,0 +1,8 @@
+name = "Honker"
+repo = "russellromney/honker"
+category = "data"
+status = "using"
+purpose = "SQLite extension with NOTIFY/LISTEN, queues and pub/sub"
+decision = "belfry is built on it."
+source = "github-star"
+added = "2026-05-27"

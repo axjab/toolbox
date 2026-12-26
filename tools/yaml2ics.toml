@@ -1,0 +1,8 @@
+name = "yaml2ics"
+repo = "scientific-python/yaml2ics"
+category = "productivity"
+status = "spotted"
+purpose = "Converts YAML calendar entries to ICS"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-05-18"

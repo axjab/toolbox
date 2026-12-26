@@ -1,0 +1,8 @@
+name = "Ansible"
+repo = "ansible/ansible"
+category = "automation"
+status = "spotted"
+purpose = "Agentless configuration management"
+decision = "I use my own just-based dotfiles; consider for server provisioning."
+source = "github-star"
+added = "2026-10-08"

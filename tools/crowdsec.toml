@@ -1,0 +1,8 @@
+name = "CrowdSec"
+repo = "crowdsecurity/crowdsec"
+category = "security"
+status = "spotted"
+purpose = "IDS/IPS and bot detection with crowdsourced blocklists"
+decision = "Not evaluated; modern alternative to fail2ban."
+source = "github-star"
+added = "2026-07-06"

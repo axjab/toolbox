@@ -1,0 +1,8 @@
+name = "bat"
+repo = "sharkdp/bat"
+category = "terminal"
+status = "using"
+purpose = "Cat with syntax highlighting"
+decision = "In my dotfiles."
+source = "dotfiles"
+added = "2024-04-29"

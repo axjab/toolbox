@@ -1,0 +1,8 @@
+name = "Bubbles"
+repo = "charmbracelet/bubbles"
+category = "libraries"
+status = "candidate"
+purpose = "Components for Bubble Tea"
+decision = "Comes with Bubble Tea."
+source = "github-star"
+added = "2026-04-24"

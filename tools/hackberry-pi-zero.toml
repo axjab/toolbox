@@ -1,0 +1,8 @@
+name = "Hackberry Pi"
+repo = "ZitaoTech/Hackberry-Pi_Zero"
+category = "hardware"
+status = "spotted"
+purpose = "Handheld Linux terminal on a Pi Zero 2W"
+decision = "Reference."
+source = "github-star"
+added = "2026-08-24"

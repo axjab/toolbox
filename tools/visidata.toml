@@ -1,0 +1,8 @@
+name = "VisiData"
+repo = "saulpw/visidata"
+category = "dev-tools"
+status = "candidate"
+purpose = "Terminal spreadsheet for exploring data"
+decision = "The most capable terminal data explorer."
+source = "github-star"
+added = "2025-04-21"

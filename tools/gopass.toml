@@ -1,0 +1,8 @@
+name = "gopass"
+repo = "gopasspw/gopass"
+category = "security"
+status = "using"
+purpose = "Team-capable pass password store on git and GPG"
+decision = "My password store; synced by dotfiles."
+source = "dotfiles"
+added = "2025-12-06"

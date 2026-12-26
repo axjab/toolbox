@@ -1,0 +1,8 @@
+name = "Beszel"
+repo = "henrygd/beszel"
+category = "monitoring"
+status = "candidate"
+purpose = "Lightweight server monitoring with history, Docker stats and alerts"
+decision = "First pick for server metrics: light and popular."
+source = "github-star"
+added = "2026-02-01"

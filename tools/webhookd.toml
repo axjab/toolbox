@@ -1,0 +1,8 @@
+name = "webhookd"
+repo = "ncarlier/webhookd"
+category = "automation"
+status = "spotted"
+purpose = "Webhook server that runs shell scripts"
+decision = "I forked it as webhookd-kai."
+source = "github-star"
+added = "2026-02-26"

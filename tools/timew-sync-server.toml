@@ -1,0 +1,8 @@
+name = "timew-sync-server"
+repo = "timewarrior-synchronize/timew-sync-server"
+category = "productivity"
+status = "retired"
+purpose = "Timewarrior sync server"
+decision = "Went with Timewarrior."
+source = "github-star"
+added = "2026-09-08"

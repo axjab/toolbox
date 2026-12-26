@@ -1,0 +1,8 @@
+name = "tzarc/keyboards"
+repo = "tzarc/keyboards"
+category = "hardware"
+status = "spotted"
+purpose = "tzarc's custom keyboard designs"
+decision = "Reference."
+source = "github-star"
+added = "2026-09-07"

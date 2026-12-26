@@ -1,0 +1,8 @@
+name = "Miller"
+repo = "johnkerl/miller"
+category = "dev-tools"
+status = "spotted"
+purpose = "Awk/sed/sort for CSV, TSV and JSON"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-04-29"

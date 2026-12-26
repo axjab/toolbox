@@ -1,0 +1,8 @@
+name = "timewarrior-balance"
+repo = "guludo/timewarrior-balance"
+category = "productivity"
+status = "retired"
+purpose = "Balance of allotted versus spent hours for Timewarrior"
+decision = "Went with Timewarrior."
+source = "github-star"
+added = "2026-09-08"

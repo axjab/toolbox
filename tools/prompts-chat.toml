@@ -1,0 +1,8 @@
+name = "Prompts.chat (Awesome ChatGPT Prompts)"
+repo = "f/prompts.chat"
+category = "ai-skills"
+status = "spotted"
+purpose = "Community prompt collection"
+decision = "Reference only."
+source = "github-star"
+added = "2026-09-10"

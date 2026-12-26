@@ -1,0 +1,8 @@
+name = "tmux"
+repo = "tmux/tmux"
+category = "terminal"
+status = "using"
+purpose = "Terminal multiplexer"
+decision = "Runs alongside Herdr; the fallback when Herdr is not there."
+source = "github-star"
+added = "2026-10-10"

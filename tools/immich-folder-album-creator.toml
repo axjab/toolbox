@@ -1,0 +1,8 @@
+name = "immich-folder-album-creator"
+repo = "Salvoxia/immich-folder-album-creator"
+category = "self-hosted"
+status = "spotted"
+purpose = "Creates Immich albums from folders"
+decision = "Only with Immich."
+source = "github-star"
+added = "2026-01-01"

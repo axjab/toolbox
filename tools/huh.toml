@@ -1,0 +1,8 @@
+name = "Huh"
+repo = "charmbracelet/huh"
+category = "libraries"
+status = "candidate"
+purpose = "Terminal forms and prompts in Go"
+decision = "The pick for forms in Go CLIs."
+source = "github-star"
+added = "2025-04-12"

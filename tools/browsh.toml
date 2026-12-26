@@ -1,0 +1,8 @@
+name = "browsh"
+repo = "browsh-org/browsh"
+category = "browser"
+status = "spotted"
+purpose = "Text-based modern browser in the terminal"
+decision = "Curiosity."
+source = "github-star"
+added = "2026-05-03"

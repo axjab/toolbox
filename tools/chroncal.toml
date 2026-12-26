@@ -1,0 +1,8 @@
+name = "chroncal"
+repo = "DouglasdeMoura/chroncal"
+category = "productivity"
+status = "using"
+purpose = "Terminal calendar, todo and journal with CalDAV sync"
+decision = "In my dotfiles."
+source = "dotfiles"
+added = "2026-10-10"

@@ -1,0 +1,8 @@
+name = "changedetection.io"
+repo = "dgtlmoon/changedetection.io"
+category = "monitoring"
+status = "candidate"
+purpose = "Website change detection and alerts"
+decision = "The standard choice for watching pages."
+source = "github-star"
+added = "2026-04-02"

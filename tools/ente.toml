@@ -1,0 +1,8 @@
+name = "Ente"
+repo = "ente/ente"
+category = "files"
+status = "spotted"
+purpose = "End-to-end encrypted photos and files"
+decision = "Not evaluated; self-hostable photo backup."
+source = "github-star"
+added = "2026-10-12"

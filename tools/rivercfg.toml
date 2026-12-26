@@ -1,0 +1,8 @@
+name = "rivercfg"
+repo = "warrior0x7/rivercfg"
+category = "desktop"
+status = "spotted"
+purpose = "RiverWM and EWW dotfiles"
+decision = "Reference from before niri."
+source = "github-star"
+added = "2024-06-16"

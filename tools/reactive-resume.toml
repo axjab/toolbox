@@ -1,0 +1,8 @@
+name = "Reactive Resume"
+repo = "reactive-resume/reactive-resume"
+category = "self-hosted"
+status = "spotted"
+purpose = "Private resume builder"
+decision = "Compare with RenderCV."
+source = "github-star"
+added = "2026-01-01"

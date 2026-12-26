@@ -1,0 +1,8 @@
+name = "ajv-cli"
+repo = "ajv-validator/ajv-cli"
+category = "dev-tools"
+status = "spotted"
+purpose = "JSON Schema validation CLI"
+decision = "Compare with sourcemeta jsonschema."
+source = "github-star"
+added = "2025-05-31"

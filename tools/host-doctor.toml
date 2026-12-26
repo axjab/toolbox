@@ -1,0 +1,8 @@
+name = "host-doctor"
+repo = "axjab/host-doctor"
+category = "own"
+status = "using"
+purpose = "Check a host's health and security"
+decision = "My own; installed by my dotfiles."
+source = "own"
+added = "2026-12-26"

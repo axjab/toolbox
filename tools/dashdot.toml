@@ -1,0 +1,8 @@
+name = "Dashdot"
+repo = "MauriceNino/dashdot"
+category = "monitoring"
+status = "spotted"
+purpose = "Simple server dashboard"
+decision = "Beszel does more."
+source = "github-star"
+added = "2026-01-09"

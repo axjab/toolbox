@@ -1,0 +1,8 @@
+name = "ponytail"
+repo = "DietrichGebert/ponytail"
+category = "ai-skills"
+status = "spotted"
+purpose = "Skill that makes agents write less code, the lazy senior way"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-06-17"

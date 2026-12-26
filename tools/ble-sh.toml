@@ -1,0 +1,8 @@
+name = "ble.sh"
+repo = "akinomyoga/ble.sh"
+category = "terminal"
+status = "using"
+purpose = "Syntax highlighting and autosuggestions for Bash"
+decision = "In my Bash setup."
+source = "dotfiles"
+added = "2026-12-26"

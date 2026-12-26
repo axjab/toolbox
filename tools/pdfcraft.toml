@@ -1,0 +1,8 @@
+name = "PdfCraft"
+repo = "storytold/pdfcraft"
+category = "desktop"
+status = "spotted"
+purpose = "PDF reader and editor in Rust"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-12-13"

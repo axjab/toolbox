@@ -1,0 +1,8 @@
+name = "Mathesar"
+repo = "mathesar-foundation/mathesar"
+category = "data"
+status = "spotted"
+purpose = "Spreadsheet-like UI for Postgres"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-01-19"

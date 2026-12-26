@@ -1,0 +1,8 @@
+name = "impala"
+repo = "pythops/impala"
+category = "desktop"
+status = "spotted"
+purpose = "WiFi TUI"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-08-22"

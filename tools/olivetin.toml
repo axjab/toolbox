@@ -1,0 +1,8 @@
+name = "OliveTin"
+repo = "OliveTin/OliveTin"
+category = "automation"
+status = "spotted"
+purpose = "Web buttons for predefined shell commands"
+decision = "Not evaluated; nice for non-technical users."
+source = "github-star"
+added = "2026-11-05"

@@ -1,0 +1,8 @@
+name = "DNSControl"
+repo = "DNSControl/dnscontrol"
+category = "remote-access"
+status = "spotted"
+purpose = "DNS records as code"
+decision = "Not evaluated; useful for my alj.cx records."
+source = "github-star"
+added = "2026-08-20"

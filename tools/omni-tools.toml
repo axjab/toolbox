@@ -1,0 +1,8 @@
+name = "Omni-tools"
+repo = "iib0011/omni-tools"
+category = "self-hosted"
+status = "spotted"
+purpose = "Self-hosted everyday web utilities"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-01-19"

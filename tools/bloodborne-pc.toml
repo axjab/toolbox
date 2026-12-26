@@ -1,0 +1,8 @@
+name = "bloodborne_pc"
+repo = "deadinside28/bloodborne_pc"
+category = "games"
+status = "spotted"
+purpose = "Bloodborne running natively on Linux and Windows"
+decision = "Alternative to shadPS4."
+source = "github-star"
+added = "2026-10-27"

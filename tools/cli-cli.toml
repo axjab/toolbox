@@ -1,0 +1,8 @@
+name = "gh"
+repo = "cli/cli"
+category = "dev-tools"
+status = "using"
+purpose = "GitHub CLI"
+decision = "Logged in; my scripts and this inventory use it."
+source = "dotfiles"
+added = "2026-12-26"

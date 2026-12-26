@@ -1,0 +1,8 @@
+name = "sheets"
+repo = "maaslalani/sheets"
+category = "dev-tools"
+status = "spotted"
+purpose = "Terminal spreadsheet"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-05-03"

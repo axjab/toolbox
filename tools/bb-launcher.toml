@@ -1,0 +1,8 @@
+name = "BB_Launcher"
+repo = "rainmakerv3/BB_Launcher"
+category = "games"
+status = "using"
+purpose = "Bloodborne launcher and mod manager for shadPS4"
+decision = "Goes with shadPS4."
+source = "github-star"
+added = "2026-10-27"

@@ -1,0 +1,8 @@
+name = "ColaMD-themes"
+repo = "byteuser1977/ColaMD-themes"
+category = "notes"
+status = "spotted"
+purpose = "Markdown themes and slide layouts for exporting to HTML, PDF, slides and DOCX"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-12-16"

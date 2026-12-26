@@ -1,0 +1,8 @@
+name = "Ohm"
+repo = "ohmjs/ohm"
+category = "libraries"
+status = "spotted"
+purpose = "Build parsers and interpreters (JS)"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-08-30"

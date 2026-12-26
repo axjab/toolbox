@@ -1,0 +1,8 @@
+name = "eza"
+repo = "eza-community/eza"
+category = "terminal"
+status = "using"
+purpose = "Modern ls"
+decision = "Installed from its APT repository."
+source = "dotfiles"
+added = "2026-03-01"

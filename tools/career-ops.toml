@@ -1,0 +1,8 @@
+name = "Career-ops"
+repo = "career-ops-hq/career-ops"
+category = "ai-agent"
+status = "candidate"
+purpose = "AI job-search agent with a shared map of who's hiring"
+decision = "My job-search agent is built on this pattern; private CV work stays on Claude."
+source = "github-star"
+added = "2026-09-18"

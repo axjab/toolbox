@@ -1,0 +1,8 @@
+name = "Helix"
+repo = "helix-editor/helix"
+category = "notes"
+status = "using"
+purpose = "Modal text editor"
+decision = "My editor."
+source = "dotfiles"
+added = "2026-05-27"

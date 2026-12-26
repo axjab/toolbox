@@ -1,0 +1,8 @@
+name = "lazyjournal"
+repo = "Lifailon/lazyjournal"
+category = "monitoring"
+status = "spotted"
+purpose = "TUI for journald, files and container logs"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-05-29"

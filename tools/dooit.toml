@@ -1,0 +1,8 @@
+name = "Dooit"
+repo = "dooit-org/dooit"
+category = "productivity"
+status = "spotted"
+purpose = "TUI todo manager"
+decision = "Taskdog is in use."
+source = "github-star"
+added = "2026-07-21"

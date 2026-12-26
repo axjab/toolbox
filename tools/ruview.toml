@@ -1,0 +1,8 @@
+name = "RuView"
+repo = "ruvnet/RuView"
+category = "ai-agent"
+status = "spotted"
+purpose = "Turns ordinary WiFi signals into presence, pose and vital-sign sensing"
+decision = "Curiosity; no use case yet."
+source = "github-star"
+added = "2026-12-23"

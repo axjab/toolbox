@@ -1,0 +1,8 @@
+name = "Kiri"
+repo = "libracoder/kiri"
+category = "containers"
+status = "spotted"
+purpose = "Fast Docker-compatible container runtime with Linux machines and Kubernetes"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-11-09"

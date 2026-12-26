@@ -1,0 +1,8 @@
+name = "degoog"
+repo = "degoog-org/degoog"
+category = "self-hosted"
+status = "spotted"
+purpose = "Search aggregator with plugins"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-06-09"

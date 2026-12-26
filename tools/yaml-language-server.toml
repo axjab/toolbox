@@ -1,0 +1,8 @@
+name = "yaml-language-server"
+repo = "redhat-developer/yaml-language-server"
+category = "dev-tools"
+status = "spotted"
+purpose = "YAML language server"
+decision = "For Helix YAML support."
+source = "github-star"
+added = "2026-07-29"

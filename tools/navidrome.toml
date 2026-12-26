@@ -1,0 +1,8 @@
+name = "Navidrome"
+repo = "navidrome/navidrome"
+category = "self-hosted"
+status = "candidate"
+purpose = "Personal music streaming server"
+decision = "For the planned media server."
+source = "github-star"
+added = "2026-05-23"

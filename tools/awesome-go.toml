@@ -1,0 +1,8 @@
+name = "Awesome Go"
+repo = "avelino/awesome-go"
+category = "reference"
+status = "spotted"
+purpose = "Go libraries and tools"
+decision = "Reference."
+source = "github-star"
+added = "2025-05-31"

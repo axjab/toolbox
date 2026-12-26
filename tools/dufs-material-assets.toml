@@ -1,0 +1,8 @@
+name = "dufs-material-assets"
+repo = "TransparentLC/dufs-material-assets"
+category = "files"
+status = "spotted"
+purpose = "Material Design front end for dufs"
+decision = "Only with dufs."
+source = "github-star"
+added = "2026-10-19"

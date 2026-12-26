@@ -1,0 +1,8 @@
+name = "wttr.in"
+repo = "chubin/wttr.in"
+category = "terminal"
+status = "candidate"
+purpose = "Weather in the terminal with curl"
+decision = "Zero-install weather: curl wttr.in."
+source = "github-star"
+added = "2026-05-31"

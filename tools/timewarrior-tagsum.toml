@@ -1,0 +1,8 @@
+name = "timewarrior-tagsum"
+repo = "danteu/timewarrior-tagsum"
+category = "productivity"
+status = "retired"
+purpose = "Time per tag for Timewarrior"
+decision = "Went with Timewarrior."
+source = "github-star"
+added = "2026-09-08"

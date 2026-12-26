@@ -1,0 +1,8 @@
+name = "git-crypt"
+repo = "AGWA/git-crypt"
+category = "security"
+status = "spotted"
+purpose = "Transparent file encryption in git"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-10-12"

@@ -1,0 +1,8 @@
+name = "Yazi"
+repo = "sxyazi/yazi"
+category = "terminal"
+status = "using"
+purpose = "Fast terminal file manager"
+decision = "My file manager."
+source = "dotfiles"
+added = "2026-01-10"

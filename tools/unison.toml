@@ -1,0 +1,8 @@
+name = "Unison"
+repo = "bcpierce00/unison"
+category = "files"
+status = "spotted"
+purpose = "Two-way file synchronizer"
+decision = "Syncthing is the default."
+source = "github-star"
+added = "2025-12-07"

@@ -1,0 +1,8 @@
+name = "Tabiew"
+repo = "shshemi/tabiew"
+category = "dev-tools"
+status = "spotted"
+purpose = "TUI to view and query CSV, TSV and Parquet"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-12-01"

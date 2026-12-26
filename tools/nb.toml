@@ -1,0 +1,8 @@
+name = "nb"
+repo = "xwmx/nb"
+category = "notes"
+status = "using"
+purpose = "CLI and web notes, bookmarks and archives in plain text"
+decision = "In my dotfiles."
+source = "dotfiles"
+added = "2026-10-17"

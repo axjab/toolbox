@@ -1,0 +1,8 @@
+name = "docker-steam-headless"
+repo = "Steam-Headless/docker-steam-headless"
+category = "games"
+status = "spotted"
+purpose = "Headless Steam in Docker with NVIDIA GPU and web UI"
+decision = "For the planned media/GPU server."
+source = "github-star"
+added = "2026-09-08"

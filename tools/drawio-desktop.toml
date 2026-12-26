@@ -1,0 +1,8 @@
+name = "drawio-desktop"
+repo = "jgraph/drawio-desktop"
+category = "notes"
+status = "spotted"
+purpose = "draw.io desktop app"
+decision = "I never use desktop clients; the web version is the same."
+source = "github-star"
+added = "2026-08-30"

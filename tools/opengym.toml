@@ -1,0 +1,8 @@
+name = "openGym"
+repo = "DuarteSantos8/openGym"
+category = "self-hosted"
+status = "spotted"
+purpose = "Gym and body-weight tracker app"
+decision = "I have an opengym repo."
+source = "github-star"
+added = "2026-10-12"

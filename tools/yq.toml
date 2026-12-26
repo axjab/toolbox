@@ -1,0 +1,8 @@
+name = "yq"
+repo = "mikefarah/yq"
+category = "dev-tools"
+status = "candidate"
+purpose = "YAML, JSON, XML, TOML processor"
+decision = "jq for YAML."
+source = "github-star"
+added = "2024-11-26"

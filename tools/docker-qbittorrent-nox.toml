@@ -1,0 +1,8 @@
+name = "docker-qbittorrent-nox"
+repo = "qbittorrent/docker-qbittorrent-nox"
+category = "files"
+status = "spotted"
+purpose = "Official headless qBittorrent Docker image"
+decision = "For the media server."
+source = "github-star"
+added = "2026-10-25"

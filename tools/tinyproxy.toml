@@ -1,0 +1,8 @@
+name = "Tinyproxy"
+repo = "tinyproxy/tinyproxy"
+category = "remote-access"
+status = "spotted"
+purpose = "Lightweight HTTP/HTTPS proxy daemon"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-07-14"

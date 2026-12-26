@@ -1,0 +1,8 @@
+name = "GnuPG"
+repo = "gpg/gnupg"
+category = "security"
+status = "using"
+purpose = "Encryption and signing"
+decision = "Backs gopass; configured in dotfiles."
+source = "dotfiles"
+added = "2026-12-26"

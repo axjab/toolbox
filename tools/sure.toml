@@ -1,0 +1,8 @@
+name = "Sure"
+repo = "we-promise/sure"
+category = "self-hosted"
+status = "candidate"
+purpose = "Personal finance app (community fork of Maybe)"
+decision = "The maintained successor to Maybe."
+source = "github-star"
+added = "2026-10-14"

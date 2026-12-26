@@ -1,0 +1,8 @@
+name = "Glow"
+repo = "charmbracelet/glow"
+category = "notes"
+status = "using"
+purpose = "Render Markdown in the terminal"
+decision = "In my dotfiles."
+source = "dotfiles"
+added = "2026-12-26"

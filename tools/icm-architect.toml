@@ -1,0 +1,8 @@
+name = "ICM architect"
+repo = "RinDig/icm-architect"
+category = "ai-skills"
+status = "using"
+purpose = "Skill that designs a folder structure as agent architecture"
+decision = "Installed as a skill; used to shape my agent repos."
+source = "github-star"
+added = "2026-12-05"

@@ -1,0 +1,8 @@
+name = "android-sms-gateway"
+repo = "capcom6/android-sms-gateway"
+category = "automation"
+status = "spotted"
+purpose = "Turns an Android phone into an SMS gateway with an API"
+decision = "Compare with textbee."
+source = "github-star"
+added = "2026-06-11"

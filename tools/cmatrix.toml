@@ -1,0 +1,8 @@
+name = "cmatrix"
+repo = "abishekvashok/cmatrix"
+category = "terminal"
+status = "spotted"
+purpose = "Matrix rain in the terminal"
+decision = "For fun."
+source = "github-star"
+added = "2026-08-12"

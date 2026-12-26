@@ -1,0 +1,8 @@
+name = "Fasten"
+repo = "fastenhealth/fasten-onprem"
+category = "self-hosted"
+status = "spotted"
+purpose = "Self-hosted personal medical records"
+decision = "Private data: local only."
+source = "github-star"
+added = "2025-12-15"

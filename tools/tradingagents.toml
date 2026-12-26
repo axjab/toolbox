@@ -1,0 +1,8 @@
+name = "TradingAgents"
+repo = "TauricResearch/TradingAgents"
+category = "ai-agent"
+status = "spotted"
+purpose = "Multi-agent framework for financial trading research"
+decision = "Not evaluated; the more popular of the two trading agents."
+source = "github-star"
+added = "2026-12-05"

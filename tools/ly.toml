@@ -1,0 +1,8 @@
+name = "ly"
+repo = "fairyglade/ly"
+category = "desktop"
+status = "retired"
+purpose = "TUI display manager"
+decision = "Archived in my dotfiles (zzz/)."
+source = "dotfiles"
+added = "2026-12-26"

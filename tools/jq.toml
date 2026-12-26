@@ -1,0 +1,8 @@
+name = "jq"
+repo = "jqlang/jq"
+category = "dev-tools"
+status = "using"
+purpose = "JSON processor"
+decision = "Hooks and scripts need it."
+source = "manual"
+added = "2026-12-26"

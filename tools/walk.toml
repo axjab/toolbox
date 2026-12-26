@@ -1,0 +1,8 @@
+name = "walk"
+repo = "antonmedv/walk"
+category = "terminal"
+status = "spotted"
+purpose = "Terminal file navigator"
+decision = "Yazi won."
+source = "github-star"
+added = "2024-04-13"

@@ -1,0 +1,8 @@
+name = "mattpocock/skills"
+repo = "mattpocock/skills"
+category = "ai-skills"
+status = "spotted"
+purpose = "Engineering skills for coding agents from Matt Pocock's .agents folder"
+decision = "Not evaluated; mine for ideas for praxis."
+source = "github-star"
+added = "2026-12-04"

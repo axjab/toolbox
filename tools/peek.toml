@@ -1,0 +1,8 @@
+name = "Peek"
+repo = "phw/peek"
+category = "desktop"
+status = "spotted"
+purpose = "Animated GIF screen recorder"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-04-17"

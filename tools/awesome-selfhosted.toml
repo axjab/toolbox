@@ -1,0 +1,8 @@
+name = "Awesome self-hosted"
+repo = "awesome-selfhosted/awesome-selfhosted"
+category = "reference"
+status = "using"
+purpose = "Free self-hostable services"
+decision = "Search here for self-hosted apps."
+source = "github-star"
+added = "2026-05-18"

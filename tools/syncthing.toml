@@ -1,0 +1,8 @@
+name = "Syncthing"
+repo = "syncthing/syncthing"
+category = "files"
+status = "candidate"
+purpose = "Continuous peer-to-peer file sync"
+decision = "The default for syncing folders between machines."
+source = "github-star"
+added = "2025-11-15"

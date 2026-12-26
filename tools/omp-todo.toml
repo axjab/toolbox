@@ -1,0 +1,8 @@
+name = "omp-todo"
+repo = "axjab/omp-todo"
+category = "own"
+status = "using"
+purpose = "Shared file-backed TODOs for omp"
+decision = "My own."
+source = "own"
+added = "2026-12-26"

@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Refuse a commit with an invalid entry or a stale README.
+# Enabled per clone by: git config core.hooksPath .githooks
+set -euo pipefail
+
+main() {
+    run_inventory_check
+}
+
+run_inventory_check() {
+    "$(git rev-parse --show-toplevel)/bin/tool" check
+}
+
+if [[ ${BASH_SOURCE[0]} == "$0" ]]; then
+    main "$@"
+fi

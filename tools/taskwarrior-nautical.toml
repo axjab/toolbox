@@ -1,0 +1,8 @@
+name = "taskwarrior-nautical"
+repo = "catanadj/taskwarrior-nautical"
+category = "productivity"
+status = "spotted"
+purpose = "Real-world recurrence for Taskwarrior"
+decision = "Only with Taskwarrior."
+source = "github-star"
+added = "2025-12-21"

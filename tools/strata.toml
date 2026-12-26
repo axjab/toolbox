@@ -1,0 +1,8 @@
+name = "Strata"
+repo = "Niko1221/Strata"
+category = "ai-inference"
+status = "spotted"
+purpose = "One-click big-model inference on consumer hardware"
+decision = "Not evaluated; compare with llama.cpp when going local."
+source = "github-star"
+added = "2026-12-07"

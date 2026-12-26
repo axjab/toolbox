@@ -1,0 +1,8 @@
+name = "BookStack"
+repo = "BookStackApp/BookStack"
+category = "notes"
+status = "spotted"
+purpose = "Self-hosted documentation wiki (moved to Codeberg)"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-09-10"

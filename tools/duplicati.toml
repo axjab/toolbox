@@ -1,0 +1,8 @@
+name = "Duplicati"
+repo = "duplicati/duplicati"
+category = "files"
+status = "spotted"
+purpose = "Encrypted backups to the cloud"
+decision = "restic is the default."
+source = "github-star"
+added = "2025-12-31"

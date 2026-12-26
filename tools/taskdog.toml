@@ -1,0 +1,8 @@
+name = "Taskdog"
+repo = "Kohei-Wada/taskdog"
+category = "productivity"
+status = "using"
+purpose = "Keyboard-only terminal task manager with schedule optimization (and an MCP server)"
+decision = "In my dotfiles and installed with its MCP server."
+source = "github-star"
+added = "2026-05-15"

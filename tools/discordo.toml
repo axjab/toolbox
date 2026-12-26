@@ -1,0 +1,8 @@
+name = "Discordo"
+repo = "ayn2op/discordo"
+category = "desktop"
+status = "spotted"
+purpose = "Terminal Discord client"
+decision = "Not evaluated."
+source = "github-star"
+added = "2025-04-21"

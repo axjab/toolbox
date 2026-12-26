@@ -1,0 +1,8 @@
+name = "whatsapp-web.js"
+repo = "wwebjs/whatsapp-web.js"
+category = "automation"
+status = "spotted"
+purpose = "WhatsApp client library for Node.js"
+decision = "I host it (axjab/wwebjs) with NATS."
+source = "github-star"
+added = "2026-06-30"

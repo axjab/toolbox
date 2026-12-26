@@ -1,0 +1,8 @@
+name = "archify"
+repo = "tt-a1i/archify"
+category = "ai-skills"
+status = "spotted"
+purpose = "Turns an idea, plan or codebase into an interactive diagram"
+decision = "Not evaluated; candidate for architecture diagrams (I want SVG in HTML)."
+source = "github-star"
+added = "2026-11-09"

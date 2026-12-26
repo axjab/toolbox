@@ -1,0 +1,8 @@
+name = "pCloud console client"
+repo = "pCloud/console-client"
+category = "files"
+status = "spotted"
+purpose = "pCloud console client for Linux"
+decision = "Only if I use pCloud."
+source = "github-star"
+added = "2024-04-05"

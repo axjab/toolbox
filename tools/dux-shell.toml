@@ -1,0 +1,8 @@
+name = "Dux shell"
+repo = "duxlabs-dev/dux-shell"
+category = "desktop"
+status = "using"
+purpose = "Desktop shell for niri and other Wayland compositors"
+decision = "In my dotfiles."
+source = "dotfiles"
+added = "2026-10-05"

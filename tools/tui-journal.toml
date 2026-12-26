@@ -1,0 +1,8 @@
+name = "tui-journal"
+repo = "AmmarAbouZor/tui-journal"
+category = "notes"
+status = "spotted"
+purpose = "TUI journal app"
+decision = "jrnl is in use."
+source = "github-star"
+added = "2025-12-20"

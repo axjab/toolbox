@@ -1,0 +1,8 @@
+name = "Watchman"
+repo = "meta/watchman"
+category = "dev-tools"
+status = "spotted"
+purpose = "File-watching service"
+decision = "Heavier than watchexec."
+source = "github-star"
+added = "2026-09-02"

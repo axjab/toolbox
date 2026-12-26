@@ -1,0 +1,8 @@
+name = "BentoPDF"
+repo = "alam00000/bentopdf"
+category = "desktop"
+status = "spotted"
+purpose = "Private in-browser PDF toolkit"
+decision = "Not evaluated."
+source = "github-star"
+added = "2026-07-16"

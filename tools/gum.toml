@@ -1,0 +1,8 @@
+name = "Gum"
+repo = "charmbracelet/gum"
+category = "libraries"
+status = "candidate"
+purpose = "Glamorous prompts and widgets for shell scripts"
+decision = "The pick for interactive Bash scripts."
+source = "github-star"
+added = "2025-04-12"

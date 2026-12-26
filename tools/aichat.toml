@@ -1,0 +1,8 @@
+name = "AIChat"
+repo = "sigoden/aichat"
+category = "ai-harness"
+status = "retired"
+purpose = "All-in-one LLM CLI with shell assistant, chat REPL, RAG and agents"
+decision = "Archived in my dotfiles (zzz/); replaced by Claude Code and omp."
+source = "github-star"
+added = "2026-06-14"

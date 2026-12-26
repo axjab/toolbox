@@ -1,0 +1,8 @@
+name = "caddy-dns/porkbun"
+repo = "caddy-dns/porkbun"
+category = "web-server"
+status = "spotted"
+purpose = "Caddy DNS plugin for Porkbun (ACME DNS challenge, wildcard certs)"
+decision = "Not set up; needs xcaddy."
+source = "github-star"
+added = "2025-12-24"

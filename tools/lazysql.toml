@@ -1,0 +1,8 @@
+name = "lazysql"
+repo = "jorgerojas26/lazysql"
+category = "dev-tools"
+status = "spotted"
+purpose = "TUI database client"
+decision = "Compare with gobang."
+source = "github-star"
+added = "2025-12-20"
