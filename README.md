@@ -6,22 +6,33 @@ It exists so I never again lose a repo I starred ("that fast remote desktop thin
 
 ## Use
 
+Run `just` or `just help` to see every recipe; the root [justfile](justfile) wraps `bin/tool`.
+
 | Do | Command |
 |---|---|
-| Capture a repo or link, in my own words | `tool add github.com/owner/repo fast remote desktop control` |
-| Capture what I starred on GitHub | star it, then `tool stars` |
-| Find what I have for a need | `tool find remote desktop` |
-| See what's trending that I don't have | `tool scan` (or `weekly`, `monthly`, `yearly`, a topic; `tool scan topics` lists them) |
-| Record a decision | `tool set rustdesk status=using decision="…" record=2027-01-05-remote-desktop.md` |
-| Refresh stars, licenses and activity | `tool refresh` |
+| Capture a repo or link, in my own words | `just add github.com/owner/repo fast remote desktop control` |
+| Capture several links with no purpose words | `just add <link1> <link2> …` |
+| Capture what I starred on GitHub | star it, then `just stars` |
+| Find what I have for a need | `just find remote desktop` |
+| List saved links as plain rows | `just list` (or `just list UNEXPLORED`) |
+| Browse saved links | `just tui` (searchable table; `/` filters, `s` cycles status) |
+| See what's trending that I don't have | `just scan` (or `weekly`, `monthly`, `yearly`, a topic; `just scan topics` lists them) |
+| Show one entry and its facts | `just show rustdesk` |
+| Record a decision | `just set rustdesk status=using decision="…" record=2027-01-05-remote-desktop.md` |
+| Change a field | `just set rustdesk decision="…"` |
+| Add a personal note | `just set rustdesk note="…"` |
+| Refresh stars, licenses and activity | `just refresh` |
+| Regenerate the README inventory | `just render` |
+| Validate everything | `just check` |
+| Fast-forward this repo | `just update` |
 
-Capture is a single command: GitHub facts are read live, the category is guessed from keywords, the status starts at `spotted`, and the README re-renders. A trendshift.io link works too. From any agent session in this folder, saying "capture <link>" does the same (see [AGENTS.md](AGENTS.md)).
+Capture is a single command: GitHub facts are read live, the category is guessed from keywords, the status starts at `spotted`, and the README re-renders. A trendshift.io link works too. Mark a backlog entry by putting `UNEXPLORED` in its decision, then search with `just find UNEXPLORED` or `just list UNEXPLORED`. From any agent session in this folder, saying "capture <link>" does the same (see [AGENTS.md](AGENTS.md)).
 
 **Statuses**: `using` (in use now) · `planned` (chosen, not set up yet) · `candidate` (the pick to try when the need comes up) · `spotted` (captured, not evaluated) · `retired` (used before, replaced) · `rejected` (evaluated and turned down). Choosing between candidates is [tech-advisor](https://github.com/axjab/tech-advisor)'s job; its decision record is named in `record`.
 
 ## Setup
 
-Needs Go 1.24+ and the GitHub CLI (`gh auth login`). `bin/tool` builds the CLI into `local/` on first run and again whenever the source changes.
+Needs Go 1.24.2+, [just](https://just.systems) and the GitHub CLI (`gh auth login`). `bin/tool` builds the CLI and TUI into `local/` on first run and again whenever the source changes.
 
 ```bash
 ln -s ~/tools/bin/tool ~/.local/bin/tool   # use `tool` from anywhere
@@ -32,11 +43,14 @@ git config core.hooksPath .githooks         # commits run `tool check`
 
 | Path | What it is |
 |---|---|
-| `tools/<slug>.toml` | One entry: name, repo or url, category, status, purpose, decision, decided, record, tags, source, added |
+| `tools/<slug>.toml` | One entry: name, repo or url, category, status, purpose, decision, note, decided, record, tags, source, added |
 | [categories.toml](categories.toml) | README sections, in order, with the keywords that guess a category |
-| `data/facts.json` | GitHub facts per repo (`tool refresh`); never typed by hand |
-| `data/trendshift-seen.json` | Repos already shown by `tool scan`, so a scan shows only what's new |
-| [cmd/tool/](cmd/tool/) | The CLI (Go, one dependency: BurntSushi/toml) |
+| `data/facts.json` | GitHub facts per repo (`just refresh`); never typed by hand |
+| `data/trendshift-seen.json` | Repos already shown by `just scan`, so a scan shows only what's new |
+| [justfile](justfile) | Command center: `just help` lists every recipe; recipes delegate to `bin/tool` |
+| [scripts/check.sh](scripts/check.sh) | `just check`: inventory, justfile/README drift, gofmt, go vet and Go tests |
+| [cmd/tool/](cmd/tool/) | The CLI and TUI (Go; BurntSushi/toml and Charm v2) |
+| [docs/manual-testing.md](docs/manual-testing.md) | Steps to check the TUI and owner-only commands by hand |
 
 ## Inventory
 

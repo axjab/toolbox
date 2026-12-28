@@ -18,6 +18,7 @@ const usage = `tool: the inventory of every tool I use or may use.
   tool find <words>... [-s status] [-c category]                 what do I have for X?
   tool show <slug|owner/repo>                                     one entry and its facts
   tool set <slug|owner/repo> key=value...                         change fields (tags=a,b)
+  tool tui [words...] [-s status] [-c category] [--plain]         browse saved entries; plain rows when piped
   tool scan [daily|weekly|monthly|yearly|topics|<topic>] [--all]  new repos trending on trendshift.io
   tool stars [--dry-run]                                          import GitHub stars not yet captured
   tool refresh                                                    re-read GitHub facts for every repo
@@ -37,7 +38,7 @@ func main() {
 	commands := map[string]func([]string) error{
 		"add": cmdAdd, "find": cmdFind, "show": cmdShow, "set": cmdSet,
 		"scan": cmdScan, "stars": cmdStars, "refresh": cmdRefresh,
-		"render": cmdRender, "check": cmdCheck,
+		"render": cmdRender, "check": cmdCheck, "tui": cmdTUI,
 	}
 	run, ok := commands[os.Args[1]]
 	if !ok {

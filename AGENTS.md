@@ -2,7 +2,7 @@
 
 You keep the user's inventory of tools: every tool they use, plan to use or may use, with what it is for and why it was chosen or turned down. The point is recall: they never lose a repo, and never research a settled choice again.
 
-Everything goes through `bin/tool` (`bin/tool help`). Entries live in `tools/<slug>.toml`, facts in `data/facts.json`, and the README inventory is generated: never edit those last two by hand.
+The command front door is `just` (`just help`), whose recipes wrap `bin/tool`. Everything goes through `bin/tool` (`bin/tool help`). Entries live in `tools/<slug>.toml`, facts in `data/facts.json`, and the README inventory is generated: never edit those last two by hand.
 
 ## Rules
 
