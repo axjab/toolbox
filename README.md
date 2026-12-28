@@ -119,7 +119,7 @@ Front ends to agents and models: web, desktop, mobile and chat UIs, and agent wo
 
 | Tool | Status | Purpose | Decision | Note | GitHub |
 |---|---|---|---|---|---|
-| [Herdr](https://github.com/herdrdev/herdr) | **using** 2026-12-26 | Terminal workspace for running many coding agents in panes, across SSH machines | Engineers' terminal interface, fixed by me: runs claude and omp unwrapped, shows working/blocked/idle per pane, detach and reattach. |  | ★57k · Apache-2.0 |
+| [Herdr](https://github.com/herdrdev/herdr) | **using** 2026-12-26 | Terminal workspace for running many coding agents in panes, across SSH machines | Engineers' terminal interface, fixed by me: runs claude and omp unwrapped, shows working/blocked/idle per pane, detach and reattach. | note | ★57k · Apache-2.0 |
 | [T3 Code](https://github.com/pingdotgg/t3code) | planned 2026-12-26 | Web and mobile app to drive Claude Code, omp and other agents remotely | Engineers' browser and phone interface: healthiest project in the field; omp runs as an ACP agent. Pair directly over Tailscale, never T3 Connect; telemetry off. |  | ★113k · MIT |
 | [Paseo](https://github.com/getpaseo/paseo) | candidate 2026-12-25 | Self-hosted daemon with mobile, desktop and web apps for coding agents | Runner-up to T3 Code. Pick it if I want zero vendor services and accept a one-person project. |  | ★29k · NOASSERTION |
 | [LobeHub](https://github.com/lobehub/lobehub) | retired 2026-12-26 | Self-hosted chat and agent workspace with mobile apps | Chosen 2026-12-16 and deployed, then superseded by Hermes for non-technical users. License adds restrictions to Apache 2.0; mobile app is closed source. |  | ★87k · NOASSERTION |
