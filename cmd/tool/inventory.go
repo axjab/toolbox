@@ -26,6 +26,7 @@ type Tool struct {
 	Status   string   `toml:"status"`
 	Purpose  string   `toml:"purpose"`
 	Decision string   `toml:"decision"`
+	Note     string   `toml:"note"`
 	Decided  string   `toml:"decided,omitempty"`
 	Record   string   `toml:"record,omitempty"`
 	Tags     []string `toml:"tags,omitempty"`
@@ -376,8 +377,8 @@ func (inv *Inventory) validate(t *Tool) []string {
 			add("%s %q is not YYYY-MM-DD", d.name, d.val)
 		}
 	}
-	if strings.ContainsAny(t.Purpose+t.Decision, "\n") {
-		add("purpose and decision must be one line")
+	if strings.ContainsAny(t.Purpose+t.Decision+t.Note, "\n") {
+		add("purpose, decision and note must be one line")
 	}
 	return errs
 }

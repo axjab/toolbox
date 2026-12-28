@@ -178,7 +178,7 @@ func (inv *Inventory) writeAll() error {
 
 func cmdSet(raw []string) error {
 	if len(raw) < 2 {
-		return errors.New("usage: tool set <slug|owner/repo> key=value... (keys: name repo url category status purpose decision decided record tags source added)")
+		return errors.New("usage: tool set <slug|owner/repo> key=value... (keys: name repo url category status purpose decision note decided record tags source added)")
 	}
 	inv, err := load()
 	if err != nil {
@@ -198,7 +198,8 @@ func cmdSet(raw []string) error {
 		fields := map[string]*string{
 			"name": &t.Name, "repo": &t.Repo, "url": &t.URL, "category": &t.Category,
 			"status": &t.Status, "purpose": &t.Purpose, "decision": &t.Decision,
-			"decided": &t.Decided, "record": &t.Record, "source": &t.Source, "added": &t.Added,
+			"note": &t.Note, "decided": &t.Decided, "record": &t.Record,
+			"source": &t.Source, "added": &t.Added,
 		}
 		switch {
 		case k == "tags":
@@ -296,6 +297,9 @@ func cmdFind(raw []string) error {
 			stars = "★" + shortCount(f.Stars)
 		}
 		fmt.Printf("%-24s %-9s %-15s %6s  %s\n%-24s why: %s\n", t.Slug, t.Status, t.Category, stars, t.Purpose, "", t.Decision)
+		if t.Note != "" {
+			fmt.Printf("%-24s note: %s\n", "", t.Note)
+		}
 	}
 	return nil
 }
@@ -324,7 +328,7 @@ func (inv *Inventory) find(words []string, status, category string) []hit {
 			continue
 		}
 		f, _ := inv.facts(t)
-		strong := strings.ToLower(strings.Join([]string{t.Name, t.Repo, t.Slug, t.Purpose, strings.Join(t.Tags, " ")}, " "))
+		strong := strings.ToLower(strings.Join([]string{t.Name, t.Repo, t.Slug, t.Purpose, t.Note, strings.Join(t.Tags, " ")}, " "))
 		weak := strings.ToLower(strings.Join([]string{f.Description, strings.Join(f.Topics, " "), t.Decision, t.Category}, " "))
 		score, matched := 0, 0
 		for _, term := range terms {

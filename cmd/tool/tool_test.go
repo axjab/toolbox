@@ -118,6 +118,7 @@ category = "remote-access"
 status = "candidate"
 purpose = "Self-hosted remote desktop control"
 decision = "Most popular | self-hostable"
+note = "try over Tailscale"
 added = "2026-12-26"
 `)
 	write("tools/bad.toml", `name = "Bad"
@@ -150,6 +151,9 @@ colour = "red"
 	if hits := inv.find([]string{"fast", "remote", "desktop", "control"}, "", ""); len(hits) == 0 || hits[0].tool.Slug != "rustdesk" {
 		t.Errorf("find did not rank rustdesk first: %+v", hits)
 	}
+	if hits := inv.find([]string{"tailscale"}, "", ""); len(hits) == 0 || hits[0].tool.Slug != "rustdesk" {
+		t.Errorf("find did not search the note: %+v", hits)
+	}
 	if got := inv.inferCategory("x", "A fast remote desktop", nil); got != "remote-access" {
 		t.Errorf("inferCategory = %q", got)
 	}
@@ -158,7 +162,7 @@ colour = "red"
 	if err != nil {
 		t.Fatal(err)
 	}
-	for _, want := range []string{"intro\n", "tail\n", "[RustDesk](https://github.com/rustdesk/rustdesk)", `Most popular \| self-hostable`, "★138k · AGPL-3.0"} {
+	for _, want := range []string{"intro\n", "tail\n", "[RustDesk](https://github.com/rustdesk/rustdesk)", `Most popular \| self-hostable`, "try over Tailscale", "★138k · AGPL-3.0"} {
 		if !strings.Contains(out, want) {
 			t.Errorf("render is missing %q:\n%s", want, out)
 		}

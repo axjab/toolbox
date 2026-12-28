@@ -88,10 +88,10 @@ func (inv *Inventory) render() string {
 			return tools[i].Slug < tools[j].Slug
 		})
 		fmt.Fprintf(&b, "\n## %s\n\n%s\n\n", c.Title, c.About)
-		b.WriteString("| Tool | Status | Purpose | Decision | GitHub |\n|---|---|---|---|---|\n")
+		b.WriteString("| Tool | Status | Purpose | Decision | Note | GitHub |\n|---|---|---|---|---|---|\n")
 		for _, t := range tools {
-			fmt.Fprintf(&b, "| %s | %s | %s | %s | %s |\n", inv.toolCell(t), statusCell(t),
-				cell(t.Purpose), cell(t.Decision), inv.factsCell(t))
+			fmt.Fprintf(&b, "| %s | %s | %s | %s | %s | %s |\n", inv.toolCell(t), statusCell(t),
+				cell(t.Purpose), cell(t.Decision), cell(t.Note), inv.factsCell(t))
 		}
 	}
 	return b.String()
