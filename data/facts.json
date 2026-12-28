@@ -78,7 +78,7 @@
   },
   "adguardteam/adguardhome": {
     "repo": "AdguardTeam/AdGuardHome",
-    "description": "Network-wide ads & trackers blocking DNS server",
+    "description": "Network-wide ads \u0026 trackers blocking DNS server",
     "stars": 39565,
     "license": "GPL-3.0",
     "language": "Go",
@@ -380,6 +380,24 @@
     "homepage": "https://anytype.io",
     "pushed": "2026-12-17",
     "fetched": "2026-12-26"
+  },
+  "apache/guacamole-server": {
+    "repo": "apache/guacamole-server",
+    "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support.",
+    "stars": 4092,
+    "license": "Apache-2.0",
+    "language": "C",
+    "topics": [
+      "guacamole",
+      "c",
+      "network-client",
+      "java",
+      "network-server",
+      "javascript"
+    ],
+    "homepage": "https://guacamole.apache.org/",
+    "pushed": "2026-12-15",
+    "fetched": "2026-12-27"
   },
   "arialdomartini/oh-my-git": {
     "repo": "arialdomartini/oh-my-git",
@@ -1078,7 +1096,7 @@
   },
   "chatgptnextweb/nextchat": {
     "repo": "ChatGPTNextWeb/NextChat",
-    "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
+    "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek \u0026 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
     "stars": 88978,
     "license": "MIT",
     "language": "TypeScript",
@@ -1463,6 +1481,28 @@
     "pushed": "2026-12-07",
     "fetched": "2026-12-26"
   },
+  "dchapyshev/aspia": {
+    "repo": "dchapyshev/aspia",
+    "description": "Remote desktop and file transfer tool.",
+    "stars": 2015,
+    "license": "GPL-3.0",
+    "language": "C++",
+    "topics": [
+      "remote-desktop",
+      "cpp",
+      "remote-control",
+      "qt",
+      "protobuf",
+      "linux",
+      "macos",
+      "windows",
+      "teamviewer",
+      "remote-access"
+    ],
+    "homepage": "https://aspia.org",
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
+  },
   "deadinside28/bloodborne_pc": {
     "repo": "deadinside28/bloodborne_pc",
     "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
@@ -1735,7 +1775,7 @@
   },
   "duartesantos8/opengym": {
     "repo": "DuarteSantos8/openGym",
-    "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+    "description": "Open-source gym \u0026 body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
     "stars": 27758,
     "license": "AGPL-3.0",
     "language": "JavaScript",
@@ -1797,7 +1837,7 @@
   },
   "duxlabs-dev/dux-shell": {
     "repo": "duxlabs-dev/dux-shell",
-    "description": "Desktop shell for wayland compositors built with Qt Quick & GO, optimized for niri, hyprland, sway, MangoWC, labwc, and MiracleWM.",
+    "description": "Desktop shell for wayland compositors built with Qt Quick \u0026 GO, optimized for niri, hyprland, sway, MangoWC, labwc, and MiracleWM.",
     "stars": 9513,
     "license": "MIT",
     "language": "QML",
@@ -2352,7 +2392,7 @@
   },
   "grocy/grocy": {
     "repo": "grocy/grocy",
-    "description": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
+    "description": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries \u0026 household management solution for your home",
     "stars": 9810,
     "license": "MIT",
     "language": "JavaScript",
@@ -2435,7 +2475,7 @@
   },
   "happier-dev/happier": {
     "repo": "happier-dev/happier",
-    "description": "Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end encrypted",
+    "description": "Web, Desktop \u0026 Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end encrypted",
     "stars": 2907,
     "license": "MIT",
     "language": "TypeScript",
@@ -2669,7 +2709,7 @@
   },
   "httpie/cli": {
     "repo": "httpie/cli",
-    "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
+    "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins \u0026 more.",
     "stars": 38767,
     "license": "BSD-3-Clause",
     "language": "Python",
@@ -2904,6 +2944,15 @@
     "pushed": "2026-12-27",
     "fetched": "2026-12-27"
   },
+  "kasmtech/kasmvnc": {
+    "repo": "kasmtech/KasmVNC",
+    "description": "Modern VNC Server and client, web based and secure",
+    "stars": 5436,
+    "license": "GPL-2.0",
+    "language": "C++",
+    "pushed": "2026-12-20",
+    "fetched": "2026-12-27"
+  },
   "kata-containers/kata-containers": {
     "repo": "kata-containers/kata-containers",
     "description": "Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload isolation and security advantages of VMs. https://katacontainers.io/",
@@ -2998,7 +3047,7 @@
   },
   "klaudiosinani/taskbook": {
     "repo": "klaudiosinani/taskbook",
-    "description": "Tasks, boards & notes for the command-line habitat",
+    "description": "Tasks, boards \u0026 notes for the command-line habitat",
     "stars": 9351,
     "license": "MIT",
     "language": "JavaScript",
@@ -3051,6 +3100,28 @@
     "pushed": "2026-12-26",
     "fetched": "2026-12-26"
   },
+  "kunkundi/crossdesk": {
+    "repo": "kunkundi/crossdesk",
+    "description": "A lightweight, cross-platform remote desktop software with support for Web Client access",
+    "stars": 14986,
+    "license": "GPL-3.0",
+    "language": "C++",
+    "topics": [
+      "rtc",
+      "rtp",
+      "webrtc",
+      "xmake",
+      "video-streaming",
+      "cplusplus",
+      "remote-control",
+      "remote-desktop",
+      "libdatachannel",
+      "web-client"
+    ],
+    "homepage": "https://www.crossdesk.cn",
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
+  },
   "lebrice/simpleparsing": {
     "repo": "lebrice/SimpleParsing",
     "description": "Simple, Elegant, Typed Argument Parsing with argparse",
@@ -3069,7 +3140,7 @@
   },
   "lewisorton/tailremote": {
     "repo": "LewisOrton/tailremote",
-    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale \u0026 LAN.",
     "stars": 17207,
     "license": "AGPL-3.0",
     "language": "C",
@@ -3119,7 +3190,7 @@
   },
   "librechat-ai/librechat": {
     "repo": "LibreChat-AI/LibreChat",
-    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models \u0026 more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice \u0026 Image Generation, and secure multi-user access. Every AI for Everyone.",
     "stars": 48616,
     "license": "MIT",
     "language": "TypeScript",
@@ -3472,6 +3543,24 @@
     "archived": true,
     "fetched": "2026-12-26"
   },
+  "meshcentral-org/meshcentral": {
+    "repo": "MeshCentral-org/MeshCentral",
+    "description": "A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.",
+    "stars": 7992,
+    "license": "Apache-2.0",
+    "language": "JavaScript",
+    "topics": [
+      "amt",
+      "file-transfer",
+      "intel-amt",
+      "kvm",
+      "remote-control",
+      "remote-desktop"
+    ],
+    "homepage": "https://meshcentral-org.github.io/MeshCentral/",
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
+  },
   "meta/watchman": {
     "repo": "meta/watchman",
     "description": "Watches files and records, or triggers actions, when they change. ",
@@ -3615,6 +3704,26 @@
     "pushed": "2026-12-26",
     "fetched": "2026-12-26"
   },
+  "myrtille-rdp/myrtille": {
+    "repo": "myrtille-rdp/myrtille",
+    "description": "A native HTML4 / HTML5 Remote Desktop Protocol and SSH client",
+    "stars": 1984,
+    "license": "Apache-2.0",
+    "language": "C#",
+    "topics": [
+      "rdp-gateway",
+      "remote-desktop",
+      "browser",
+      "ssh",
+      "rdp",
+      "ssh-gateway",
+      "html",
+      "web"
+    ],
+    "homepage": "https://myrtille-rdp.github.io/myrtille/",
+    "pushed": "2024-03-07",
+    "fetched": "2026-12-27"
+  },
   "nats-io/natscli": {
     "repo": "nats-io/natscli",
     "description": "The NATS Command Line Interface",
@@ -3666,6 +3775,21 @@
     ],
     "pushed": "2026-12-22",
     "fetched": "2026-12-26"
+  },
+  "neutrinolabs/xrdp": {
+    "repo": "neutrinolabs/xrdp",
+    "description": "xrdp: an open source RDP server",
+    "stars": 6817,
+    "license": "Apache-2.0",
+    "language": "C",
+    "topics": [
+      "remote-desktop",
+      "c",
+      "linux"
+    ],
+    "homepage": "http://www.xrdp.org/",
+    "pushed": "2026-12-25",
+    "fetched": "2026-12-27"
   },
   "nicotsx/zerobyte": {
     "repo": "nicotsx/zerobyte",
@@ -3939,7 +4063,7 @@
   },
   "panniantong/agent-reach": {
     "repo": "Panniantong/Agent-Reach",
-    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "description": "Give your AI agent eyes to see the entire internet. Read \u0026 search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "stars": 124330,
     "license": "MIT",
     "language": "Python",
@@ -3996,6 +4120,28 @@
     "homepage": "https://penkesu.computer",
     "pushed": "2023-06-29",
     "fetched": "2026-12-26"
+  },
+  "pepedd864/open-remote": {
+    "repo": "pepedd864/open-remote",
+    "description": "OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop with account-free LAN pairing and self-hosting.",
+    "stars": 1351,
+    "license": "GPL-3.0",
+    "language": "Dart",
+    "topics": [
+      "android",
+      "cross-platform",
+      "flutter",
+      "golang",
+      "ios",
+      "linux",
+      "macos",
+      "remote-control",
+      "remote-desktop",
+      "self-hosted"
+    ],
+    "homepage": "https://github.com/pepedd864/open-remote-releases/releases/latest",
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
   },
   "pest-parser/pest": {
     "repo": "pest-parser/pest",
@@ -4251,7 +4397,7 @@
   },
   "qwenlm/qwen-code": {
     "repo": "QwenLM/qwen-code",
-    "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+    "description": "Open-source AI coding agent for terminal, IDE, desktop, browser \u0026 chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) \u0026 SDK.",
     "stars": 31596,
     "license": "Apache-2.0",
     "language": "TypeScript",
@@ -4579,6 +4725,28 @@
     "pushed": "2026-12-23",
     "fetched": "2026-12-26"
   },
+  "selkies-project/selkies": {
+    "repo": "selkies-project/selkies",
+    "description": "Low-Latency Accelerated Web Remote Desktop Streaming Platform for Self-Hosting, Containers, Kubernetes, or Cloud/HPC",
+    "stars": 2865,
+    "license": "MPL-2.0",
+    "language": "Rust",
+    "topics": [
+      "cloud-gaming",
+      "game-streaming",
+      "gpu",
+      "html5",
+      "linux-gaming",
+      "nvidia",
+      "opengl",
+      "remote-access",
+      "remote-desktop",
+      "vulkan"
+    ],
+    "homepage": "https://docs.selkies.io/",
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
+  },
   "sergi0g/cup": {
     "repo": "sergi0g/cup",
     "description": "🥤Docker container updates made easy",
@@ -4673,7 +4841,7 @@
   },
   "sigoden/aichat": {
     "repo": "sigoden/aichat",
-    "description": "All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, and more.",
+    "description": "All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools \u0026 Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, and more.",
     "stars": 10675,
     "license": "Apache-2.0",
     "language": "Rust",
@@ -5013,7 +5181,7 @@
   },
   "tarampampam/error-pages": {
     "repo": "tarampampam/error-pages",
-    "description": "🪂 Tiny, zero-dep HTTP server & Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more",
+    "description": "🪂 Tiny, zero-dep HTTP server \u0026 Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more",
     "stars": 1526,
     "license": "MIT",
     "language": "Go",
@@ -5079,6 +5247,49 @@
     "pushed": "2026-12-10",
     "fetched": "2026-12-26"
   },
+  "tembo/voxl": {
+    "repo": "tembo/voxl",
+    "description": "extremely fast web remote desktop streaming",
+    "stars": 2246,
+    "license": "MIT",
+    "language": "Rust",
+    "topics": [
+      "desktop-streaming",
+      "linux",
+      "macos",
+      "sandbox",
+      "windows",
+      "ai-agents",
+      "cli",
+      "computer-use",
+      "novnc",
+      "rust"
+    ],
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
+  },
+  "termix-ssh/termix": {
+    "repo": "Termix-SSH/Termix",
+    "description": "Self-hosted, plugin-based server management.",
+    "stars": 16342,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "topics": [
+      "docker",
+      "self-hosted",
+      "ssh",
+      "termix",
+      "rdp",
+      "terminal",
+      "vnc",
+      "homelab",
+      "plugins",
+      "remote-desktop"
+    ],
+    "homepage": "https://termix.site/",
+    "pushed": "2026-12-26",
+    "fetched": "2026-12-27"
+  },
   "textbee/textbee": {
     "repo": "textbee/textbee",
     "description": "Open-source SMS gateway. Turn your Android phone into an SMS API: send and receive SMS from your apps over REST and webhooks. Self-hostable, with a free hosted plan.",
@@ -5125,7 +5336,7 @@
   },
   "thysrael/horizon": {
     "repo": "Thysrael/Horizon",
-    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English \u0026 Chinese. | 用 AI 构建你专属的新闻雷达",
     "stars": 20717,
     "license": "MIT",
     "language": "Python",
@@ -5478,7 +5689,7 @@
   },
   "vuilabsai/luna-translator": {
     "repo": "VUILabsAI/Luna-Translator",
-    "description": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
+    "description": "The world's fastest real-time speech-to-speech simultaneous interpreting product \u0026 open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS \u0026 Android (Luna API, OpenAI Realtime, Gemini Live).",
     "stars": 8164,
     "license": "Apache-2.0",
     "language": "TypeScript",
@@ -5618,7 +5829,7 @@
   },
   "xwmx/nb": {
     "repo": "xwmx/nb",
-    "description": "CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning & syncing, Pandoc conversion, + more, in a single portable script.",
+    "description": "CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning \u0026 syncing, Pandoc conversion, + more, in a single portable script.",
     "stars": 8512,
     "license": "AGPL-3.0",
     "language": "Shell",
@@ -5669,7 +5880,7 @@
   },
   "yushui2022/moltskin-browser": {
     "repo": "yushui2022/Moltskin-Browser",
-    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies \u0026 local runtime for AI agents (Claude, GPT/Codex, Antigravity \u0026 MCP).",
     "stars": 1002,
     "license": "MIT",
     "language": "Python",
