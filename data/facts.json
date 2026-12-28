@@ -3284,6 +3284,28 @@
     "pushed": "2026-12-22",
     "fetched": "2026-12-26"
   },
+  "lusor-ai/lusor": {
+    "repo": "lusor-ai/lusor",
+    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "stars": 2127,
+    "license": "MIT",
+    "language": "TypeScript",
+    "topics": [
+      "android",
+      "android-automation",
+      "ios-automation",
+      "iphone",
+      "mobile-automation",
+      "phone-agent",
+      "phone-use",
+      "herdr-layout",
+      "herdr-mod",
+      "blood"
+    ],
+    "homepage": "https://lusor.ai",
+    "pushed": "2026-12-28",
+    "fetched": "2026-12-28"
+  },
   "maaslalani/sheets": {
     "repo": "maaslalani/sheets",
     "description": "Terminal based spreadsheet tool",
