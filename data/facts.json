@@ -1,4 +1,24 @@
 {
+  "0x0funky/agent-sprite-forge": {
+    "repo": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "stars": 8761,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "agent-skills",
+      "codex",
+      "pixel-art",
+      "sprite-generator",
+      "claude-code",
+      "grok-build",
+      "antigravity",
+      "gemini",
+      "grok"
+    ],
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
+  },
   "4ier/pocket-terminal": {
     "repo": "4ier/pocket-terminal",
     "description": "DIY handheld Linux terminal: recycled Pixel 7 + 8\" screen + BB keyboard + 22Ah battery",
@@ -58,7 +78,7 @@
   },
   "adguardteam/adguardhome": {
     "repo": "AdguardTeam/AdGuardHome",
-    "description": "Network-wide ads \u0026 trackers blocking DNS server",
+    "description": "Network-wide ads & trackers blocking DNS server",
     "stars": 39565,
     "license": "GPL-3.0",
     "language": "Go",
@@ -286,6 +306,15 @@
     "homepage": "http://openworker.com",
     "pushed": "2026-12-26",
     "fetched": "2026-12-26"
+  },
+  "anomalyco/bloodshot": {
+    "repo": "anomalyco/bloodshot",
+    "description": "A code-first film studio written in Blood",
+    "stars": 4145,
+    "license": "MIT",
+    "language": "C",
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
   },
   "anomalyco/opencode": {
     "repo": "anomalyco/opencode",
@@ -1049,7 +1078,7 @@
   },
   "chatgptnextweb/nextchat": {
     "repo": "ChatGPTNextWeb/NextChat",
-    "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek \u0026 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
+    "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
     "stars": 88978,
     "license": "MIT",
     "language": "TypeScript",
@@ -1231,6 +1260,26 @@
     "homepage": "https://conduit.mobile",
     "pushed": "2026-12-26",
     "fetched": "2026-12-26"
+  },
+  "commandcodeai/command-code": {
+    "repo": "CommandCodeAI/command-code",
+    "description": "Command Code AI — the best coding agent for open models.",
+    "stars": 4338,
+    "topics": [
+      "ai",
+      "ai-agent",
+      "anthropic",
+      "cli",
+      "coding-agent",
+      "command-code",
+      "command-line",
+      "command-line-tool",
+      "deepseek",
+      "glm"
+    ],
+    "homepage": "https://commandcode.ai",
+    "pushed": "2026-11-27",
+    "fetched": "2026-12-27"
   },
   "containerd/nerdctl": {
     "repo": "containerd/nerdctl",
@@ -1686,7 +1735,7 @@
   },
   "duartesantos8/opengym": {
     "repo": "DuarteSantos8/openGym",
-    "description": "Open-source gym \u0026 body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+    "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
     "stars": 27758,
     "license": "AGPL-3.0",
     "language": "JavaScript",
@@ -1748,7 +1797,7 @@
   },
   "duxlabs-dev/dux-shell": {
     "repo": "duxlabs-dev/dux-shell",
-    "description": "Desktop shell for wayland compositors built with Qt Quick \u0026 GO, optimized for niri, hyprland, sway, MangoWC, labwc, and MiracleWM.",
+    "description": "Desktop shell for wayland compositors built with Qt Quick & GO, optimized for niri, hyprland, sway, MangoWC, labwc, and MiracleWM.",
     "stars": 9513,
     "license": "MIT",
     "language": "QML",
@@ -2303,7 +2352,7 @@
   },
   "grocy/grocy": {
     "repo": "grocy/grocy",
-    "description": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries \u0026 household management solution for your home",
+    "description": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
     "stars": 9810,
     "license": "MIT",
     "language": "JavaScript",
@@ -2386,7 +2435,7 @@
   },
   "happier-dev/happier": {
     "repo": "happier-dev/happier",
-    "description": "Web, Desktop \u0026 Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end encrypted",
+    "description": "Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end encrypted",
     "stars": 2907,
     "license": "MIT",
     "language": "TypeScript",
@@ -2496,6 +2545,24 @@
     "pushed": "2026-12-05",
     "fetched": "2026-12-26"
   },
+  "heyputer/everything": {
+    "repo": "HeyPuter/everything",
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "stars": 13938,
+    "license": "MIT",
+    "language": "JavaScript",
+    "topics": [
+      "adobe",
+      "office",
+      "photoshop",
+      "cad",
+      "spreadsheet",
+      "saas",
+      "microsoft"
+    ],
+    "pushed": "2026-12-18",
+    "fetched": "2026-12-27"
+  },
   "hindsightai/hindsight": {
     "repo": "hindsightai/hindsight",
     "description": "Hindsight: Agent Memory That Learns",
@@ -2602,7 +2669,7 @@
   },
   "httpie/cli": {
     "repo": "httpie/cli",
-    "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins \u0026 more.",
+    "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
     "stars": 38767,
     "license": "BSD-3-Clause",
     "language": "Python",
@@ -2827,6 +2894,16 @@
     "pushed": "2026-12-25",
     "fetched": "2026-12-26"
   },
+  "kalil0321/reverse-api-engineer": {
+    "repo": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "stars": 13706,
+    "license": "MIT",
+    "language": "Python",
+    "homepage": "https://reverseapi.dev",
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
+  },
   "kata-containers/kata-containers": {
     "repo": "kata-containers/kata-containers",
     "description": "Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload isolation and security advantages of VMs. https://katacontainers.io/",
@@ -2921,7 +2998,7 @@
   },
   "klaudiosinani/taskbook": {
     "repo": "klaudiosinani/taskbook",
-    "description": "Tasks, boards \u0026 notes for the command-line habitat",
+    "description": "Tasks, boards & notes for the command-line habitat",
     "stars": 9351,
     "license": "MIT",
     "language": "JavaScript",
@@ -2992,7 +3069,7 @@
   },
   "lewisorton/tailremote": {
     "repo": "LewisOrton/tailremote",
-    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale \u0026 LAN.",
+    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
     "stars": 17207,
     "license": "AGPL-3.0",
     "language": "C",
@@ -3042,7 +3119,7 @@
   },
   "librechat-ai/librechat": {
     "repo": "LibreChat-AI/LibreChat",
-    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models \u0026 more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice \u0026 Image Generation, and secure multi-user access. Every AI for Everyone.",
+    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
     "stars": 48616,
     "license": "MIT",
     "language": "TypeScript",
@@ -3763,6 +3840,28 @@
     "pushed": "2026-12-26",
     "fetched": "2026-12-26"
   },
+  "opendatalab/mineru": {
+    "repo": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "stars": 87003,
+    "license": "NOASSERTION",
+    "language": "Python",
+    "topics": [
+      "extract-data",
+      "layout-analysis",
+      "ocr",
+      "parser",
+      "pdf",
+      "pdf-converter",
+      "python",
+      "document-analysis",
+      "pdf-parser",
+      "pdf-extractor-llm"
+    ],
+    "homepage": "https://opendatalab.github.io/MinerU/",
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
+  },
   "openobserve/openobserve": {
     "repo": "openobserve/openobserve",
     "description": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
@@ -3818,7 +3917,7 @@
   },
   "panniantong/agent-reach": {
     "repo": "Panniantong/Agent-Reach",
-    "description": "Give your AI agent eyes to see the entire internet. Read \u0026 search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "stars": 124330,
     "license": "MIT",
     "language": "Python",
@@ -4130,7 +4229,7 @@
   },
   "qwenlm/qwen-code": {
     "repo": "QwenLM/qwen-code",
-    "description": "Open-source AI coding agent for terminal, IDE, desktop, browser \u0026 chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) \u0026 SDK.",
+    "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
     "stars": 31596,
     "license": "Apache-2.0",
     "language": "TypeScript",
@@ -4280,6 +4379,20 @@
     "language": "Python",
     "pushed": "2026-10-24",
     "fetched": "2026-12-26"
+  },
+  "ritonchain/awesome-claude-trading": {
+    "repo": "RitOnchain/awesome-claude-trading",
+    "description": "Curated list of awesome Claude trading resources.",
+    "stars": 4845,
+    "license": "NOASSERTION",
+    "language": "Python",
+    "topics": [
+      "algorithmic-trading",
+      "claude"
+    ],
+    "homepage": "https://x.com/RitOnchain",
+    "pushed": "2026-12-09",
+    "fetched": "2026-12-27"
   },
   "rsyncproject/rsync": {
     "repo": "RsyncProject/rsync",
@@ -4538,7 +4651,7 @@
   },
   "sigoden/aichat": {
     "repo": "sigoden/aichat",
-    "description": "All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools \u0026 Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, and more.",
+    "description": "All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, and more.",
     "stars": 10675,
     "license": "Apache-2.0",
     "language": "Rust",
@@ -4878,7 +4991,7 @@
   },
   "tarampampam/error-pages": {
     "repo": "tarampampam/error-pages",
-    "description": "🪂 Tiny, zero-dep HTTP server \u0026 Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more",
+    "description": "🪂 Tiny, zero-dep HTTP server & Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more",
     "stars": 1526,
     "license": "MIT",
     "language": "Go",
@@ -4987,6 +5100,27 @@
     "homepage": "https://www.openui.com",
     "pushed": "2026-12-25",
     "fetched": "2026-12-26"
+  },
+  "thysrael/horizon": {
+    "repo": "Thysrael/Horizon",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "stars": 20717,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "aggregator",
+      "news",
+      "llm",
+      "python",
+      "mcp",
+      "openclaw",
+      "feishu-bot",
+      "webhook",
+      "personal-assistant"
+    ],
+    "homepage": "https://www.horizon1123.top",
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
   },
   "timewarrior-synchronize/timew-sync-server": {
     "repo": "timewarrior-synchronize/timew-sync-server",
@@ -5322,7 +5456,7 @@
   },
   "vuilabsai/luna-translator": {
     "repo": "VUILabsAI/Luna-Translator",
-    "description": "The world's fastest real-time speech-to-speech simultaneous interpreting product \u0026 open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS \u0026 Android (Luna API, OpenAI Realtime, Gemini Live).",
+    "description": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
     "stars": 8164,
     "license": "Apache-2.0",
     "language": "TypeScript",
@@ -5462,7 +5596,7 @@
   },
   "xwmx/nb": {
     "repo": "xwmx/nb",
-    "description": "CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning \u0026 syncing, Pandoc conversion, + more, in a single portable script.",
+    "description": "CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning & syncing, Pandoc conversion, + more, in a single portable script.",
     "stars": 8512,
     "license": "AGPL-3.0",
     "language": "Shell",
@@ -5482,6 +5616,16 @@
     "pushed": "2026-12-17",
     "fetched": "2026-12-26"
   },
+  "yetone/alma": {
+    "repo": "yetone/alma",
+    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "stars": 6728,
+    "license": "MIT",
+    "language": "Go",
+    "homepage": "https://alma.now",
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
+  },
   "yudai/gotty": {
     "repo": "yudai/gotty",
     "description": "Share your terminal as a web application",
@@ -5500,6 +5644,26 @@
     ],
     "pushed": "2024-08-01",
     "fetched": "2026-12-26"
+  },
+  "yushui2022/moltskin-browser": {
+    "repo": "yushui2022/Moltskin-Browser",
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "stars": 1002,
+    "license": "MIT",
+    "language": "Python",
+    "topics": [
+      "ai-agent",
+      "fingerprint-browser",
+      "anti-detect-browser",
+      "browser-automation",
+      "claude-code",
+      "mcp",
+      "multi-profile",
+      "mcp-server"
+    ],
+    "homepage": "https://moltskin.org/zh/",
+    "pushed": "2026-12-27",
+    "fetched": "2026-12-27"
   },
   "zitaotech/hackberry-pi_zero": {
     "repo": "ZitaoTech/Hackberry-Pi_Zero",
