@@ -11,12 +11,22 @@ Steps only a person can check. Automated checks live in `just check`.
    - `/` starts filtering; type `remote` and rows narrow live; `esc` clears the
      filter; `enter` while filtering keeps it and returns to the table.
    - `s` cycles the status filter through all and each status; `esc` resets it.
-   - `enter` on a row exits and prints that row's URL to stdout.
-   - `q` quits without printing anything; `ctrl+c` always quits.
-2. Repeat at a wide terminal (≥ 100 columns): the table stops at 84 columns and
-   keeps the Purpose column readable.
-3. Shrink to 40 columns: the table drops to Name, Status and Purpose without
-   wrapping or overlapping rows.
+   - `enter` on a row opens its detail pane full-width (below 100 columns) or
+     beside the table at 2:3 width (100+ columns); `enter` or `esc` closes it.
+     While the detail is open, `↑`/`↓` move to the next row and update the
+     detail; `pgup`/`pgdn` scroll long details.
+   - `e` edits the Note line inline in that pane; `enter` saves the note to
+     the entry file and regenerates the README, `esc` cancels. `e` from the
+     table opens the detail and starts editing directly.
+   - `o` exits and prints the selected row's URL to stdout.
+   - `q` quits without printing anything; `ctrl+c` always quits, even while
+     editing a note.
+2. Repeat at a wide terminal (≥ 100 columns): with no detail open, the table
+   stops at 84 columns; with detail open, table and detail split the frame at
+   2:3 proportions (bottom line help stays one line).
+3. Shrink to 40 columns: the table drops to Name and Purpose (and Name, Status,
+   Purpose at 48–71 columns) without wrapping or overlapping rows. With detail
+   open, only the bordered detail pane is shown.
 4. Run `just tui | head` and `just list`: without a terminal both print plain
    tab-separated rows (slug, status, category, stars, URL, purpose, decision,
    note). `just list remote` and `just tui --plain -s spotted` filter the same way.

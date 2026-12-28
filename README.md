@@ -15,7 +15,7 @@ Run `just` or `just help` to see every recipe; the root [justfile](justfile) wra
 | Capture what I starred on GitHub | star it, then `just stars` |
 | Find what I have for a need | `just find remote desktop` |
 | List saved links as plain rows | `just list` (or `just list UNEXPLORED`) |
-| Browse saved links | `just tui` (searchable table; `/` filters, `s` cycles status) |
+| Browse saved links | `just tui` (searchable table; `/` filters, `s` cycles status, `enter` opens details, `e` edits note, `o` prints URL) |
 | See what's trending that I don't have | `just scan` (or `weekly`, `monthly`, `yearly`, a topic; `just scan topics` lists them) |
 | Show one entry and its facts | `just show rustdesk` |
 | Record a decision | `just set rustdesk status=using decision="…" record=2027-01-05-remote-desktop.md` |

@@ -20,6 +20,7 @@ import (
 var (
 	tuiPurple = lipgloss.Color("#7D56F4")
 	tuiPink   = lipgloss.Color("#F25D94")
+	tuiMint   = lipgloss.Color("#04B575")
 	tuiRed    = lipgloss.Color("#FF5F5F")
 	tuiGray   = lipgloss.Color("#767676")
 	tuiCream  = lipgloss.Color("#FFFDF5")
@@ -30,7 +31,10 @@ type tuiKeys struct {
 	Down        key.Binding
 	Filter      key.Binding
 	CycleStatus key.Binding
-	Select      key.Binding
+	Detail      key.Binding
+	Edit        key.Binding
+	Open        key.Binding
+	Scroll      key.Binding
 	Clear       key.Binding
 	Quit        key.Binding
 }
@@ -41,20 +45,23 @@ func defaultTUIKeys() tuiKeys {
 		Down:        key.NewBinding(key.WithKeys("down", "j"), key.WithHelp("↓/j", "down")),
 		Filter:      key.NewBinding(key.WithKeys("/"), key.WithHelp("/", "filter")),
 		CycleStatus: key.NewBinding(key.WithKeys("s"), key.WithHelp("s", "status")),
-		Select:      key.NewBinding(key.WithKeys("enter"), key.WithHelp("enter", "open")),
-		Clear:       key.NewBinding(key.WithKeys("esc"), key.WithHelp("esc", "clear")),
+		Detail:      key.NewBinding(key.WithKeys("enter"), key.WithHelp("↵", "details")),
+		Edit:        key.NewBinding(key.WithKeys("e"), key.WithHelp("e", "note")),
+		Open:        key.NewBinding(key.WithKeys("o"), key.WithHelp("o", "url")),
+		Scroll:      key.NewBinding(key.WithKeys("pgup", "pgdown"), key.WithHelp("pgup/pgdn", "scroll")),
+		Clear:       key.NewBinding(key.WithKeys("esc"), key.WithHelp("esc", "back")),
 		Quit:        key.NewBinding(key.WithKeys("q", "ctrl+c"), key.WithHelp("q", "quit")),
 	}
 }
 
 func (k tuiKeys) ShortHelp() []key.Binding {
-	return []key.Binding{k.Up, k.Down, k.Filter, k.CycleStatus, k.Select, k.Quit}
+	return []key.Binding{k.Up, k.Down, k.Filter, k.CycleStatus, k.Detail, k.Edit, k.Open, k.Quit}
 }
 
 func (k tuiKeys) FullHelp() [][]key.Binding {
 	return [][]key.Binding{
 		{k.Up, k.Down, k.Filter, k.CycleStatus},
-		{k.Select, k.Clear, k.Quit},
+		{k.Detail, k.Edit, k.Open, k.Scroll, k.Clear, k.Quit},
 	}
 }
 
@@ -169,20 +176,26 @@ func toolMatches(inv *Inventory, t *Tool, terms []string) bool {
 }
 
 type tuiModel struct {
-	inv        *Inventory
-	shown      []*Tool
-	table      table.Model
-	input      textinput.Model
-	help       help.Model
-	keys       tuiKeys
-	query      string
-	status     string
-	category   string
-	filtering  bool
-	width      int
-	height     int
-	chosen     string
-	shownCount int
+	inv          *Inventory
+	shown        []*Tool
+	table        table.Model
+	input        textinput.Model
+	noteInput    textinput.Model
+	help         help.Model
+	keys         tuiKeys
+	query        string
+	status       string
+	category     string
+	filtering    bool
+	detail       bool
+	editing      bool
+	detailScroll int
+	statusMsg    string
+	statusErr    bool
+	width        int
+	height       int
+	chosen       string
+	shownCount   int
 }
 
 func newTUIModel(inv *Inventory, query, status, category string) *tuiModel {
@@ -195,6 +208,10 @@ func newTUIModel(inv *Inventory, query, status, category string) *tuiModel {
 	m.input.CharLimit = 80
 	m.input.SetValue(query)
 	m.input.CursorEnd()
+	m.noteInput = textinput.New()
+	m.noteInput.Prompt = ""
+	m.noteInput.Placeholder = "personal note (one line)"
+	m.noteInput.SetValue("")
 	m.help = help.New()
 	m.table = table.New(table.WithFocused(true), table.WithStyles(tuiTableStyles()))
 	m.resize()
@@ -222,6 +239,11 @@ func (m *tuiModel) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 	case tea.KeyPressMsg:
 		return m.handleKey(msg)
 	}
+	if m.editing {
+		var cmd tea.Cmd
+		m.noteInput, cmd = m.noteInput.Update(msg)
+		return m, cmd
+	}
 	if m.filtering {
 		var cmd tea.Cmd
 		m.input, cmd = m.input.Update(msg)
@@ -232,6 +254,27 @@ func (m *tuiModel) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 
 func (m *tuiModel) handleKey(msg tea.KeyPressMsg) (tea.Model, tea.Cmd) {
 	s := msg.String()
+	if m.editing {
+		m.statusMsg, m.statusErr = "", false
+		switch s {
+		case "ctrl+c":
+			return m, tea.Quit
+		case "esc":
+			m.stopEditing()
+			return m, nil
+		case "enter":
+			return m, m.saveNote()
+		case "pgup":
+			m.scrollDetail(-m.detailPage())
+			return m, nil
+		case "pgdown":
+			m.scrollDetail(m.detailPage())
+			return m, nil
+		}
+		var cmd tea.Cmd
+		m.noteInput, cmd = m.noteInput.Update(msg)
+		return m, cmd
+	}
 	if m.filtering {
 		switch s {
 		case "esc":
@@ -256,10 +299,38 @@ func (m *tuiModel) handleKey(msg tea.KeyPressMsg) (tea.Model, tea.Cmd) {
 		m.applyFilter()
 		return m, cmd
 	}
+	m.statusMsg, m.statusErr = "", false
 	switch s {
 	case "q", "ctrl+c":
 		return m, tea.Quit
+	case "o":
+		if t := m.selectedTool(); t != nil {
+			m.chosen = toolLink(t)
+			return m, tea.Quit
+		}
+		return m, nil
+	case "e":
+		if m.selectedTool() != nil {
+			if !m.detail {
+				m.openDetail()
+			}
+			return m, m.startEditing()
+		}
+		return m, nil
+	case "enter":
+		if m.selectedTool() != nil {
+			if m.detail {
+				m.closeDetail()
+			} else {
+				m.openDetail()
+			}
+		}
+		return m, nil
 	case "esc":
+		if m.detail {
+			m.closeDetail()
+			return m, nil
+		}
 		if m.query != "" || m.status != "" || m.category != "" {
 			m.query, m.status, m.category = "", "", ""
 			m.input.SetValue("")
@@ -267,6 +338,9 @@ func (m *tuiModel) handleKey(msg tea.KeyPressMsg) (tea.Model, tea.Cmd) {
 		}
 		return m, nil
 	case "/":
+		if m.detail {
+			m.closeDetail()
+		}
 		m.filtering = true
 		m.input.SetValue(m.query)
 		m.input.CursorEnd()
@@ -276,14 +350,23 @@ func (m *tuiModel) handleKey(msg tea.KeyPressMsg) (tea.Model, tea.Cmd) {
 		m.status = nextTUIStatus(m.status)
 		m.applyFilter()
 		return m, nil
-	case "enter":
-		if i := m.table.Cursor(); i >= 0 && i < len(m.shown) {
-			m.chosen = toolLink(m.shown[i])
+	case "pgup":
+		if m.detail {
+			m.scrollDetail(-m.detailPage())
+			return m, nil
 		}
-		return m, tea.Quit
+	case "pgdown":
+		if m.detail {
+			m.scrollDetail(m.detailPage())
+			return m, nil
+		}
 	}
+	before := m.table.Cursor()
 	var cmd tea.Cmd
 	m.table, cmd = m.table.Update(msg)
+	if m.detail && m.table.Cursor() != before {
+		m.detailScroll = 0
+	}
 	return m, cmd
 }
 
@@ -301,22 +384,25 @@ func nextTUIStatus(current string) string {
 }
 
 func (m *tuiModel) resize() {
-	w := m.contentWidth()
+	selected := ""
+	if t := m.selectedTool(); t != nil {
+		selected = t.Slug
+	}
+	l := m.layout()
+	tableW := m.tableWidth()
 	// Clear rows first: changing the column count with rows of the old width
 	// would index past the new columns while the table re-renders them.
 	m.table.SetRows(nil)
-	m.table.SetColumns(tuiColumns(w))
-	m.table.SetWidth(w)
-	height := m.height - 3 // header, filter line and help line
-	if height < 3 {
-		height = 3
-	}
-	m.table.SetHeight(height)
-	m.input.SetWidth(max(20, w-2))
-	m.help.SetWidth(w)
-	m.applyFilter()
+	m.table.SetColumns(tuiColumns(tableW))
+	m.table.SetWidth(tableW)
+	m.table.SetHeight(l.contentHeight)
+	m.input.SetWidth(max(20, l.width-2))
+	m.help.SetWidth(l.width)
+	m.resizeNoteInput()
+	m.applyFilterTo(selected)
 }
 
+// contentWidth is the table-only frame width: wide terminals stop at 84 columns.
 func (m *tuiModel) contentWidth() int {
 	w := m.width
 	if w < 32 {
@@ -351,10 +437,18 @@ func tuiColumns(w int) []table.Column {
 }
 
 func (m *tuiModel) applyFilter() {
+	selected := ""
+	if t := m.selectedTool(); t != nil {
+		selected = t.Slug
+	}
+	m.applyFilterTo(selected)
+}
+
+func (m *tuiModel) applyFilterTo(selected string) {
 	m.shown = filterTUI(m.inv, m.query, m.status, m.category)
 	m.shownCount = len(m.shown)
 	rows := make([]table.Row, 0, len(m.shown))
-	w := m.contentWidth()
+	w := m.tableWidth()
 	for _, t := range m.shown {
 		stars := ""
 		if f, ok := m.inv.facts(t); ok {
@@ -370,16 +464,42 @@ func (m *tuiModel) applyFilter() {
 		}
 	}
 	m.table.SetRows(rows)
-	m.table.SetCursor(0)
-	m.table.GotoTop()
+	cursor := 0
+	if selected != "" {
+		for i, t := range m.shown {
+			if t.Slug == selected {
+				cursor = i
+				break
+			}
+		}
+	}
+	if len(m.shown) == 0 {
+		cursor = 0
+		if m.detail {
+			m.closeDetail()
+		}
+	}
+	m.table.SetCursor(cursor)
 }
 
 func (m *tuiModel) View() tea.View {
+	body := m.table.View()
+	if m.detail {
+		if m.layout().split {
+			body = lipgloss.JoinHorizontal(lipgloss.Top, m.tableView(), m.detailView())
+		} else {
+			body = m.detailView()
+		}
+	}
 	v := tea.NewView(strings.Join([]string{
-		m.headerView(), m.filterView(), m.table.View(), m.help.View(m.keys),
+		m.headerView(), m.filterView(), body, m.footerView(),
 	}, "\n"))
 	v.AltScreen = true
 	return v
+}
+
+func (m *tuiModel) tableView() string {
+	return m.table.View()
 }
 
 func (m *tuiModel) headerView() string {
@@ -392,7 +512,7 @@ func (m *tuiModel) headerView() string {
 		detail += " · category=" + m.category
 	}
 	line := badge + lipgloss.NewStyle().Foreground(tuiGray).Render(detail)
-	return ansi.Truncate(line, m.contentWidth(), "…")
+	return ansi.Truncate(line, m.frameWidth(), "…")
 }
 
 func (m *tuiModel) filterView() string {
@@ -401,10 +521,10 @@ func (m *tuiModel) filterView() string {
 		return m.input.View()
 	}
 	if m.shownCount == 0 {
-		return ansi.Truncate(lipgloss.NewStyle().Foreground(tuiRed).Render("nothing matches; esc clears"), m.contentWidth(), "…")
+		return ansi.Truncate(lipgloss.NewStyle().Foreground(tuiRed).Render("nothing matches; esc clears"), m.frameWidth(), "…")
 	}
 	if m.query != "" {
-		return ansi.Truncate(muted.Render("filter: "+m.query+"  (/ edits · esc clears)"), m.contentWidth(), "…")
+		return ansi.Truncate(muted.Render("filter: "+m.query+"  (/ edits · esc clears)"), m.frameWidth(), "…")
 	}
-	return ansi.Truncate(muted.Render("filter: none  ·  / to search"), m.contentWidth(), "…")
+	return ansi.Truncate(muted.Render("filter: none  ·  / to search"), m.frameWidth(), "…")
 }
